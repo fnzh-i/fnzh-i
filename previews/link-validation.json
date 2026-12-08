@@ -1,0 +1,57 @@
+[
+  {
+    "url": "https://apps.apple.com/ph/app/notako/id6806778468",
+    "status": 200,
+    "destination": "https://apps.apple.com/ph/app/notako-gamified-task-manager/id6806778468"
+  },
+  {
+    "url": "https://discord.com/users/603162667825365012",
+    "status": 200,
+    "destination": "https://discord.com/users/603162667825365012"
+  },
+  {
+    "url": "https://dolphub.tech",
+    "status": 200,
+    "destination": "https://dolphub.tech"
+  },
+  {
+    "url": "https://fnsh.dev",
+    "status": 200,
+    "destination": "https://fnsh.dev"
+  },
+  {
+    "url": "https://fnsh.dev/projects/dolphub",
+    "status": 200,
+    "destination": "https://fnsh.dev/projects/dolphub"
+  },
+  {
+    "url": "https://fnsh.dev/projects/notako",
+    "status": 200,
+    "destination": "https://fnsh.dev/projects/notako"
+  },
+  {
+    "url": "https://github.com/dyeyyyccc/dolphub",
+    "status": 200,
+    "destination": "https://github.com/dyeyyyccc/dolphub"
+  },
+  {
+    "url": "https://github.com/fnzh-i",
+    "status": 200,
+    "destination": "https://github.com/fnzh-i"
+  },
+  {
+    "url": "https://github.com/fnzh-i/Notedbro",
+    "status": 200,
+    "destination": "https://github.com/fnzh-i/Notedbro"
+  },
+  {
+    "url": "https://github.com/fnzh-i?tab=overview",
+    "status": 200,
+    "destination": "https://github.com/fnzh-i?tab=overview"
+  },
+  {
+    "url": "https://notako-web.vercel.app",
+    "status": 200,
+    "destination": "https://notako-web.vercel.app"
+  }
+]

@@ -1,0 +1,60 @@
+name: Generate BIT contribution assets
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/**'
+      - 'tests/**'
+      - 'assets/activity/**'
+      - '.github/workflows/contributions.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bit-assets-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test calendar parsing, privacy, and fallback behavior
+        run: npm test
+      - name: Refresh actual public data
+        if: github.event_name != 'pull_request'
+        run: npm run activity
+      - name: Rebuild deterministic snapshot assets on pull requests
+        if: github.event_name == 'pull_request'
+        run: node scripts/generate-activity.mjs --offline
+      - name: Install rendering tools
+        run: |
+          npm install --no-save --package-lock=false playwright@1.61.1
+          python -m pip install Pillow==11.3.0
+          npx playwright install --with-deps chromium
+      - name: Render actual spring-based BIT GIFs
+        run: node scripts/render-motion.mjs --activity-only
+      - name: Validate generated files
+        run: npm run validate
+      - name: Upload reviewable assets
+        uses: actions/upload-artifact@v4
+        with:
+          name: bit-contribution-assets
+          path: assets/activity/
+          retention-days: 14
+
+# No protected-branch pushes, tokens, or automated publication. Generated assets
+# are reviewed and merged by the owner; committed assets remain the fallback.

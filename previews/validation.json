@@ -1,0 +1,382 @@
+[
+  {
+    "name": "light-desktop",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "images": [
+      {
+        "src": "/assets/branding/header-light.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/bit/companion-light.gif",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/frontend-light.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/backend-light.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/mobile-light.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/data-light.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/tools-light.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/activity/contributions-light.gif",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/activity/stats-light.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/bit/dialogue-light.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/branding/footer-light.svg",
+        "loaded": true,
+        "alt": true
+      }
+    ],
+    "reducedMotionSources": [
+      "/assets/branding/header-light.svg",
+      "/assets/bit/companion-light.svg",
+      "/assets/technology/frontend-light.svg",
+      "/assets/technology/backend-light.svg",
+      "/assets/technology/mobile-light.svg",
+      "/assets/technology/data-light.svg",
+      "/assets/technology/tools-light.svg",
+      "/assets/activity/contributions-light-static.svg",
+      "/assets/activity/stats-light.svg",
+      "/assets/bit/dialogue-light.svg",
+      "/assets/branding/footer-light.svg"
+    ]
+  },
+  {
+    "name": "light-mobile",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "images": [
+      {
+        "src": "/assets/branding/header-mobile-light.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/bit/companion-light.gif",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/frontend-mobile-light.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/backend-mobile-light.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/mobile-mobile-light.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/data-mobile-light.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/tools-mobile-light.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/activity/contributions-light.gif",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/activity/stats-light.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/bit/dialogue-light.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/branding/footer-light.svg",
+        "loaded": true,
+        "alt": true
+      }
+    ],
+    "reducedMotionSources": [
+      "/assets/branding/header-mobile-light.svg",
+      "/assets/bit/companion-light.svg",
+      "/assets/technology/frontend-mobile-light.svg",
+      "/assets/technology/backend-mobile-light.svg",
+      "/assets/technology/mobile-mobile-light.svg",
+      "/assets/technology/data-mobile-light.svg",
+      "/assets/technology/tools-mobile-light.svg",
+      "/assets/activity/contributions-light-static.svg",
+      "/assets/activity/stats-light.svg",
+      "/assets/bit/dialogue-light.svg",
+      "/assets/branding/footer-light.svg"
+    ]
+  },
+  {
+    "name": "dark-desktop",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "images": [
+      {
+        "src": "/assets/branding/header-dark.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/bit/companion-dark.gif",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/frontend-dark.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/backend-dark.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/mobile-dark.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/data-dark.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/tools-dark.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/activity/contributions-dark.gif",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/activity/stats-dark.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/bit/dialogue-dark.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/branding/footer-dark.svg",
+        "loaded": true,
+        "alt": true
+      }
+    ],
+    "reducedMotionSources": [
+      "/assets/branding/header-dark.svg",
+      "/assets/bit/companion-dark.svg",
+      "/assets/technology/frontend-dark.svg",
+      "/assets/technology/backend-dark.svg",
+      "/assets/technology/mobile-dark.svg",
+      "/assets/technology/data-dark.svg",
+      "/assets/technology/tools-dark.svg",
+      "/assets/activity/contributions-dark-static.svg",
+      "/assets/activity/stats-dark.svg",
+      "/assets/bit/dialogue-dark.svg",
+      "/assets/branding/footer-dark.svg"
+    ]
+  },
+  {
+    "name": "dark-mobile",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "images": [
+      {
+        "src": "/assets/branding/header-mobile-dark.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/bit/companion-dark.gif",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/frontend-mobile-dark.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/backend-mobile-dark.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/mobile-mobile-dark.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/data-mobile-dark.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/technology/tools-mobile-dark.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/activity/contributions-dark.gif",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/activity/stats-dark.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/bit/dialogue-dark.svg",
+        "loaded": true,
+        "alt": true
+      },
+      {
+        "src": "/assets/branding/footer-dark.svg",
+        "loaded": true,
+        "alt": true
+      }
+    ],
+    "reducedMotionSources": [
+      "/assets/branding/header-mobile-dark.svg",
+      "/assets/bit/companion-dark.svg",
+      "/assets/technology/frontend-mobile-dark.svg",
+      "/assets/technology/backend-mobile-dark.svg",
+      "/assets/technology/mobile-mobile-dark.svg",
+      "/assets/technology/data-mobile-dark.svg",
+      "/assets/technology/tools-mobile-dark.svg",
+      "/assets/activity/contributions-dark-static.svg",
+      "/assets/activity/stats-dark.svg",
+      "/assets/bit/dialogue-dark.svg",
+      "/assets/branding/footer-dark.svg"
+    ]
+  },
+  {
+    "name": "animated-gif-playback",
+    "passed": true
+  },
+  {
+    "name": "animated-svg-local-playback",
+    "passed": true
+  }
+]

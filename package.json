@@ -1,0 +1,15 @@
+{
+  "name": "fnsh-github-profile",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "activity": "node scripts/generate-activity.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "validate": "python3 scripts/validate.py",
+    "build:artwork": "python3 scripts/build-assets.py",
+    "build:motion": "node scripts/render-motion.mjs"
+  }
+}

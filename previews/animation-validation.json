@@ -1,0 +1,156 @@
+[
+  {
+    "path": "assets/activity/contributions-dark.gif",
+    "bytes": 173465,
+    "frames": 257,
+    "durationMs": 16000,
+    "firstLastMeanChannelDifference": [
+      0.02026111111111111,
+      0.020225,
+      0.0202
+    ]
+  },
+  {
+    "path": "assets/activity/contributions-light.gif",
+    "bytes": 177757,
+    "frames": 264,
+    "durationMs": 16000,
+    "firstLastMeanChannelDifference": [
+      0.02019722222222222,
+      0.019758333333333333,
+      0.018127777777777777
+    ]
+  },
+  {
+    "path": "assets/bit/coding-dark.gif",
+    "bytes": 71264,
+    "frames": 84,
+    "durationMs": 4200,
+    "firstLastMeanChannelDifference": [
+      0.1599593919200333,
+      0.18887963348604747,
+      0.3031028738025823
+    ]
+  },
+  {
+    "path": "assets/bit/coding-light.gif",
+    "bytes": 63517,
+    "frames": 84,
+    "durationMs": 4200,
+    "firstLastMeanChannelDifference": [
+      0.2645512286547272,
+      0.22633798417326115,
+      0.04732403165347772
+    ]
+  },
+  {
+    "path": "assets/bit/companion-dark.gif",
+    "bytes": 267173,
+    "frames": 280,
+    "durationMs": 14000,
+    "firstLastMeanChannelDifference": [
+      0.7597875885047897,
+      0.7841784673052895,
+      0.8719804248229904
+    ]
+  },
+  {
+    "path": "assets/bit/companion-light.gif",
+    "bytes": 263008,
+    "frames": 280,
+    "durationMs": 14000,
+    "firstLastMeanChannelDifference": [
+      0.8537848812994585,
+      0.815936068304873,
+      0.6341107871720116
+    ]
+  },
+  {
+    "path": "assets/bit/happy-dark.gif",
+    "bytes": 73683,
+    "frames": 84,
+    "durationMs": 4200,
+    "firstLastMeanChannelDifference": [
+      0.12565077051228654,
+      0.1392909204498126,
+      0.20629425239483548
+    ]
+  },
+  {
+    "path": "assets/bit/happy-light.gif",
+    "bytes": 73747,
+    "frames": 84,
+    "durationMs": 4200,
+    "firstLastMeanChannelDifference": [
+      0.17477092877967512,
+      0.1527228238234069,
+      0.06874739691795086
+    ]
+  },
+  {
+    "path": "assets/bit/idle-dark.gif",
+    "bytes": 68700,
+    "frames": 84,
+    "durationMs": 4200,
+    "firstLastMeanChannelDifference": [
+      0.16599854227405247,
+      0.1948146605581008,
+      0.3090899625156185
+    ]
+  },
+  {
+    "path": "assets/bit/idle-light.gif",
+    "bytes": 66227,
+    "frames": 84,
+    "durationMs": 4200,
+    "firstLastMeanChannelDifference": [
+      0.27118908788005,
+      0.23315805914202414,
+      0.05385776759683465
+    ]
+  },
+  {
+    "path": "assets/bit/sleeping-dark.gif",
+    "bytes": 54874,
+    "frames": 80,
+    "durationMs": 4200,
+    "firstLastMeanChannelDifference": [
+      0.050760099958350686,
+      0.05062994585589338,
+      0.050421699291961684
+    ]
+  },
+  {
+    "path": "assets/bit/sleeping-light.gif",
+    "bytes": 55181,
+    "frames": 80,
+    "durationMs": 4200,
+    "firstLastMeanChannelDifference": [
+      0.060235318617242815,
+      0.06026134943773428,
+      0.05646084964598084
+    ]
+  },
+  {
+    "path": "assets/bit/winking-dark.gif",
+    "bytes": 87742,
+    "frames": 84,
+    "durationMs": 4200,
+    "firstLastMeanChannelDifference": [
+      0.28110683048729695,
+      0.309792794668888,
+      0.42136089129529364
+    ]
+  },
+  {
+    "path": "assets/bit/winking-light.gif",
+    "bytes": 87686,
+    "frames": 84,
+    "durationMs": 4200,
+    "firstLastMeanChannelDifference": [
+      0.3861932528113286,
+      0.3476936693044565,
+      0.18336109954185756
+    ]
+  }
+]
