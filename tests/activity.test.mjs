@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile,mkdir,rm,writeFile } from 'node:fs/promises';
 import { parseCalendar,repoSummary,streaks,explorer,generate } from '../scripts/generate-activity.mjs';
 import { poseFor,flatten,Springs } from '../scripts/vendor/bit-engine.ts';
+import {qualifyingRepos} from '../scripts/github-data.mjs';
 const fixture=(mutate=x=>x)=>Array.from({length:365},(_,i)=>{
  const date=new Date(Date.UTC(2025,0,i+1)).toISOString().slice(0,10);
  return mutate(`<td data-date="${date}" data-level="${i%5}" id="d${i}"></td><tool-tip for="d${i}">${i===0?'No':i===1?'1':i===2?'1,234':'2'} contributions on January 1st.</tool-tip>`,i);
@@ -35,7 +36,9 @@ test('streak uses the displayed window and tolerates an unfinished final day',()
 test('committed calendar agrees exactly with captured public source',async()=>{
  const snapshot=JSON.parse(await readFile('assets/activity/snapshot.json','utf8'));
  assert.deepEqual(snapshot.days,parseCalendar(await readFile('assets/activity/source-contributions.html','utf8')));
- assert.deepEqual(snapshot.repositories,repoSummary(JSON.parse(await readFile('assets/activity/source-repositories.json','utf8'))));
+ const repos=JSON.parse(await readFile('assets/activity/source-repositories.json','utf8'));
+ assert.equal(snapshot.repositories.publicRepositories,repos.length);
+ assert.equal(snapshot.repositories.nonForkRepositories,qualifyingRepos(repos).length);
 });
 test('explorer contains every actual date and exact count, without invented cells',async()=>{
  const snap=JSON.parse(await readFile('assets/activity/snapshot.json','utf8'));

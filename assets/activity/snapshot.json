@@ -1,7 +1,6 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "username": "fnzh-i",
-  "fetchedAt": "2026-12-08T13:47:57.123Z",
   "scope": "public-profile",
   "source": "https://github.com/users/fnzh-i/contributions",
   "days": [
@@ -1843,36 +1842,108 @@
   ],
   "repositories": {
     "publicRepositories": 25,
-    "nonForkRepositories": 19,
-    "languages": [
-      [
-        "TypeScript",
-        5
-      ],
-      [
-        "PHP",
-        3
-      ],
-      [
-        "Python",
-        3
-      ],
-      [
-        "JavaScript",
-        2
-      ],
-      [
-        "Java",
-        2
-      ],
-      [
-        "HTML",
-        1
-      ],
-      [
-        "Kotlin",
-        1
-      ]
+    "nonForkRepositories": 18
+  },
+  "languages": {
+    "totalBytes": 3903326,
+    "repositories": 18,
+    "policy": "Owned public non-fork repositories, including archived; profile repository excluded. GitHub Linguist bytes.",
+    "items": [
+      {
+        "name": "TypeScript",
+        "bytes": 1403571,
+        "percentage": 35.95833399516207
+      },
+      {
+        "name": "PHP",
+        "bytes": 708209,
+        "percentage": 18.143731781562696
+      },
+      {
+        "name": "Python",
+        "bytes": 661221,
+        "percentage": 16.939937888867085
+      },
+      {
+        "name": "HTML",
+        "bytes": 306480,
+        "percentage": 7.851765391873494
+      },
+      {
+        "name": "Blade",
+        "bytes": 288294,
+        "percentage": 7.38585503747317
+      },
+      {
+        "name": "Java",
+        "bytes": 250908,
+        "percentage": 6.428056483112095
+      },
+      {
+        "name": "CSS",
+        "bytes": 154571,
+        "percentage": 3.959981820631943
+      },
+      {
+        "name": "JavaScript",
+        "bytes": 115219,
+        "percentage": 2.951815964129053
+      },
+      {
+        "name": "Hack",
+        "bytes": 7241,
+        "percentage": 0.18550846124561465
+      },
+      {
+        "name": "Kotlin",
+        "bytes": 3842,
+        "percentage": 0.09842887834631286
+      },
+      {
+        "name": "Swift",
+        "bytes": 2466,
+        "percentage": 0.06317689068245902
+      },
+      {
+        "name": "Dockerfile",
+        "bytes": 1014,
+        "percentage": 0.025977845560427183
+      },
+      {
+        "name": "SCSS",
+        "bytes": 290,
+        "percentage": 0.007429561353573849
+      }
     ]
-  }
+  },
+  "statistics": {
+    "totalStars": 8,
+    "totalCommits": 671,
+    "totalPullRequests": 133,
+    "totalIssues": 2,
+    "contributedRepositoriesLastYear": 20,
+    "commitScope": "Public indexed commit search results, all available index history; not GitHub contribution-calendar commit totals.",
+    "yearFrom": "2025-12-09",
+    "yearTo": "2026-12-08",
+    "unavailable": {}
+  },
+  "streaks": {
+    "current": {
+      "days": 10,
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-08"
+    },
+    "longest": {
+      "days": 45,
+      "startDate": "2026-10-14",
+      "endDate": "2026-11-27"
+    },
+    "total": 1195,
+    "coverage": {
+      "from": "2025-12-07",
+      "to": "2026-12-08"
+    }
+  },
+  "fetchedAt": "2026-12-08T15:12:36.144Z",
+  "dataHash": "1a2cb8ccc22a452c8a315059ccbd1c70e2c2d765bd240c5e9e9020d96b121993"
 }

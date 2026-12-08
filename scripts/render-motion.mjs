@@ -6,7 +6,6 @@ import { execFileSync } from 'node:child_process';
 import { poseFor,flatten,path,POSE,Springs } from './vendor/bit-engine.ts';
 import { BitJump } from './vendor/bitJump.ts';
 import { themes,svg,bit } from './design.mjs';
-import { explorer } from './generate-activity.mjs';
 
 const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE});
 const page=await browser.newPage({viewport:{width:1200,height:300},deviceScaleFactor:1});
@@ -54,24 +53,5 @@ for(const theme of Object.keys(themes)) {
   const p=flatten(poseFor(name==='companion'?'idle':expression));
   await writeFile(`assets/bit/${name}-${theme}.svg`,svg(140,140,`BIT / ${name}`,visual(theme,p)));
  }
- const firstDay=new Date(snapshot.days[0].date+'T00:00:00Z').getUTCDay();
- const location=i=>({x:66+Math.floor((i+firstDay)/7)*20-11,y:100+((i+firstDay)%7)*20-44});
- const peaks=snapshot.days.map((d,i)=>({...d,i})).sort((a,b)=>b.count-a.count).slice(0,5).sort((a,b)=>a.i-b.i);
- const quiet=snapshot.days.findIndex(d=>d.count===0),route=[0,...peaks.map(d=>d.i),quiet,0];
- const duration=16,interval=duration/(route.length-1),jump=new BitJump(location(0)),s=new Springs(flatten(poseFor('idle'))),rig=new Springs([1,1,0,0]),dotRig=new Springs([0,0,0]);
- let last=-1;
- // Keep the accurate grid and its per-day labels, replace only the mascot layer.
- const base=explorer(snapshot,theme,false).replace(/<g class="static"[\s\S]*<\/g><\/svg>/,'');
- await frames('contributions',theme,duration,(time)=>{
-  const segment=Math.min(route.length-2,Math.floor(time/interval)),age=time-segment*interval;
-  if(segment!==last){jump.start(location(route[segment+1]),time*1000);for(const curve of jump.curves){curve.c1.y=Math.max(52,curve.c1.y);curve.c2.y=Math.max(52,curve.c2.y);}last=segment;}
-  const move=jump.sample(time*1000),targetDay=snapshot.days[route[segment+1]];
-  let e=targetDay.count===0?'sleepy':targetDay.level===4?'happy':'coding';
-  if(segment===route.length-2&&age>1)e='wink';
-  if(segment===route.length-2&&age>interval-.7)e='idle';
-  const v=s.step(flatten(poseFor(e)),dt),m=rig.step([move.scaleX,move.scaleY,move.lift,move.tilt],dt,190,26);
-  const d=dotRig.step([move.dotX,move.dotY,v[POSE.lift]*.18],dt,100,17);
-  return base+`<g transform="translate(${jump.position.x} ${jump.position.y}) scale(.28)">${visual(theme,v,[move.gazeX,move.gazeY],1,{...move,scaleX:m[0],scaleY:m[1],lift:m[2],tilt:m[3],dotX:d[0],dotY:d[1],dotFollow:d[2]},time)}</g></svg>`;
- },1200,300);
 }
 } finally {await browser.close();}

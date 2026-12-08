@@ -1,210 +1,80 @@
-# FN.SH GitHub profile visual redesign
+# FN.SH profile redesign and BIT contribution engine
 
-Implemented locally on `feat/fnsh-profile-visual-redesign`, created from fetched `origin/main`. No commit, push, pull request, merge, or publication was performed.
+Implemented locally on `feat/fnsh-profile-visual-redesign`, continuing from the existing `0ffceee` baseline. No changes in this pass were committed, pushed, merged, published, or used to enable remote automation. PersonalPortfolio remained read-only.
 
-## Result
+## Delivered
 
-The README now extends the portfolio's Swiss editorial identity with adaptive outlined header banners, original BIT artwork, two restrained animated appearances, three authentic product showcases, monochrome technology strips, a dated contribution explorer, hidden fictional character documentation, and a compact sleeping-BIT footer. Important professional information and project descriptions remain selectable Markdown.
+- Adaptive, outlined FN.SH branding, genuine product artwork, verified links, custom technology strips, selectable professional information, approved copy, hidden source comment, fictional release notes, and contact actions.
+- Animated light/dark desktop/mobile headers, original BIT SVGs, twelve original poses and eight extended eating poses per theme, an eating reference, reduced-motion alternatives, and animated sleeping footers.
+- One live Komarev counter using the original `fnzh-i` identity, with no hardcoded production number or replacement tracking service.
+- Separate adaptive streak, GitHub overview, and language-byte cards in the required order.
+- A full-calendar consumption engine with deterministic serpentine traversal, curved jumps, anticipation, gaze, original numeric springs, squash/stretch, mouth morphing, attraction, biting, chewing, high-activity particles, neutral consumed-cell trail, milestone reactions, completion, restoration, and reset.
+- Shared public data retrieval with pagination, response validation, public visibility filters, bounded retries, complete-result checks, meaningful unavailable states, input captures, data hashing, and atomic validated output replacement.
+- A consolidated six-hour Actions workflow with read-only generation, artifact output, and a separate explicitly gated publication job for the `profile-assets` branch. Initial URL activation is prepared and remains unapplied.
 
-The old anime image, badge wall, Dracula widgets, contribution snake, profile-view counter, empty social destination, obsolete project, and active-building status were removed. Current status is **Between deployments.** Approved taglines, philosophy, contact email, and fictional release notes are preserved. Sections run consistently from 01 through 07.
+## Streak refinements
 
-## Verified source reuse
+BIT now straddles the ring's top opening. The cobalt outline uses a 10-unit stroke with rounded ends. The streak number is centered on both axes at the ring's actual center, including mobile. Screenshots: `previews/streak-ring-light.png`, `streak-ring-dark.png`, and full mobile streak previews.
 
-The local PersonalPortfolio repository was inspected directly and treated read-only. Original BIT master SVGs, exact facial poses, numeric springs, cubic flight planning, squash/stretch parameters, fonts, themes, dot-grid configuration, product screenshots/artwork, descriptions, technology evidence, links, and dialogue informed the implementation. `assets/SOURCES.md` records provenance and `assets/source-manifest.json` hashes committed inputs.
+## Actual data and coverage
 
-Geist and Geist Mono display text is converted to paths in branding/icon SVGs for consistent image rendering. Original font files and OFL notices remain available. Technology vector paths come from Simple Icons v15.0.0 under CC0. Current portfolio tokens take precedence over the specification's illustrative palette; BIT's original dark status dot retains its own token.
+Snapshot: `2026-12-08T15:12:36.144Z`; annotations use Asia/Manila. Calendar dates remain GitHub's original dates.
 
-Notako is the full-width primary card; NotedBro and DolpHub appear underneath. Screenshots are complete resized copies of the portfolio images, with no invented interface content. DolpHub's shared ownership and the author's frontend contribution are explicitly identified. Next.js is included because it is used in DolpHub.
+| Metric | Verified value | Meaning |
+| --- | ---: | --- |
+| Displayed contributions | 1,195 | 2025-12-07 through 2026-12-08; 367 displayed days |
+| Active days | 168 | Every nonzero calendar day |
+| Current streak | 10 days | 2026-11-29 through 2026-12-08 |
+| Longest in window | 45 days | 2026-10-14 through 2026-11-27 |
+| Stars | 8 | Current stars on included owned public non-fork repositories |
+| Public indexed commits | 671 | GitHub's complete public commit-search count, not a lifetime calendar commit total |
+| Public authored pull requests | 133 | Available public search index, open and closed |
+| Public authored issues | 2 | Available public search index, open and closed |
+| Contributed repositories | 20 | 2025-12-09 through 2026-12-08; indexed authored commits or issues/PRs opened, excluding reviews/discussions |
+| Included language bytes | 3,903,326 | 18 owned public non-fork repositories; archived originals included, profile repo excluded |
 
-## Motion and activity
+Language names, order, percentages, bars, and Other derive from actual byte responses. Display percentages sum to 100.00%; bar widths use unrounded fractions. The calendar can include anonymous private activity intentionally shown publicly. Private repository names, URLs, source, credentials, and confidential activity are not queried or displayed.
 
-Original light/dark BIT SVGs remain unmodified. Idle, coding, happy, winking, sleeping, and a 14-second companion loop have light/dark GIF and static SVG exports. The exporter retains cubic facial interpolation and original spring constants, blink duration, bounded gaze, restrained rotation, body breathing, squash/stretch, and separate status-dot spring lag. Website interactions become a deterministic prerecorded sequence.
+The public calendar is always fetched without authentication. Anonymous API rate limits were encountered; an existing GitHub CLI session was then used for explicitly public API requests. No token value was exposed or printed. Production generation uses the standard read-only Actions token with the same public filters.
 
-The 16-second contribution explorer visits real activity peaks, reacts with coding/happy expressions, rests near a quiet cell, winks, and returns along a closed route. Curves are bounded below the caption. Light/dark GIFs are used in the README; animated SVG and static SVG alternatives are also supplied. Reduced-motion picture sources select still images.
+## Consumption correctness and performance
 
-Public snapshot: `2026-12-08T13:47:57.123Z`; `2025-12-07` through `2026-12-08`; **367 days**, **1,195 publicly displayed contributions**, **25 public repositories**. Counts come from exact GitHub tooltips and the unauthenticated public REST API. Anonymous private activity may be included when publicly enabled; private repository information is never requested. Contribution totals are not commit totals.
+Every active day is included once per cycle. Each bite adds its actual count, yielding exactly 1,195 consumed contributions and 168 cleared days at completion. Source data remains unchanged. The calendar and counters reset for the next cycle.
 
-The daily GitHub Actions workflow replaces the old snake job. At 03:17 UTC / 11:17 Manila it fetches actual public data, renders activity GIFs, validates files, and uploads a review artifact. It has read-only repository permission and does not publish directly to a protected branch. The owner reviews and merges generated asset updates. Failed retrieval retains the previous good snapshot; no zero-filled substitute is generated.
+The production cycle is 82.5 seconds and 2,475 frames. The measured GIF cadence averages 30 fps; self-contained SVG motion is sampled at 30 Hz. Viewer playback is not guaranteed. Header loops are 14 seconds; sleeping footers are 6.3 seconds. The older standalone library GIFs retain their separately measured 20 fps cadence.
+
+Desktop explorer GIFs are 3,092,419 / 3,079,958 bytes; mobile variants are 1,641,903 / 1,624,282 bytes. The largest new header is 695,679 bytes; footers stay below 50 KB. Only the explorer is an extended animation. Delta encoding and a fixed palette keep files compact. Source SVG animation alternatives are approximately 2.5 MB per variant and contain no JavaScript or remote resources.
 
 ## Actual validation
 
-- `npm test`: **12 tests passed**, including exact parsing, sorted dates, missing tooltips, invalid/duplicate/partial calendars, public-only repository payloads, fork exclusion, windowed streaks, captured-source equality, exact per-day explorer labels, network-failure fallback retention, original facial geometry, and spring stability.
-- `npm run validate`: **16,770 checks passed**, no failures. Includes README paths, SVG syntax/safety, original body/eye/dot construction, required copy, source hashes, actual calendar labels, GIF frame counts, loop metadata, file sizes, and visible frame differences.
-- Live `node scripts/generate-activity.mjs`: succeeded using unauthenticated public endpoints. Data equals the captured raw responses.
-- GitHub's actual Markdown API rendered the final README after explicit transmission approval. It retained picture/source elements, theme/mobile/reduced-motion media queries, relative images, and both details sections.
-- Chromium rendered that sanitized HTML at 1280 px desktop and 390 px mobile in both light and dark appearance. **All four viewports passed** image loading, nonempty alt text, correct theme/mobile source selection, no page overflow, and two functioning collapsible sections.
-- Reduced-motion checks passed in all four viewports after allowing image source selection to settle. Animated image sources switched to static SVGs.
-- GIF and standalone animated-SVG playback checks both passed locally. GIFs contain 14-second companion and 16-second explorer loops. Frame evidence is in `previews/animation-validation.json`.
-- **11 external destinations returned HTTP 200**, including product, source, contact-platform, portfolio, and project detail destinations. See `previews/link-validation.json`. The email address was checked against the explicit request; no message was sent.
-- Workflow YAML parsed successfully. The generator, tests, renderer, and validation commands were exercised locally; hosted Actions has not run because nothing was published.
-- `git diff --check` passed.
-- Light/dark desktop, mobile, and expanded-details PNGs were rendered. Desktop and dark mobile/expanded screenshots were visually inspected; no clipping or overflow was observed. Mobile-specific branding and logo strips prevent the desktop lettering from shrinking excessively.
+- **29 unit tests passed**: exact tooltip counts, malformed/partial/duplicate data, public scope, repository pagination, forks, archived/empty repositories, byte aggregation, rounding, unavailable-data distinction, retry/backoff, leap-day streaks, stale streaks, retained fallback data, deterministic routes, exact daily increments, source immutability, sparse/dense/empty calendars, compatible expression topology, curved bounded motion, and identical restored pose.
+- **All asset readback checks passed**: real local paths, SVG syntax and safe content, original BIT geometry, source hashes, exact per-day labels, receipt totals, every active date, GIF size/loop/frame behavior, and pixel-identical first/last explorer frames.
+- The full offline pipeline completed: data/cards → SVG and GIF export → staging validation → atomic replacement. A failed staging validation retained the previous set; after the palette and staging-check corrections the full pipeline passed.
+- Live public retrieval succeeded and every reported metric is reproducible from captured public inputs. Search responses explicitly reported complete results. No screenshot/example statistics were used.
+- GitHub's actual Markdown API rendered the final README. Its sanitized HTML retained adaptive pictures, mobile/reduced-motion sources, relative images, and both collapsible sections.
+- **Six Chromium viewports passed**: light/dark at 1280 px, 390 px, and 320 px. Image loading, alt text, correct theme/mobile selection, no horizontal overflow, and reduced-motion switching passed.
+- GIF and animated-SVG playback passed locally. Four dedicated streak previews passed the open-ring/thickness checks. The final centered number and both theme ring crops were visually inspected.
+- The Komarev integration uses the original username and provider. Final automated previews intercept both direct Komarev and Camo URLs and reuse a captured response; they do not forward counter requests. No counter value was hardcoded into the production README or branding.
+- The prior 11 product/social/portfolio destination checks returned HTTP 200; those destinations were preserved. The counter integration was checked successfully as a separate dynamic SVG. No email or other message was sent.
+- Workflow YAML parsed with `generate` and `publish` jobs. No remote workflow execution or publication was attempted.
+- `git diff --check` passed. Final screenshots, browser results, animation measurements, and the consumption contact sheet are under `previews/`.
 
-All 14 GIF assets are below 270 KB each. The largest is 267,173 bytes. Source screenshots and generated showcase WebPs retain their product colors. All README images are local; no third-party statistics/image widget is loaded.
+## Workflow activation remains unverified and disabled
 
-## Files not changed
+Generation is scheduled every six hours at minute 17 and can be dispatched manually after authorized publication. The default generation job has `contents: read`. Only the separate publish job has `contents: write`, and it requires a default-branch non-PR run plus explicit owner opt-in through `PROFILE_ASSET_PUBLICATION=enabled`.
 
-No PersonalPortfolio files, remote branches, hosted profile, or unrelated project files were intentionally modified. The profile's pre-existing untracked `.DS_Store` and the portfolio's pre-existing modified `.DS_Store` were preserved. The new `.gitignore` hides OS metadata and local rendering caches.
+No repository variable, hosted workflow, remote branch, or live README was changed. The actual README currently uses existing relative assets. Once explicitly authorized, the first output publication and one-time verified link activation allow later successful scheduled runs to update the profile without manual README edits. The helper checks that every generated URL exists before proposing changes. It was not run.
 
 ## Remaining limits
 
-- The hosted repository README, GitHub Camo image proxy, site-specific theme behavior, and autoplay controls have not been tested on a published branch. The actual Markdown API HTML and local browser rendering were tested; no live-profile compatibility claim is made.
-- GitHub may map picture theme selection differently from browser appearance in some UI versions. Both themes and explicit static alternatives are available.
+- Hosted GitHub delivery/Camo for the new generated assets, site autoplay behavior, remote Actions, and scheduled publication remain untested because publication was explicitly withheld.
+- Statistics are dated snapshots, not continuously live. GitHub caching may delay visibility. Unchanged data retains its prior data-update timestamp.
+- Public indexed commit/search totals are not complete lifetime contribution history. Contributed-repository coverage excludes review/discussion-only activity. Longest streak is limited to the captured calendar.
 - Safari, Firefox, physical devices, and assistive-technology sessions were not tested.
-- The daily job generates downloadable assets; the displayed profile updates only after the owner reviews and merges an update. This preserves the explicit no-publication instruction and protected-branch workflow.
-- Calendar data is a snapshot of the publicly displayed window, not lifetime/private commit history. Unavailable private or lifetime statistics were not fabricated.
-- Repository primary-language counts are not language-byte totals or proficiency scores.
+- The portfolio's current dark interface accent is `#91A6FF`, subtle borders are `#D9D8D2` / `#303030`, and BIT's original dark status dot is `#7893FF`. These verified tokens take precedence over illustrative specification colors.
 
-## File inventory
+## Files and source record
 
-Modified: `README.md`. Removed: `.github/workflows/snake.yml`. Added: the other files below.
+See `assets/SOURCES.md` for provenance, `assets/source-manifest.json` for copied-input hashes, and `scripts/README.md` for reproducible commands and metric definitions. `previews/changed-files.txt` lists every created, modified, and removed file in this pass.
 
-- `.gitignore`
-- `package.json`
-- `README.md`
-- `report.md`
-- `.github/workflows/contributions.yml`
-- `assets/.DS_Store`
-- `assets/SOURCES.md`
-- `assets/activity/contributions-dark-static.svg`
-- `assets/activity/contributions-dark.gif`
-- `assets/activity/contributions-dark.svg`
-- `assets/activity/contributions-light-static.svg`
-- `assets/activity/contributions-light.gif`
-- `assets/activity/contributions-light.svg`
-- `assets/activity/snapshot.json`
-- `assets/activity/source-contributions.html`
-- `assets/activity/source-repositories.json`
-- `assets/activity/stats-dark.svg`
-- `assets/activity/stats-light.svg`
-- `assets/bit/coding-dark.gif`
-- `assets/bit/coding-dark.svg`
-- `assets/bit/coding-light.gif`
-- `assets/bit/coding-light.svg`
-- `assets/bit/companion-dark.gif`
-- `assets/bit/companion-dark.svg`
-- `assets/bit/companion-light.gif`
-- `assets/bit/companion-light.svg`
-- `assets/bit/dialogue-dark.svg`
-- `assets/bit/dialogue-light.svg`
-- `assets/bit/expression-reference.svg`
-- `assets/bit/happy-dark.gif`
-- `assets/bit/happy-dark.svg`
-- `assets/bit/happy-light.gif`
-- `assets/bit/happy-light.svg`
-- `assets/bit/idle-dark.gif`
-- `assets/bit/idle-dark.svg`
-- `assets/bit/idle-light.gif`
-- `assets/bit/idle-light.svg`
-- `assets/bit/monochrome.svg`
-- `assets/bit/original-dark.svg`
-- `assets/bit/original-light.svg`
-- `assets/bit/sleeping-dark.gif`
-- `assets/bit/sleeping-dark.svg`
-- `assets/bit/sleeping-light.gif`
-- `assets/bit/sleeping-light.svg`
-- `assets/bit/winking-dark.gif`
-- `assets/bit/winking-dark.svg`
-- `assets/bit/winking-light.gif`
-- `assets/bit/winking-light.svg`
-- `assets/branding/fonts/geist-OFL.txt`
-- `assets/branding/fonts/geist-latin.woff2`
-- `assets/branding/fonts/geist-mono-latin.woff2`
-- `assets/branding/fonts/geistmono-OFL.txt`
-- `assets/branding/footer-dark.svg`
-- `assets/branding/footer-light.svg`
-- `assets/branding/header-dark.svg`
-- `assets/branding/header-light.svg`
-- `assets/branding/header-mobile-dark.svg`
-- `assets/branding/header-mobile-light.svg`
-- `assets/projects/dolphub-showcase.webp`
-- `assets/projects/notako-showcase.webp`
-- `assets/projects/notedbro-showcase.webp`
-- `assets/projects/source/dolphub-logo.svg`
-- `assets/projects/source/dolphub.png`
-- `assets/projects/source/notako-background.webp`
-- `assets/projects/source/notako-icon.webp`
-- `assets/projects/source/notako.png`
-- `assets/projects/source/notedbro-logo.webp`
-- `assets/projects/source/notedbro.png`
-- `assets/source-manifest.json`
-- `assets/technology/LICENSE.md`
-- `assets/technology/backend-dark.svg`
-- `assets/technology/backend-light.svg`
-- `assets/technology/backend-mobile-dark.svg`
-- `assets/technology/backend-mobile-light.svg`
-- `assets/technology/data-dark.svg`
-- `assets/technology/data-light.svg`
-- `assets/technology/data-mobile-dark.svg`
-- `assets/technology/data-mobile-light.svg`
-- `assets/technology/frontend-dark.svg`
-- `assets/technology/frontend-light.svg`
-- `assets/technology/frontend-mobile-dark.svg`
-- `assets/technology/frontend-mobile-light.svg`
-- `assets/technology/logos/androidstudio.svg`
-- `assets/technology/logos/bootstrap.svg`
-- `assets/technology/logos/cplusplus.svg`
-- `assets/technology/logos/css.svg`
-- `assets/technology/logos/docker.svg`
-- `assets/technology/logos/express.svg`
-- `assets/technology/logos/figma.svg`
-- `assets/technology/logos/firebase.svg`
-- `assets/technology/logos/git.svg`
-- `assets/technology/logos/html5.svg`
-- `assets/technology/logos/javascript.svg`
-- `assets/technology/logos/kotlin.svg`
-- `assets/technology/logos/laravel.svg`
-- `assets/technology/logos/linux.svg`
-- `assets/technology/logos/mysql.svg`
-- `assets/technology/logos/n8n.svg`
-- `assets/technology/logos/nextdotjs.svg`
-- `assets/technology/logos/nginx.svg`
-- `assets/technology/logos/nodedotjs.svg`
-- `assets/technology/logos/php.svg`
-- `assets/technology/logos/postgresql.svg`
-- `assets/technology/logos/postman.svg`
-- `assets/technology/logos/python.svg`
-- `assets/technology/logos/react.svg`
-- `assets/technology/logos/sqlite.svg`
-- `assets/technology/logos/supabase.svg`
-- `assets/technology/logos/swift.svg`
-- `assets/technology/logos/tailwindcss.svg`
-- `assets/technology/logos/typescript.svg`
-- `assets/technology/mobile-dark.svg`
-- `assets/technology/mobile-light.svg`
-- `assets/technology/mobile-mobile-dark.svg`
-- `assets/technology/mobile-mobile-light.svg`
-- `assets/technology/tools-dark.svg`
-- `assets/technology/tools-light.svg`
-- `assets/technology/tools-mobile-dark.svg`
-- `assets/technology/tools-mobile-light.svg`
-- `previews/animation-validation.json`
-- `previews/dark-desktop-expanded.png`
-- `previews/dark-desktop.png`
-- `previews/dark-mobile-expanded.png`
-- `previews/dark-mobile.png`
-- `previews/github-markdown-LICENSE`
-- `previews/github-markdown.css`
-- `previews/light-desktop-expanded.png`
-- `previews/light-desktop.png`
-- `previews/light-mobile-expanded.png`
-- `previews/light-mobile.png`
-- `previews/link-validation.json`
-- `previews/readme.html`
-- `previews/validation.json`
-- `scripts/.DS_Store`
-- `scripts/README.md`
-- `scripts/build-assets.py`
-- `scripts/design.mjs`
-- `scripts/encode-gif.py`
-- `scripts/generate-activity.mjs`
-- `scripts/preview.mjs`
-- `scripts/render-motion.mjs`
-- `scripts/requirements.txt`
-- `scripts/runtime-playwright.mjs`
-- `scripts/validate.py`
-- `scripts/vendor/bit-engine.ts`
-- `scripts/vendor/bitJump.ts`
-- `scripts/vendor/bitMovement.ts`
-- `scripts/write-readme.py`
-- `tests/activity.test.mjs`
+The old prototype contribution outputs and artifact-only workflow were replaced. Reused product source screenshots, original BIT master SVGs, fonts/licenses, and unrelated changes were preserved. The reference repository retains only its pre-existing modified `.DS_Store` status.

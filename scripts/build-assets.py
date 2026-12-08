@@ -42,7 +42,7 @@ def bit(theme,x,y,size=140,sleep=False):
  s=(ROOT/f'assets/bit/original-{theme}.svg').read_text();body=re.sub(r'^.*?<title>.*?</title>','',s).replace('</svg>','')
  if sleep:
   t=THEMES[theme];body=f'<rect x="20" y="24" width="100" height="100" rx="22" fill="{t["fg"]}"/><path d="M40 81H54 M80 81H96" stroke="{t["bg"]}" stroke-width="5" stroke-linecap="round"/>'+text('Zzz...',78,22,14,t['muted'],mono=True)
- return f'<g transform="translate({x} {y}) scale({size/140})">{body}</g>'
+ return f'<g data-bit="true" transform="translate({x} {y}) scale({size/140})">{body}</g>'
 def grid(t,w,h):
  return f'<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="{t["fg"]}" opacity=".18"/></pattern></defs><rect width="{w}" height="{h}" fill="{t["bg"]}"/><path d="M0 0H240V{h}H0Z M{w-240} 0H{w}V{h}H{w-240}Z" fill="url(#dots)"/>'
 def build_branding():

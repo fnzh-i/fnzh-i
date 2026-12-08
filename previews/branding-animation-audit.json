@@ -1,0 +1,58 @@
+[
+  {
+    "path": "assets/branding/header-animated-light.gif",
+    "frames": 420,
+    "durationMs": 14000,
+    "averageFps": 30.0,
+    "bytes": 691545
+  },
+  {
+    "path": "assets/branding/header-animated-mobile-light.gif",
+    "frames": 420,
+    "durationMs": 14000,
+    "averageFps": 30.0,
+    "bytes": 511073
+  },
+  {
+    "path": "assets/branding/header-animated-dark.gif",
+    "frames": 420,
+    "durationMs": 14000,
+    "averageFps": 30.0,
+    "bytes": 695679
+  },
+  {
+    "path": "assets/branding/header-animated-mobile-dark.gif",
+    "frames": 420,
+    "durationMs": 14000,
+    "averageFps": 30.0,
+    "bytes": 499731
+  },
+  {
+    "path": "assets/branding/footer-animated-light.gif",
+    "frames": 189,
+    "durationMs": 6300,
+    "averageFps": 30.0,
+    "bytes": 48487
+  },
+  {
+    "path": "assets/branding/footer-animated-dark.gif",
+    "frames": 189,
+    "durationMs": 6300,
+    "averageFps": 30.0,
+    "bytes": 48423
+  },
+  {
+    "path": "assets/bit/eating-reference-light.gif",
+    "frames": 168,
+    "durationMs": 5600,
+    "averageFps": 30.000000000000004,
+    "bytes": 243351
+  },
+  {
+    "path": "assets/bit/eating-reference-dark.gif",
+    "frames": 168,
+    "durationMs": 5600,
+    "averageFps": 30.000000000000004,
+    "bytes": 239319
+  }
+]

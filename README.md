@@ -1,12 +1,31 @@
-<!-- Local visual assets. Sources and reproduction: assets/SOURCES.md and scripts/README.md. -->
+<!--
+  You inspected the source.
+
+  Either you're curious, a developer,
+  or my next technical interviewer.
+
+  Welcome.
+
+  Professionally engineered.
+  Questionably documented.
+-->
 <a href="https://fnsh.dev">
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/branding/header-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/branding/header-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/branding/header-dark.svg">
-  <img src="assets/branding/header-light.svg" alt="FN.SH — Evert Matthew Matias. Full Stack Software Engineer. Manila, Philippines. Professionally engineered. Questionably documented." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/branding/header-mobile-dark.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/branding/header-mobile-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/branding/header-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/branding/header-light.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/branding/header-animated-mobile-dark.gif">
+  <source media="(max-width: 600px)" srcset="assets/branding/header-animated-mobile-light.gif">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/branding/header-animated-dark.gif">
+  <img src="assets/branding/header-animated-light.gif" alt="FN.SH — Evert Matthew Matias. Full Stack Software Engineer. Manila, Philippines. Professionally engineered. Questionably documented." width="100%">
 </picture>
 </a>
+
+<p><code>STATUS: BETWEEN DEPLOYMENTS.</code> · <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=fnzh-i&amp;label=PROFILE+VIEWS&amp;color=91A6FF&amp;style=flat-square">
+  <img src="https://komarev.com/ghpvc/?username=fnzh-i&amp;label=PROFILE+VIEWS&amp;color=2345E8&amp;style=flat-square" alt="GitHub profile views — recorded hits, not unique visitors" width="170">
+</picture></p>
 
 [Portfolio ↗](https://fnsh.dev) · [Email](mailto:fanshi.dev@gmail.com) · [GitHub](https://github.com/fnzh-i) · [Discord](https://discord.com/users/603162667825365012)
 
@@ -21,16 +40,18 @@ I build interfaces with intention and the systems behind them: native iOS apps, 
 
 <a href="https://fnsh.dev">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/bit/companion-dark.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/bit/companion-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/bit/companion-dark.gif">
-  <img src="assets/bit/companion-light.gif" alt="BIT cycles through idle, curiosity, coding, happiness, and a wink." width="96">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bit/original-dark.svg">
+  <img src="assets/bit/original-light.svg" alt="BIT — The Digital Companion. Original asymmetric face." width="80">
 </picture>
 </a>
 
 ## 02 / SELECTED WORK
 
 ### Built. Shipped. In use.
+
+Independent software products, engineered from concept to release.
+
+`THREE PRODUCTS. DIFFERENT PURPOSES.`
 
 <a href="https://apps.apple.com/ph/app/notako/id6806778468">
   <img src="assets/projects/notako-showcase.webp" alt="Notako — real iOS Tasks screen with grouped tasks and daily progress. Make the grind feel like a game." width="100%">
@@ -62,6 +83,8 @@ DolpHub is collaborative work; my contribution covers frontend pages, public por
   <img src="assets/technology/frontend-light.svg" alt="React, TypeScript, Next.js, Tailwind CSS, JavaScript, HTML, CSS" width="100%">
 </picture>
 
+React, TypeScript, Next.js, Tailwind CSS, JavaScript, HTML, CSS.
+
 **Backend and API Systems**
 
 <picture>
@@ -70,6 +93,8 @@ DolpHub is collaborative work; my contribution covers frontend pages, public por
   <source media="(prefers-color-scheme: dark)" srcset="assets/technology/backend-dark.svg">
   <img src="assets/technology/backend-light.svg" alt="Laravel, PHP, Node.js, Express, Python" width="100%">
 </picture>
+
+Laravel, PHP, Node.js, Express, Python.
 
 **Mobile Development**
 
@@ -80,6 +105,8 @@ DolpHub is collaborative work; my contribution covers frontend pages, public por
   <img src="assets/technology/mobile-light.svg" alt="Swift, SwiftUI, Kotlin, Android Studio" width="100%">
 </picture>
 
+Swift, SwiftUI, Kotlin, Android Studio.
+
 **Data and Infrastructure**
 
 <picture>
@@ -88,6 +115,8 @@ DolpHub is collaborative work; my contribution covers frontend pages, public por
   <source media="(prefers-color-scheme: dark)" srcset="assets/technology/data-dark.svg">
   <img src="assets/technology/data-light.svg" alt="MySQL, PostgreSQL, Docker, Firebase, Supabase, Linux" width="100%">
 </picture>
+
+MySQL, PostgreSQL, Docker, Firebase, Supabase, Linux.
 
 **Development Tools**
 
@@ -98,44 +127,75 @@ DolpHub is collaborative work; my contribution covers frontend pages, public por
   <img src="assets/technology/tools-light.svg" alt="Git, Postman, Figma, n8n" width="100%">
 </picture>
 
+Git, Postman, Figma, n8n.
+
+Also used across the existing toolkit: Bootstrap, Socket.IO, SwiftData, Java, AWS, C++, Claude Code, Codex, and Cursor.
+
 Next.js is used in DolpHub. SwiftUI and SwiftData power Notako. Tools follow the problem.
 
 ## 04 / GITHUB ACTIVITY
 
 ### A practice of building.
 
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity/streak-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/activity/streak-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/streak-dark.svg">
+  <img src="assets/activity/streak-light.svg" alt="Total displayed contributions, current streak, longest streak in the dated calendar window, and their date ranges." width="100%">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity/stats-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/activity/stats-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/stats-dark.svg">
+  <img src="assets/activity/stats-light.svg" alt="Public GitHub overview: stars, indexed commits, authored pull requests, authored issues, and distinct contributed repositories in the last 365 days." width="100%">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity/languages-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/activity/languages-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/languages-dark.svg">
+  <img src="assets/activity/languages-light.svg" alt="Most used languages calculated from actual source byte totals in included public repositories; not proficiency." width="100%">
+</picture>
+
 <a href="https://github.com/fnzh-i?tab=overview">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/activity/contributions-dark-static.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity/contributions-light-static.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/contributions-dark.gif">
-  <img src="assets/activity/contributions-light.gif" alt="BIT explores the actual public GitHub contribution calendar, jumping between days and reacting to activity." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity/bit-explorer-static-mobile-dark.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/activity/bit-explorer-static-mobile-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/activity/bit-explorer-static-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity/bit-explorer-static-light.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity/bit-explorer-mobile-dark.gif">
+  <source media="(max-width: 600px)" srcset="assets/activity/bit-explorer-mobile-light.gif">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/bit-explorer-dark.gif">
+  <img src="assets/activity/bit-explorer-light.gif" alt="BIT consumes each active contribution day exactly once; simulated counters use actual daily counts." width="100%">
 </picture>
 </a>
 
-Actual publicly displayed contribution history, captured in a dated snapshot. GitHub may include anonymous private activity when the profile owner enables it. No private repository information is requested. [Live calendar ↗](https://github.com/fnzh-i) · [Static view](assets/activity/contributions-light-static.svg)
+BIT eats a simulated copy of **every active day**. Each bite adds that day's actual count; GitHub history stays intact. [Static calendar](assets/activity/bit-explorer-static-light.svg) · [Data snapshot](assets/activity/snapshot.json)
 
 <details>
 <summary><code>$ git log --stats</code></summary>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/stats-dark.svg">
-  <img src="assets/activity/stats-light.svg" alt="Public repository counts, repository primary language distribution, and contribution streaks within the captured calendar window." width="100%">
-</picture>
-
-Repository language distribution describes repositories, **not proficiency**. Contribution totals are not commit totals. Streaks use the displayed window and the snapshot's last date; they are not live counters.
-
-If refresh fails, the last successful snapshot stays in place. [Data and refresh notes](scripts/README.md#activity-data).
+- Contributions and streaks use the dated public profile calendar, including anonymous private activity if publicly enabled. Longest streak means longest **inside that window**.
+- Stars cover owned public non-fork repositories, excluding this profile repository. Commits are public **indexed search results**, not GitHub calendar commit totals. Public authored PRs and issues use the available search index.
+- Contributed repositories cover the stated 365 days and count repositories with indexed authored commits or authored PRs/issues opened in that period; reviews and discussions are excluded.
+- Language percentages use GitHub's source-byte counts, including archived owned public non-fork repositories and excluding this profile repository. Other contains the remaining bytes. **Source code distribution, not skill level.**
+- Scheduled assets show their last successful update time. Failed refreshes retain the previous successful set. [Calculation and update methodology](scripts/README.md#activity-data).
+- The single Komarev counter records profile hits independently; proxy caching may delay visible updates. It is not a unique-visitor count.
 
 </details>
 
 ## 05 / PHILOSOPHY
 
+### `$ grep "philosophy" life.env`
+
 > Romanticize the process — make the grind exciting, not exhausting.
 
 ## 06 / CONTACT — LET'S BUILD SOMETHING.
 
-A useful product starts with a real problem. Have one in mind?
+[Initialize collaboration()](mailto:fanshi.dev@gmail.com)
+
+`STATUS: READY FOR HUMAN INTERACTION`
 
 **[fanshi.dev@gmail.com](mailto:fanshi.dev@gmail.com)** · [Explore the portfolio ↗](https://fnsh.dev)
 
@@ -153,11 +213,14 @@ A useful product starts with a real problem. Have one in mind?
 
 Meet **BIT — The Digital Companion.** Small in form. Curious by design.
 
+Professionally engineered. Questionably documented.
+
 ```text
 entity:         BIT
 occupation:     Digital companion
 consciousness:  Not implemented.
 salary:         Pending.
+diet:           GitHub contributions
 ```
 
 “I'm mostly SVG and ambition.”<br>
@@ -190,6 +253,15 @@ salary:         Pending.
 - Removed nothing.
 - Known issue: consciousness not implemented.
 
+**GitHub Edition — Professionally hungry**
+
+- Learned how to consume daily contributions.
+- Improved ability to digest commit history.
+- Discovered that pull requests are not edible.
+- Appetite now scales with developer activity.
+
+“I eat contributions, not production databases.”
+
 “You inspected the source. Interesting.”
 
 The interactive BIT lives on [fnsh.dev](https://fnsh.dev). The README plays a prerecorded loop. For the curious: try the backtick key on the portfolio. You didn't hear that from me.
@@ -200,7 +272,9 @@ The interactive BIT lives on [fnsh.dev](https://fnsh.dev). The README plays a pr
 
 <a href="https://fnsh.dev">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/branding/footer-dark.svg">
-  <img src="assets/branding/footer-light.svg" alt="FN.SH. Professionally engineered. Questionably documented. EOF / END OF SOURCE FILE. BIT is sleeping." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/branding/footer-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/branding/footer-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/branding/footer-animated-dark.gif">
+  <img src="assets/branding/footer-animated-light.gif" alt="FN.SH. Professionally engineered. Questionably documented. EOF / END OF SOURCE FILE. BIT is sleeping." width="100%">
 </picture>
 </a>

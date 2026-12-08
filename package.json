@@ -6,10 +6,11 @@
     "node": ">=24"
   },
   "scripts": {
-    "activity": "node scripts/generate-activity.mjs",
+    "activity": "node scripts/generate-all.mjs",
     "test": "node --test tests/*.test.mjs",
     "validate": "python3 scripts/validate.py",
     "build:artwork": "python3 scripts/build-assets.py",
-    "build:motion": "node scripts/render-motion.mjs"
+    "build:motion": "node scripts/brand-motion.mjs && python3 scripts/render-brand-motion.py && node scripts/generate-all.mjs --offline",
+    "activity:data": "node scripts/generate-activity.mjs"
   }
 }

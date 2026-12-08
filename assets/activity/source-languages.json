@@ -1,0 +1,85 @@
+{
+  "fnzh-i/AlgoForge": {
+    "JavaScript": 13402,
+    "CSS": 4832,
+    "HTML": 822
+  },
+  "fnzh-i/dolphub-old": {
+    "TypeScript": 250296,
+    "CSS": 1224,
+    "JavaScript": 465
+  },
+  "fnzh-i/githubDev-event": {
+    "HTML": 154497,
+    "TypeScript": 79695,
+    "CSS": 14906,
+    "JavaScript": 9386
+  },
+  "fnzh-i/GLTCH": {
+    "TypeScript": 295472,
+    "CSS": 5788,
+    "JavaScript": 616,
+    "HTML": 357
+  },
+  "fnzh-i/IOSCalculator": {
+    "TypeScript": 2850,
+    "CSS": 1648,
+    "JavaScript": 616,
+    "HTML": 364
+  },
+  "fnzh-i/MDT-API": {
+    "PHP": 20310
+  },
+  "fnzh-i/MDT-Civilian-Data": {
+    "PHP": 387539,
+    "HTML": 144909,
+    "JavaScript": 48082,
+    "Hack": 7241,
+    "CSS": 2529
+  },
+  "fnzh-i/MDT-Mobile-Integration": {
+    "PHP": 300360,
+    "Blade": 288294,
+    "CSS": 48738,
+    "JavaScript": 14814,
+    "Dockerfile": 1014,
+    "SCSS": 290
+  },
+  "fnzh-i/Notedbro": {
+    "Python": 370480
+  },
+  "fnzh-i/Notedbro-temp": {
+    "Python": 282794
+  },
+  "fnzh-i/PersonalPortfolio": {
+    "TypeScript": 608750,
+    "CSS": 64969,
+    "JavaScript": 18557,
+    "HTML": 4687,
+    "Python": 3842,
+    "Swift": 2466
+  },
+  "fnzh-i/POS_SYSTEM": {
+    "Java": 234942
+  },
+  "fnzh-i/PowerpuffBois": {
+    "Java": 15966
+  },
+  "fnzh-i/SavingData": {
+    "Kotlin": 3842
+  },
+  "fnzh-i/ST-PAIR-Campus-Safety": {
+    "JavaScript": 8821,
+    "HTML": 414
+  },
+  "fnzh-i/SwapCheck": {},
+  "fnzh-i/The-Bnb": {
+    "TypeScript": 166508,
+    "CSS": 9937,
+    "JavaScript": 460,
+    "HTML": 430
+  },
+  "fnzh-i/Website-Scraper": {
+    "Python": 4105
+  }
+}

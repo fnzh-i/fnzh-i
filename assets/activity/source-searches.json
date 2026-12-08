@@ -1,0 +1,46 @@
+{
+  "totalCommits": {
+    "query": "author:fnzh-i is:public",
+    "total_count": 671,
+    "incomplete_results": false
+  },
+  "totalPullRequests": {
+    "query": "author:fnzh-i is:pr is:public",
+    "total_count": 133,
+    "incomplete_results": false
+  },
+  "totalIssues": {
+    "query": "author:fnzh-i is:issue is:public",
+    "total_count": 2,
+    "incomplete_results": false
+  },
+  "lastYear": {
+    "from": "2025-12-09",
+    "to": "2026-12-08",
+    "definition": "Distinct public repositories with indexed authored commits or authored issues/PRs opened in this 365-day period; excludes reviews and discussions.",
+    "commitMatches": 514,
+    "issueAndPrMatches": 133,
+    "repositories": [
+      "ItzEvhyx/Thocci",
+      "dyeyyyccc/dolphub",
+      "fnzh-i/GLTCH",
+      "fnzh-i/IOSCalculator",
+      "fnzh-i/MDT-Civilian-Data",
+      "fnzh-i/MDT-Mobile-Integration",
+      "fnzh-i/Notedbro",
+      "fnzh-i/Notedbro-temp",
+      "fnzh-i/PersonalPortfolio",
+      "fnzh-i/PowerpuffBois",
+      "fnzh-i/ST-PAIR-Campus-Safety",
+      "fnzh-i/SavingData",
+      "fnzh-i/SwapCheck",
+      "fnzh-i/The-Bnb",
+      "fnzh-i/Website-Scraper",
+      "fnzh-i/dolphub-old",
+      "fnzh-i/fnzh-i",
+      "fnzh-i/githubDev-event",
+      "jxesguerra/MDT-MOBILE-APP",
+      "jxesguerra/MDT-REDEVELOPE"
+    ]
+  }
+}

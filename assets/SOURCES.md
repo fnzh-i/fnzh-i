@@ -23,7 +23,7 @@ The final professional title, Manila location, status, email, taglines, section 
 
 `source-manifest.json` records SHA-256 values of the committed reusable inputs. The three source screenshots are byte-for-byte copies. Showcase WebPs combine those real screenshots with original product artwork and editorial labels. NotedBro's image is its published optional graph-view example. DolpHub's screenshot is the published homepage. Notako's image is the portfolio's Tasks screen; example content inside the screenshot is not a new development status.
 
-The reused TypeScript modules retain their original mathematical implementation. `bit-engine.ts` contains the expressions, geometry, flattening and springs portion; website controller/presence code and its type-only import are omitted because the README is prerecorded. The jump and cubic movement modules are copied intact. The exporter adapts the rig to a fixed timeline and bounds contribution arcs below the caption.
+The reused TypeScript modules retain their original mathematical implementation. The contribution engine adds eight eating poses and a smoothly morphed mouth without changing the original two-eye channels or body geometry. `bit-engine.ts` contains the expressions, geometry, flattening and springs portion; website controller/presence code and its type-only import are omitted because the README is prerecorded. The jump and cubic movement modules are copied intact. The exporter adapts the rig to a fixed timeline and bounds contribution arcs below the caption.
 
 ## Technology logos
 
@@ -31,7 +31,7 @@ Local logos are from [Simple Icons v15.0.0](https://github.com/simple-icons/simp
 
 ## Public activity
 
-Sources: [public contribution calendar](https://github.com/users/fnzh-i/contributions) and [public owned repositories](https://api.github.com/users/fnzh-i/repos?per_page=100&type=owner&sort=full_name). Dated raw responses and normalized data are in `activity/`. No authenticated/private contribution API is used. See [refresh and scope details](../scripts/README.md#activity-data).
+Sources: [public contribution calendar](https://github.com/users/fnzh-i/contributions) and [public owned repositories](https://api.github.com/users/fnzh-i/repos?per_page=100&type=owner&sort=full_name). Dated public calendar HTML, relevant public repository fields, language-byte responses, search summaries, and normalized data are in `activity/`. Commit messages and author email addresses are not retained. The public profile calendar is always fetched anonymously. API queries may use an existing CLI session or the standard Actions token for public data only; visibility filters and explicit public search qualifiers apply. No private contribution endpoint is used. See [refresh and scope details](../scripts/README.md#activity-data).
 
 ## Preview stylesheet
 

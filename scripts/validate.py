@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Offline readback: paths, safe vectors, real data, source hashes, and GIFs."""
 from pathlib import Path
-import re,json,hashlib,xml.etree.ElementTree as ET
+import re,json,hashlib,sys,html,xml.etree.ElementTree as ET
+from urllib.parse import urlparse,parse_qs
 ROOT=Path(__file__).resolve().parent.parent
+ACTIVITY=Path(sys.argv[sys.argv.index('--activity')+1]).resolve() if '--activity' in sys.argv else ROOT/'assets/activity'
 readme=(ROOT/'README.md').read_text()
 errors=[];checked=0
 def check(ok,msg):
@@ -15,7 +17,9 @@ for pair in paths:
  if re.match(r'^(https?://|mailto:|#)',p):continue
  p=p.split('#')[0]
  check((ROOT/p).is_file(),'Missing README path: '+p)
-for p in (ROOT/'assets').rglob('*.svg'):
+svg_paths=[p for p in (ROOT/'assets').rglob('*.svg') if ACTIVITY==ROOT/'assets/activity' or ROOT/'assets/activity' not in p.parents]
+if ACTIVITY!=ROOT/'assets/activity':svg_paths+=list(ACTIVITY.glob('*.svg'))
+for p in svg_paths:
  try:
   tree=ET.fromstring(p.read_text());check(True,str(p))
   for el in tree.iter():
@@ -34,21 +38,37 @@ check('FNZRacer' not in readme and 'Currently Building' not in readme,'Removed s
 for s in ['Between deployments.','Built. Shipped. In use.','Professionally engineered. Questionably documented.','Small in form. Curious by design.','fanshi.dev@gmail.com']:
  check(s in readme,'Missing required copy: '+s)
 check(re.findall(r'(\d\d) / (?:INTRODUCTION|SELECTED WORK|TECHNICAL CAPABILITIES|GITHUB ACTIVITY|PHILOSOPHY|CONTACT|UNDOCUMENTED FEATURES)',readme)==['01','02','03','04','05','06','07'],'Section numbering')
-check(not re.search(r'(?:src|srcset)="https?://',readme),'README requests external image service')
-snapshot=json.loads((ROOT/'assets/activity/snapshot.json').read_text())
+for url in re.findall(r'(?:src|srcset)="(https?://[^"]+)"',readme):
+ u=urlparse(html.unescape(url));q=parse_qs(u.query)
+ check(u.scheme=='https' and ((u.netloc=='komarev.com' and u.path=='/ghpvc/' and q.get('username')==['fnzh-i']) or (u.netloc=='raw.githubusercontent.com' and u.path.startswith('/fnzh-i/fnzh-i/profile-assets/assets/activity/'))),'Unapproved image destination')
+check(len(re.findall(r'<img src="https://komarev.com/ghpvc/',readme))==1,'Exactly one active profile counter')
+snapshot=json.loads((ACTIVITY/'snapshot.json').read_text())
 check(snapshot['scope']=='public-profile' and len(snapshot['days'])>=350,'Invalid activity scope/window')
-for p in (ROOT/'assets/activity').glob('contributions-*-static.svg'):
+check(snapshot.get('schemaVersion')==2,'Expected complete public-data snapshot')
+for p in ACTIVITY.glob('bit-explorer-static-*.svg'):
  s=p.read_text();check(s.count('publicly displayed contributions')==len(snapshot['days']),'Activity cell count mismatch')
  for d in snapshot['days']:check(f'{d["date"]}: {d["count"]} publicly displayed contributions' in s,'Contribution count mismatch')
+for kind in ['desktop','mobile']:
+ p=ACTIVITY/f'consumption-{kind}.json'
+ if p.exists():
+  receipt=json.loads(p.read_text());expected={d['date']:d['count'] for d in snapshot['days'] if d['count']>0};seen={};running=0
+  for e in receipt['route']:
+   check(e['date'] not in seen,'Duplicate consumption');check(expected.get(e['date'])==e['count'],'Daily bite count mismatch');running+=e['count'];seen[e['date']]=e['count'];check(running==e['total'],'Consumed counter mismatch')
+  check(seen==expected,'Route omits an active day');check(receipt['total']==sum(expected.values()),'Wrong completed consumption total');check(receipt['activeDays']==len(expected),'Wrong cleared-day total')
 manifest=ROOT/'assets/source-manifest.json'
 if manifest.exists():
  for p,h in json.loads(manifest.read_text()).items():check(hashlib.sha256((ROOT/p).read_bytes()).hexdigest()==h,'Source hash changed: '+p)
 try:
  from PIL import Image,ImageChops,ImageStat
- for p in (ROOT/'assets').rglob('*.gif'):
+ gif_paths=[p for p in (ROOT/'assets').rglob('*.gif') if ACTIVITY==ROOT/'assets/activity' or ROOT/'assets/activity' not in p.parents]
+ if ACTIVITY!=ROOT/'assets/activity':gif_paths+=list(ACTIVITY.glob('*.gif'))
+ for p in gif_paths:
   im=Image.open(p);check(im.n_frames>=40,'GIF lacks frames: '+str(p));check(im.info.get('loop')==0,'GIF not looped: '+str(p))
-  check(p.stat().st_size<600000,'GIF too large: '+str(p));first=im.convert('RGB');im.seek(im.n_frames//2)
+  limit=8000000 if p.name.startswith('bit-explorer') else 1000000 if '-animated' in p.name else 600000
+  check(p.stat().st_size<limit,'GIF too large: '+str(p));first=im.convert('RGB');im.seek(im.n_frames//2)
   check(ImageChops.difference(first,im.convert('RGB')).getbbox() is not None,'GIF has no visible animation: '+str(p))
+  if p.name.startswith('bit-explorer'):
+   im.seek(im.n_frames-1);check(ImageChops.difference(first,im.convert('RGB')).getbbox() is None,'Explorer loop boundary differs: '+str(p))
 except ImportError:
  print('Pillow unavailable: GIF checks skipped (install scripts/requirements.txt for complete checks).')
 print(f'{checked} checks; {len(errors)} failures.')
