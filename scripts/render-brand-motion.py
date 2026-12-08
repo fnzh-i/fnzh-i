@@ -25,4 +25,5 @@ for name in ['header','footer','eating']:
      previous=current
     out.write(b';')
    r=dict(path=dest,frames=len(data['frames']),durationMs=total,averageFps=len(data['frames'])/(total/1000),bytes=Path(dest).stat().st_size);results.append(r);print(r,flush=True)
-Path('previews/branding-animation-audit.json').write_text(json.dumps(results,indent=2)+'\n')
+Path('.cache/previews').mkdir(parents=True,exist_ok=True)
+Path('.cache/previews/branding-animation-audit.json').write_text(json.dumps(results,indent=2)+'\n')

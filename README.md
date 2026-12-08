@@ -18,40 +18,26 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/branding/header-animated-mobile-dark.gif">
   <source media="(max-width: 600px)" srcset="assets/branding/header-animated-mobile-light.gif">
   <source media="(prefers-color-scheme: dark)" srcset="assets/branding/header-animated-dark.gif">
-  <img src="assets/branding/header-animated-light.gif" alt="FN.SH — Evert Matthew Matias. Full Stack Software Engineer. Manila, Philippines. Professionally engineered. Questionably documented." width="100%">
+  <img src="assets/branding/header-animated-light.gif" alt="FN.SH — Evert Matthew Matias. Full Stack Software Engineer. Manila, Philippines. Professionally engineered. Questionably documented. Between deployments." width="100%">
 </picture>
 </a>
 
-<p><code>STATUS: BETWEEN DEPLOYMENTS.</code> · <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=fnzh-i&amp;label=PROFILE+VIEWS&amp;color=91A6FF&amp;style=flat-square">
-  <img src="https://komarev.com/ghpvc/?username=fnzh-i&amp;label=PROFILE+VIEWS&amp;color=2345E8&amp;style=flat-square" alt="GitHub profile views — recorded hits, not unique visitors" width="170">
+<p><a href="https://fnsh.dev">Portfolio ↗</a> · <a href="mailto:fanshi.dev@gmail.com">Email</a> · <a href="https://github.com/fnzh-i">GitHub</a> · <a href="https://discord.com/users/603162667825365012">Discord</a> &nbsp; <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=fnzh-i&amp;label=VIEWS&amp;color=7893FF&amp;style=flat-square">
+  <img src="https://komarev.com/ghpvc/?username=fnzh-i&amp;label=VIEWS&amp;color=2345E8&amp;style=flat-square" alt="GitHub profile views — recorded hits, not unique visitors" height="15">
 </picture></p>
-
-[Portfolio ↗](https://fnsh.dev) · [Email](mailto:fanshi.dev@gmail.com) · [GitHub](https://github.com/fnzh-i) · [Discord](https://discord.com/users/603162667825365012)
 
 ## 01 / INTRODUCTION — `$ whoami`
 
-**Evert Matthew Matias** · Vert<br>
-Full Stack Software Engineer · Manila, Philippines.
+**Evert Matthew Matias (Vert)** — Full Stack Software Engineer in Manila, Philippines. Self-taught builder pursuing a BS Computer Science.
 
-I build interfaces with intention and the systems behind them: native iOS apps, web products, and APIs that connect the pieces. Self-taught builder, pursuing a BS in Computer Science.
-
-**Status:** Between deployments.
-
-<a href="https://fnsh.dev">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/bit/original-dark.svg">
-  <img src="assets/bit/original-light.svg" alt="BIT — The Digital Companion. Original asymmetric face." width="80">
-</picture>
-</a>
+I build native apps, full-stack web products, and backend systems, with a focus on thoughtful interfaces and maintainable system architecture.
 
 ## 02 / SELECTED WORK
 
 ### Built. Shipped. In use.
 
 Independent software products, engineered from concept to release.
-
-`THREE PRODUCTS. DIFFERENT PURPOSES.`
 
 <a href="https://apps.apple.com/ph/app/notako/id6806778468">
   <img src="assets/projects/notako-showcase.webp" alt="Notako — real iOS Tasks screen with grouped tasks and daily progress. Make the grind feel like a game." width="100%">
@@ -77,61 +63,63 @@ DolpHub is collaborative work; my contribution covers frontend pages, public por
 **Frontend Engineering**
 
 <picture>
+  <source media="(min-width: 440px) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/technology/frontend-mobile-wide-dark.svg">
+  <source media="(min-width: 440px) and (max-width: 600px)" srcset="assets/technology/frontend-mobile-wide-light.svg">
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/technology/frontend-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/technology/frontend-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/technology/frontend-dark.svg">
-  <img src="assets/technology/frontend-light.svg" alt="React, TypeScript, Next.js, Tailwind CSS, JavaScript, HTML, CSS" width="100%">
+  <img src="assets/technology/frontend-light.svg" alt="React, TypeScript, Next.js, Tailwind CSS, JavaScript, HTML, CSS, Bootstrap" width="832">
 </picture>
 
-React, TypeScript, Next.js, Tailwind CSS, JavaScript, HTML, CSS.
-
-**Backend and API Systems**
+**Backend & API Systems**
 
 <picture>
+  <source media="(min-width: 440px) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/technology/backend-mobile-wide-dark.svg">
+  <source media="(min-width: 440px) and (max-width: 600px)" srcset="assets/technology/backend-mobile-wide-light.svg">
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/technology/backend-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/technology/backend-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/technology/backend-dark.svg">
-  <img src="assets/technology/backend-light.svg" alt="Laravel, PHP, Node.js, Express, Python" width="100%">
+  <img src="assets/technology/backend-light.svg" alt="Laravel, PHP, Node.js, Express, Python, Socket.IO, C++" width="832">
 </picture>
-
-Laravel, PHP, Node.js, Express, Python.
 
 **Mobile Development**
 
 <picture>
+  <source media="(min-width: 440px) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/technology/mobile-mobile-wide-dark.svg">
+  <source media="(min-width: 440px) and (max-width: 600px)" srcset="assets/technology/mobile-mobile-wide-light.svg">
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/technology/mobile-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/technology/mobile-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/technology/mobile-dark.svg">
-  <img src="assets/technology/mobile-light.svg" alt="Swift, SwiftUI, Kotlin, Android Studio" width="100%">
+  <img src="assets/technology/mobile-light.svg" alt="Swift, Kotlin, Java, Android Studio" width="832">
 </picture>
 
-Swift, SwiftUI, Kotlin, Android Studio.
+SwiftUI · SwiftData.
 
-**Data and Infrastructure**
+**Data & Infrastructure**
 
 <picture>
+  <source media="(min-width: 440px) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/technology/data-mobile-wide-dark.svg">
+  <source media="(min-width: 440px) and (max-width: 600px)" srcset="assets/technology/data-mobile-wide-light.svg">
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/technology/data-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/technology/data-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/technology/data-dark.svg">
-  <img src="assets/technology/data-light.svg" alt="MySQL, PostgreSQL, Docker, Firebase, Supabase, Linux" width="100%">
+  <img src="assets/technology/data-light.svg" alt="MySQL, PostgreSQL, Docker, Firebase, Supabase, Linux" width="832">
 </picture>
 
-MySQL, PostgreSQL, Docker, Firebase, Supabase, Linux.
+AWS.
 
 **Development Tools**
 
 <picture>
+  <source media="(min-width: 440px) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/technology/tools-mobile-wide-dark.svg">
+  <source media="(min-width: 440px) and (max-width: 600px)" srcset="assets/technology/tools-mobile-wide-light.svg">
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/technology/tools-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/technology/tools-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/technology/tools-dark.svg">
-  <img src="assets/technology/tools-light.svg" alt="Git, Postman, Figma, n8n" width="100%">
+  <img src="assets/technology/tools-light.svg" alt="Git, Postman, Figma, n8n, Claude Code, Codex" width="832">
 </picture>
 
-Git, Postman, Figma, n8n.
-
-Also used across the existing toolkit: Bootstrap, Socket.IO, SwiftData, Java, AWS, C++, Claude Code, Codex, and Cursor.
-
-Next.js is used in DolpHub. SwiftUI and SwiftData power Notako. Tools follow the problem.
+Cursor.
 
 ## 04 / GITHUB ACTIVITY
 
@@ -193,11 +181,11 @@ BIT eats a simulated copy of **every active day**. Each bite adds that day's act
 
 ## 06 / CONTACT — LET'S BUILD SOMETHING.
 
-[Initialize collaboration()](mailto:fanshi.dev@gmail.com)
+[Initialize collaboration() · fanshi.dev@gmail.com](mailto:fanshi.dev@gmail.com)
 
 `STATUS: READY FOR HUMAN INTERACTION`
 
-**[fanshi.dev@gmail.com](mailto:fanshi.dev@gmail.com)** · [Explore the portfolio ↗](https://fnsh.dev)
+[Explore the portfolio ↗](https://fnsh.dev)
 
 <details>
 <summary><strong>07 / UNDOCUMENTED FEATURES</strong></summary>
@@ -206,14 +194,12 @@ BIT eats a simulated copy of **every active day**. Each bite adds that day's act
 
 <a href="https://fnsh.dev">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/bit/dialogue-dark.svg">
-  <img src="assets/bit/dialogue-light.svg" alt="BIT, the digital companion: Yes, I work here. Small in form. Curious by design." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bit/original-dark.svg">
+  <img src="assets/bit/original-light.svg" alt="BIT — The Digital Companion. Original asymmetric face." width="80">
 </picture>
 </a>
 
 Meet **BIT — The Digital Companion.** Small in form. Curious by design.
-
-Professionally engineered. Questionably documented.
 
 ```text
 entity:         BIT

@@ -1,0 +1,18 @@
+[
+  {
+    "asset": "header-animated-light.gif",
+    "played": true
+  },
+  {
+    "asset": "header-animated-dark.gif",
+    "played": true
+  },
+  {
+    "asset": "footer-animated-light.gif",
+    "played": true
+  },
+  {
+    "asset": "footer-animated-dark.gif",
+    "played": true
+  }
+]

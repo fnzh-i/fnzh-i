@@ -26,6 +26,7 @@ function animMaker(data){
  };
 }
 await mkdir('.cache/branding',{recursive:true});
+for(const family of ['branding','bit'])await mkdir(`.cache/intermediate/${family}`,{recursive:true});
 const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE});
 try{
  for(const name of ['header','footer','eating']){
@@ -36,7 +37,7 @@ try{
     const base=svg(240,268,'BIT eating expression reference',`<rect width="240" height="268" fill="${themes[theme].bg}"/><g data-bit="true" transform="translate(50 25) scale(1)"></g><text x="24" y="246" fill="${themes[theme].muted}" font-family="monospace" font-size="12">EATING / RIG REFERENCE</text>`);
     const page=await browser.newPage({viewport:{width:240,height:268}});await page.setContent('<style>html,body{margin:0}svg{display:block}</style>'+base);await page.screenshot({path:`.cache/branding/eating-${theme}.png`});await page.close();
     const animated=base.replace('<g data-bit="true" transform="translate(50 25) scale(1)"></g>',`<g transform="translate(50 25)">${mascotMarkup(theme,data.frames[0],animMaker(data))}</g>`);
-    await writeFile(`assets/bit/eating-reference-${theme}.svg`,animated);continue;
+    await writeFile(`.cache/intermediate/bit/eating-reference-${theme}.svg`,animated);continue;
    }
    for(const mobile of name==='header'?[false,true]:[false]){
     const source=`${name}${mobile?'-mobile':''}-${theme}`,dest=`${name}-animated${mobile?'-mobile':''}-${theme}`;
@@ -47,7 +48,7 @@ try{
     await page.screenshot({path:`.cache/branding/${source}.png`});
     // Replace via DOM to retain correctly balanced outlined typography groups.
     await rig.evaluate((el,html)=>el.innerHTML=html,mascotMarkup(theme,data.frames[0],animMaker(data)));
-    await writeFile(`assets/branding/${dest}.svg`,await page.locator('svg').evaluate(el=>el.outerHTML)+'\n');await page.close();
+    await writeFile(`.cache/intermediate/branding/${dest}.svg`,await page.locator('svg').evaluate(el=>el.outerHTML)+'\n');await page.close();
    }
   }
  }

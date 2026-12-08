@@ -6,6 +6,10 @@ on:
   workflow_dispatch:
   pull_request:
     paths:
+      - 'README.md'
+      - 'profile.config.json'
+      - 'assets/technology/**'
+      - 'assets/source-manifest.json'
       - 'scripts/**'
       - 'tests/**'
       - 'assets/activity/**'

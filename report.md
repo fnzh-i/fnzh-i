@@ -1,80 +1,93 @@
-# FN.SH profile redesign and BIT contribution engine
+# Refine the FN.SH README and monochrome squircle technology stack
 
-Implemented locally on `feat/fnsh-profile-visual-redesign`, continuing from the existing `0ffceee` baseline. No changes in this pass were committed, pushed, merged, published, or used to enable remote automation. PersonalPortfolio remained read-only.
+Completed locally on `feat/readme-cleanup-monochrome-squircle-stack`, based on the existing `de9c2e7` implementation. The inspected default-branch merge `7e9daaa` has the same file tree as that baseline. No commit, push, merge, remote setting change, remote branch creation, workflow dispatch, or publication was performed. PersonalPortfolio remained read-only.
 
-## Delivered
+## README and technology cleanup
 
-- Adaptive, outlined FN.SH branding, genuine product artwork, verified links, custom technology strips, selectable professional information, approved copy, hidden source comment, fictional release notes, and contact actions.
-- Animated light/dark desktop/mobile headers, original BIT SVGs, twelve original poses and eight extended eating poses per theme, an eating reference, reduced-motion alternatives, and animated sleeping footers.
-- One live Komarev counter using the original `fnzh-i` identity, with no hardcoded production number or replacement tracking service.
-- Separate adaptive streak, GitHub overview, and language-byte cards in the required order.
-- A full-calendar consumption engine with deterministic serpentine traversal, curved jumps, anticipation, gaze, original numeric springs, squash/stretch, mouth morphing, attraction, biting, chewing, high-activity particles, neutral consumed-cell trail, milestone reactions, completion, restoration, and reset.
-- Shared public data retrieval with pagination, response validation, public visibility filters, bounded retries, complete-result checks, meaningful unavailable states, input captures, data hashing, and atomic validated output replacement.
-- A consolidated six-hour Actions workflow with read-only generation, artifact output, and a separate explicitly gated publication job for the `profile-assets` branch. Initial URL activation is prepared and remains unapplied.
+- Consolidated professional identity into one semantic introduction and removed the duplicate deployment status below the header and in the introduction. The unchanged header remains the visible source of **Between deployments.** Its alt text also preserves that status accessibly.
+- Removed repeated visible technology lists and the supplementary catch-all paragraph. All **35 existing competencies** remain represented: 31 labelled monochrome icon tiles plus SwiftUI, SwiftData, AWS and Cursor as concise supplementary text.
+- Preserved Notako, NotedBro, DolpHub, all authentic product artwork/links, and DolpHub's collaboration attribution. Removed only the redundant three-products annotation.
+- Combined the dedicated email and collaboration action into one link. Minimal header navigation and genuine social links remain.
+- Removed the redundant introduction mascot and unused composite dialogue appearance. BIT's biography, approved fictional release notes, GitHub Edition notes, terminal hint and hidden source comment remain together in Undocumented Features. The signature tagline remains intentionally in the header/footer and hidden source comment.
+- Replaced the technology category panels with individual continuous squircle paths over a **transparent outer canvas**. The reusable four-cubic approximation matches a superellipse at its diagonal; curvature defaults to 4.5 and accepts configurable position, dimensions and curvature.
+- Preserved every authentic source logo path, viewBox, fill rule, transform, clipping and mask semantics. Logos stay monochrome, use uniform scaling with optical sizing, and have centered outlined Geist Mono captions with bounded wrapping.
+- Added a four-column phone variant alongside the three-column version. A shared desktop scale prevents sparse categories from stretching their icons. Across all tested widths, actual tile sizes are **64–80 px**, consistent between categories. Thirty desktop/phone/light/dark SVGs are generated from the shared catalogue.
 
-## Streak refinements
+## Compact dynamic views counter
 
-BIT now straddles the ring's top opening. The cobalt outline uses a 10-unit stroke with rounded ends. The streak number is centered on both axes at the ring's actual center, including mobile. Screenshots: `previews/streak-ring-light.png`, `streak-ring-dark.png`, and full mobile streak previews.
+The same Komarev `fnzh-i` identity now uses the label **VIEWS**, inline navigation placement and a measured **57.44 × 15 px** displayed box. The old explicit 170 px width was removed, preserving intrinsic aspect ratio. There is exactly one active counter, with theme-specific cobalt colors and no fixed count, base offset, reset or additional tracker.
 
-## Actual data and coverage
+Komarev's documented compact flat-square style is used; custom monospaced/text-only foreground rendering is not claimed. One direct provider response was captured for layout verification. An initial dark-theme Camo interception gap was caught and fixed; the final sixteen viewport checks intercept both theme proxies and reuse the captured response. A regression test protects that behavior. No counter number is embedded in production branding or README text.
 
-Snapshot: `2026-12-08T15:12:36.144Z`; annotations use Asia/Manila. Calendar dates remain GitHub's original dates.
+## Dependency and repository cleanup
 
-| Metric | Verified value | Meaning |
-| --- | ---: | --- |
-| Displayed contributions | 1,195 | 2025-12-07 through 2026-12-08; 367 displayed days |
-| Active days | 168 | Every nonzero calendar day |
-| Current streak | 10 days | 2026-11-29 through 2026-12-08 |
-| Longest in window | 45 days | 2026-10-14 through 2026-11-27 |
-| Stars | 8 | Current stars on included owned public non-fork repositories |
-| Public indexed commits | 671 | GitHub's complete public commit-search count, not a lifetime calendar commit total |
-| Public authored pull requests | 133 | Available public search index, open and closed |
-| Public authored issues | 2 | Available public search index, open and closed |
-| Contributed repositories | 20 | 2025-12-09 through 2026-12-08; indexed authored commits or issues/PRs opened, excluding reviews/discussions |
-| Included language bytes | 3,903,326 | 18 owned public non-fork repositories; archived originals included, profile repo excluded |
+Every baseline file was inventoried before removal. `docs/asset-dependency-audit.json` records classification, action, size and reason. `docs/cleanup-changes.json` lists created, modified and removed former paths.
 
-Language names, order, percentages, bars, and Other derive from actual byte responses. Display percentages sum to 100.00%; bar widths use unrounded fractions. The calendar can include anonymous private activity intentionally shown publicly. Private repository names, URLs, source, credentials, and confidential activity are not queried or displayed.
+- Moved generated screenshots/HTML into ignored `.cache/previews/`, with before/after captures retained locally. Small historical/current verification reports remain under `docs/validation/`.
+- Moved the required GitHub Markdown stylesheet and its MIT license to `scripts/vendor/` and updated the preview renderer.
+- Moved regenerable animated SVG alternatives and unused dialogue composites to ignored `.cache/intermediate/`. These are not GIF generation inputs. Production GIFs, static/reduced-motion alternatives, source rigs and optional vector playback remain reproducible. Their generators no longer recreate the removed production paths.
+- Consolidated the identical desktop/mobile consumption records into **`assets/activity/consumption.json`**. The exporter asserts their route/timing/increments stay identical; only layout geometry differs. Tests and validators use the shared record.
+- Retained both matching font license files with their respective families. Licenses were not removed merely for having identical hashes.
+- Added verified input/output fingerprinting so unchanged animations are reused. Corrupt, missing or changed outputs invalidate reuse. Final validation and atomic replacement still run. The repeated offline pipeline reused all GIFs in **3.31 seconds**, with no arbitrary timestamp changes.
 
-The public calendar is always fetched without authentication. Anonymous API rate limits were encountered; an existing GitHub CLI session was then used for explicitly public API requests. No token value was exposed or printed. Production generation uses the standard read-only Actions token with the same public filters.
+## Actual size measurements
 
-## Consumption correctness and performance
+| Measurement | Baseline | Final |
+| --- | ---: | ---: |
+| Files eligible for version control | 249 | 249 |
+| Eligible working-tree file bytes | 38,642,468 (38.64 MB) | 17,976,732 (17.98 MB) |
+| Assets directory, including required sources | 29,438,605 | 17,558,173 |
+| Tracked development preview bytes | 9,045,967 | 0 |
+| Technology directory bytes | 989,760 | 1,879,838 |
+| GIF animation bytes | 13,648,972 | 13,648,972 |
+| Exact duplicate groups | 2 | 1 |
 
-Every active day is included once per cycle. Each bite adds its actual count, yielding exactly 1,195 consumed contributions and 168 cleared days at completion. Source data remains unchanged. The calendar and counters reset for the next cycle.
+The eligible working-tree footprint is **20,665,736 bytes smaller (53.5%)**. Technology assets grow to include existing text-only skills and responsive four-column views; other approved production visuals are unchanged. The measured desktop/light local image selection grows slightly from 4,201,348 to 4,236,077 bytes, so no false page-download reduction is claimed.
 
-The production cycle is 82.5 seconds and 2,475 frames. The measured GIF cadence averages 30 fps; self-contained SVG motion is sampled at 30 Hz. Viewer playback is not guaranteed. Header loops are 14 seconds; sleeping footers are 6.3 seconds. The older standalone library GIFs retain their separately measured 20 fps cadence.
+These are working-tree/version-control-candidate measurements. The Git index still contains 249 entries because nothing was staged or committed; 206 tracked files remain at their old locations. Deletions/relocations take effect in version control only when the owner commits. Optional previews/intermediates remain on local disk under ignored output; current preview output totals 37,168,342 bytes. No history was rewritten, and this does not remove historical Git objects.
 
-Desktop explorer GIFs are 3,092,419 / 3,079,958 bytes; mobile variants are 1,641,903 / 1,624,282 bytes. The largest new header is 695,679 bytes; footers stay below 50 KB. Only the explorer is an extended animation. Delta encoding and a fixed palette keep files compact. Source SVG animation alternatives are approximately 2.5 MB per variant and contain no JavaScript or remote resources.
+## Dynamic data and BIT preservation
+
+The existing dated public snapshot, metric definitions, privacy filters, last-good recovery behavior and PHT annotations remain unchanged. All three statistics cards, language colors, streak ring placement/thickness/centering, calendar, daily bite increments, completion and reset remain intact.
+
+**All 24 existing GIFs are byte-for-byte identical**, including after a full branding rebuild and offline activity generation. All 122 retained non-technology assets/inputs checked against the baseline are unchanged, excluding intentionally updated provenance documentation and the extended input manifest. BIT geometry, expressions, springs, gaze, squash/stretch, curved jumping, mouth motion, trail and status-dot behavior therefore retain the approved frames and timing.
+
+The retained snapshot contains 168 active days and 1,195 displayed contributions. Each is consumed exactly once in the existing 82.5-second cycle, and the first/final explorer frames remain identical. The refinement did not fetch new activity values or fabricate current statistics; it reproduced the last successful public snapshot and retained its update timestamp.
+
+## Automatic publication audit
+
+Read-only GitHub inspection found:
+
+- Default-branch workflow **active**; the observed recent run was successful pull-request validation.
+- Remote branches `main`, `feat/fnsh-profile-visual-redesign` and legacy `output`; **`profile-assets` was absent**.
+- `PROFILE_ASSET_PUBLICATION` was not returned (HTTP 404: absent or unavailable to this token).
+- The displayed README and local configuration still use relative activity paths. Generation/artifacts alone therefore do not demonstrate live profile updates.
+
+The activation helper now scopes replacements to actual activity links, verifies all remote files before proposing changes, preserves non-activity paths, and is idempotent. Authorized `--write` activation persists the base in **`profile.config.json`**, and README regeneration reads that configuration. A real preview-only attempt refused the missing output assets and left both README/configuration unchanged.
+
+**Remaining owner-authorized setup:**
+
+1. Review/merge this refinement through the normal PR flow.
+2. Explicitly authorize output publication and verify/create repository variable `PROFILE_ASSET_PUBLICATION=enabled`.
+3. Run the workflow from the default branch and verify the generated `profile-assets` files.
+4. Run `node scripts/activate-asset-links.mjs` to review verified URL changes, then `--write` only when approved. Review and merge both README and configuration changes through a PR.
+5. Verify a subsequent scheduled update reaches the displayed light/dark/mobile/static assets, accounting for GitHub caching.
+
+The existing six-hour schedule, default-branch publication guard, read-only generation job, gated write job, unchanged-output comparison and failure preservation remain. Remote activation was not performed. Future generation does not require manual README edits once that initial authorized setup is complete.
 
 ## Actual validation
 
-- **29 unit tests passed**: exact tooltip counts, malformed/partial/duplicate data, public scope, repository pagination, forks, archived/empty repositories, byte aggregation, rounding, unavailable-data distinction, retry/backoff, leap-day streaks, stale streaks, retained fallback data, deterministic routes, exact daily increments, source immutability, sparse/dense/empty calendars, compatible expression topology, curved bounded motion, and identical restored pose.
-- **All asset readback checks passed**: real local paths, SVG syntax and safe content, original BIT geometry, source hashes, exact per-day labels, receipt totals, every active date, GIF size/loop/frame behavior, and pixel-identical first/last explorer frames.
-- The full offline pipeline completed: data/cards → SVG and GIF export → staging validation → atomic replacement. A failed staging validation retained the previous set; after the palette and staging-check corrections the full pipeline passed.
-- Live public retrieval succeeded and every reported metric is reproducible from captured public inputs. Search responses explicitly reported complete results. No screenshot/example statistics were used.
-- GitHub's actual Markdown API rendered the final README. Its sanitized HTML retained adaptive pictures, mobile/reduced-motion sources, relative images, and both collapsible sections.
-- **Six Chromium viewports passed**: light/dark at 1280 px, 390 px, and 320 px. Image loading, alt text, correct theme/mobile selection, no horizontal overflow, and reduced-motion switching passed.
-- GIF and animated-SVG playback passed locally. Four dedicated streak previews passed the open-ring/thickness checks. The final centered number and both theme ring crops were visually inspected.
-- The Komarev integration uses the original username and provider. Final automated previews intercept both direct Komarev and Camo URLs and reuse a captured response; they do not forward counter requests. No counter value was hardcoded into the production README or branding.
-- The prior 11 product/social/portfolio destination checks returned HTTP 200; those destinations were preserved. The counter integration was checked successfully as a separate dynamic SVG. No email or other message was sent.
-- Workflow YAML parsed with `generate` and `publish` jobs. No remote workflow execution or publication was attempted.
-- `git diff --check` passed. Final screenshots, browser results, animation measurements, and the consumption contact sheet are under `previews/`.
+- **37 Node test cases passed**, including the original data/motion suite, all 35 competencies, canonical consumption, URL activation/persistence, cache invalidation and both theme counter proxies. The suite also runs **four Python geometry cases**, all passing.
+- **25,494 asset readback checks passed**, covering paths, SVG safety, source hashes, original geometry, accurate day labels, shared receipt totals, frame behavior and exact explorer loop boundaries.
+- **16 responsive appearance cases passed:** both themes at 320, 390, 480, 768, 1024, 1280, 1440 and 1920 px. Correct source selection, 64–80 px consistent tiles, readable labels, one 15 px counter, reduced-motion alternatives, working details and no horizontal overflow were verified.
+- **30 raster technology previews** have zero-alpha outer corners. Complete source paths and monochrome colors are also checked in XML. Representative desktop, compact-phone and wide-phone grids were visually inspected.
+- Local GIF and sampled-SVG playback checks passed. Direct header/footer playback in both themes showed pixel changes 850 ms apart. All existing GIF bytes remain identical.
+- Technology and README regeneration are deterministic. The full offline pipeline and subsequent unchanged-output reuse completed. No removed production SVGs, duplicate receipts or tracked preview locations were recreated.
+- The approved GitHub Markdown API rendered the final README, preserving picture queries, the counter height, semantic text and collapsible sections. Previews use that actual sanitized HTML with local styling; they are not claimed to perfectly reproduce the hosted GitHub UI.
+- Workflow YAML parsed, syntax checks passed, and `git diff --check` passed.
 
-## Workflow activation remains unverified and disabled
+## Limits and evidence
 
-Generation is scheduled every six hours at minute 17 and can be dispatched manually after authorized publication. The default generation job has `contents: read`. Only the separate publish job has `contents: write`, and it requires a default-branch non-PR run plus explicit owner opt-in through `PROFILE_ASSET_PUBLICATION=enabled`.
+Hosted delivery of this unpublished refinement and complete scheduled publication remain unverified. Safari, Firefox, physical devices and assistive-technology sessions were not tested. Komarev retains its supported compact badge typography rather than a custom text-only skin.
 
-No repository variable, hosted workflow, remote branch, or live README was changed. The actual README currently uses existing relative assets. Once explicitly authorized, the first output publication and one-time verified link activation allow later successful scheduled runs to update the profile without manual README edits. The helper checks that every generated URL exists before proposing changes. It was not run.
-
-## Remaining limits
-
-- Hosted GitHub delivery/Camo for the new generated assets, site autoplay behavior, remote Actions, and scheduled publication remain untested because publication was explicitly withheld.
-- Statistics are dated snapshots, not continuously live. GitHub caching may delay visibility. Unchanged data retains its prior data-update timestamp.
-- Public indexed commit/search totals are not complete lifetime contribution history. Contributed-repository coverage excludes review/discussion-only activity. Longest streak is limited to the captured calendar.
-- Safari, Firefox, physical devices, and assistive-technology sessions were not tested.
-- The portfolio's current dark interface accent is `#91A6FF`, subtle borders are `#D9D8D2` / `#303030`, and BIT's original dark status dot is `#7893FF`. These verified tokens take precedence over illustrative specification colors.
-
-## Files and source record
-
-See `assets/SOURCES.md` for provenance, `assets/source-manifest.json` for copied-input hashes, and `scripts/README.md` for reproducible commands and metric definitions. `previews/changed-files.txt` lists every created, modified, and removed file in this pass.
-
-The old prototype contribution outputs and artifact-only workflow were replaced. Reused product source screenshots, original BIT master SVGs, fonts/licenses, and unrelated changes were preserved. The reference repository retains only its pre-existing modified `.DS_Store` status.
+Before/after desktop and mobile screenshots are under ignored `.cache/previews/before/` and `.cache/previews/after/`. The versioned baseline, dependency map, size measurements, publication audit and verification records are in `docs/`. Original font licenses, product sources, BIT originals and all required fallbacks remain. PersonalPortfolio was not modified; its pre-existing `.DS_Store` change was preserved.

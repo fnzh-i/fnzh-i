@@ -48,8 +48,8 @@ check(snapshot.get('schemaVersion')==2,'Expected complete public-data snapshot')
 for p in ACTIVITY.glob('bit-explorer-static-*.svg'):
  s=p.read_text();check(s.count('publicly displayed contributions')==len(snapshot['days']),'Activity cell count mismatch')
  for d in snapshot['days']:check(f'{d["date"]}: {d["count"]} publicly displayed contributions' in s,'Contribution count mismatch')
-for kind in ['desktop','mobile']:
- p=ACTIVITY/f'consumption-{kind}.json'
+for kind in ['shared']:
+ p=ACTIVITY/'consumption.json'
  if p.exists():
   receipt=json.loads(p.read_text());expected={d['date']:d['count'] for d in snapshot['days'] if d['count']>0};seen={};running=0
   for e in receipt['route']:

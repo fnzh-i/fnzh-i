@@ -1,0 +1,2486 @@
+[
+  {
+    "name": "light-desktop",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "counterIntercepted": 1,
+    "counterImages": 1,
+    "compactCounter": true,
+    "counterBox": {
+      "x": 448.53125,
+      "y": 381.3125,
+      "width": 57.4375,
+      "height": 15
+    },
+    "consistentTiles": true,
+    "tileSizes": [
+      {
+        "src": "frontend-light.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "backend-light.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "mobile-light.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "data-light.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "tools-light.svg",
+        "tilePixels": 80
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/branding/header-animated-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "https://camo.githubusercontent.com/1abea30ea6cbbb1fb0845316c9c49854e5dd8fc456a2103b518866a5e6559b9c/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d323334354538267374796c653d666c61742d737175617265",
+        "loaded": true,
+        "alt": true,
+        "counter": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/frontend-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/backend-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/data-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/tools-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/streak-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/stats-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/languages-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/bit-explorer-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/bit/original-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/branding/footer-animated-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      }
+    ],
+    "reducedMotionSources": [
+      "/assets/branding/header-light.svg",
+      "https://camo.githubusercontent.com/1abea30ea6cbbb1fb0845316c9c49854e5dd8fc456a2103b518866a5e6559b9c/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d323334354538267374796c653d666c61742d737175617265",
+      "/assets/technology/frontend-light.svg",
+      "/assets/technology/backend-light.svg",
+      "/assets/technology/mobile-light.svg",
+      "/assets/technology/data-light.svg",
+      "/assets/technology/tools-light.svg",
+      "/assets/activity/streak-light.svg",
+      "/assets/activity/stats-light.svg",
+      "/assets/activity/languages-light.svg",
+      "/assets/activity/bit-explorer-static-light.svg",
+      "/assets/bit/original-light.svg",
+      "/assets/branding/footer-light.svg"
+    ]
+  },
+  {
+    "name": "light-mobile",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "counterIntercepted": 1,
+    "counterImages": 1,
+    "compactCounter": true,
+    "counterBox": {
+      "x": 289.53125,
+      "y": 338.25,
+      "width": 57.4375,
+      "height": 15
+    },
+    "consistentTiles": true,
+    "tileSizes": [
+      {
+        "src": "frontend-mobile-light.svg",
+        "tilePixels": 79.55555555555556
+      },
+      {
+        "src": "backend-mobile-light.svg",
+        "tilePixels": 79.55555555555556
+      },
+      {
+        "src": "mobile-mobile-light.svg",
+        "tilePixels": 79.55555555555556
+      },
+      {
+        "src": "data-mobile-light.svg",
+        "tilePixels": 79.55555555555556
+      },
+      {
+        "src": "tools-mobile-light.svg",
+        "tilePixels": 79.55555555555556
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/branding/header-animated-mobile-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "https://camo.githubusercontent.com/1abea30ea6cbbb1fb0845316c9c49854e5dd8fc456a2103b518866a5e6559b9c/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d323334354538267374796c653d666c61742d737175617265",
+        "loaded": true,
+        "alt": true,
+        "counter": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/frontend-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/backend-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/mobile-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/data-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/tools-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/streak-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/stats-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/languages-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/bit-explorer-mobile-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/bit/original-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/branding/footer-animated-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      }
+    ],
+    "reducedMotionSources": [
+      "",
+      "https://camo.githubusercontent.com/1abea30ea6cbbb1fb0845316c9c49854e5dd8fc456a2103b518866a5e6559b9c/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d323334354538267374796c653d666c61742d737175617265",
+      "/assets/technology/frontend-mobile-light.svg",
+      "/assets/technology/backend-mobile-light.svg",
+      "/assets/technology/mobile-mobile-light.svg",
+      "/assets/technology/data-mobile-light.svg",
+      "/assets/technology/tools-mobile-light.svg",
+      "/assets/activity/streak-mobile-light.svg",
+      "/assets/activity/stats-mobile-light.svg",
+      "/assets/activity/languages-mobile-light.svg",
+      "/assets/activity/bit-explorer-static-mobile-light.svg",
+      "/assets/bit/original-light.svg",
+      ""
+    ]
+  },
+  {
+    "name": "light-narrow",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "counterIntercepted": 1,
+    "counterImages": 1,
+    "compactCounter": true,
+    "counterBox": {
+      "x": 16,
+      "y": 301,
+      "width": 57.4375,
+      "height": 15
+    },
+    "consistentTiles": true,
+    "tileSizes": [
+      {
+        "src": "frontend-mobile-light.svg",
+        "tilePixels": 64
+      },
+      {
+        "src": "backend-mobile-light.svg",
+        "tilePixels": 64
+      },
+      {
+        "src": "mobile-mobile-light.svg",
+        "tilePixels": 64
+      },
+      {
+        "src": "data-mobile-light.svg",
+        "tilePixels": 64
+      },
+      {
+        "src": "tools-mobile-light.svg",
+        "tilePixels": 64
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/branding/header-animated-mobile-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "https://camo.githubusercontent.com/1abea30ea6cbbb1fb0845316c9c49854e5dd8fc456a2103b518866a5e6559b9c/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d323334354538267374796c653d666c61742d737175617265",
+        "loaded": true,
+        "alt": true,
+        "counter": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/frontend-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/backend-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/mobile-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/data-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/tools-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/streak-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/stats-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/languages-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/bit-explorer-mobile-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/bit/original-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/branding/footer-animated-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      }
+    ],
+    "reducedMotionSources": [
+      "",
+      "https://camo.githubusercontent.com/1abea30ea6cbbb1fb0845316c9c49854e5dd8fc456a2103b518866a5e6559b9c/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d323334354538267374796c653d666c61742d737175617265",
+      "/assets/technology/frontend-mobile-light.svg",
+      "/assets/technology/backend-mobile-light.svg",
+      "/assets/technology/mobile-mobile-light.svg",
+      "/assets/technology/data-mobile-light.svg",
+      "/assets/technology/tools-mobile-light.svg",
+      "/assets/activity/streak-mobile-light.svg",
+      "/assets/activity/stats-mobile-light.svg",
+      "/assets/activity/languages-mobile-light.svg",
+      "",
+      "/assets/bit/original-light.svg",
+      ""
+    ]
+  },
+  {
+    "name": "light-phone-wide",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "counterIntercepted": 1,
+    "counterImages": 1,
+    "compactCounter": true,
+    "counterBox": {
+      "x": 289.53125,
+      "y": 417,
+      "width": 57.4375,
+      "height": 15
+    },
+    "consistentTiles": true,
+    "tileSizes": [
+      {
+        "src": "frontend-mobile-wide-light.svg",
+        "tilePixels": 74.66666666666667
+      },
+      {
+        "src": "backend-mobile-wide-light.svg",
+        "tilePixels": 74.66666666666667
+      },
+      {
+        "src": "mobile-mobile-wide-light.svg",
+        "tilePixels": 74.66666666666667
+      },
+      {
+        "src": "data-mobile-wide-light.svg",
+        "tilePixels": 74.66666666666667
+      },
+      {
+        "src": "tools-mobile-wide-light.svg",
+        "tilePixels": 74.66666666666667
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/branding/header-animated-mobile-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "https://camo.githubusercontent.com/1abea30ea6cbbb1fb0845316c9c49854e5dd8fc456a2103b518866a5e6559b9c/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d323334354538267374796c653d666c61742d737175617265",
+        "loaded": true,
+        "alt": true,
+        "counter": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/frontend-mobile-wide-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/backend-mobile-wide-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/mobile-mobile-wide-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/data-mobile-wide-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/tools-mobile-wide-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/streak-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/stats-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/languages-mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/bit-explorer-mobile-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/bit/original-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/branding/footer-animated-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      }
+    ],
+    "reducedMotionSources": [
+      "/assets/branding/header-mobile-light.svg",
+      "https://camo.githubusercontent.com/1abea30ea6cbbb1fb0845316c9c49854e5dd8fc456a2103b518866a5e6559b9c/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d323334354538267374796c653d666c61742d737175617265",
+      "/assets/technology/frontend-mobile-wide-light.svg",
+      "/assets/technology/backend-mobile-wide-light.svg",
+      "/assets/technology/mobile-mobile-wide-light.svg",
+      "/assets/technology/data-mobile-wide-light.svg",
+      "/assets/technology/tools-mobile-wide-light.svg",
+      "/assets/activity/streak-mobile-light.svg",
+      "/assets/activity/stats-mobile-light.svg",
+      "/assets/activity/languages-mobile-light.svg",
+      "/assets/activity/bit-explorer-static-mobile-light.svg",
+      "/assets/bit/original-light.svg",
+      "/assets/branding/footer-light.svg"
+    ]
+  },
+  {
+    "name": "light-tablet",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "counterIntercepted": 1,
+    "counterImages": 1,
+    "compactCounter": true,
+    "counterBox": {
+      "x": 314.53125,
+      "y": 294.375,
+      "width": 57.4375,
+      "height": 15
+    },
+    "consistentTiles": true,
+    "tileSizes": [
+      {
+        "src": "frontend-light.svg",
+        "tilePixels": 65.96153846153847
+      },
+      {
+        "src": "backend-light.svg",
+        "tilePixels": 65.96153846153847
+      },
+      {
+        "src": "mobile-light.svg",
+        "tilePixels": 65.96153846153847
+      },
+      {
+        "src": "data-light.svg",
+        "tilePixels": 65.96153846153847
+      },
+      {
+        "src": "tools-light.svg",
+        "tilePixels": 65.96153846153847
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/branding/header-animated-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "https://camo.githubusercontent.com/1abea30ea6cbbb1fb0845316c9c49854e5dd8fc456a2103b518866a5e6559b9c/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d323334354538267374796c653d666c61742d737175617265",
+        "loaded": true,
+        "alt": true,
+        "counter": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/frontend-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/backend-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/data-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/tools-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/streak-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/stats-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/languages-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/bit-explorer-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/bit/original-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/branding/footer-animated-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      }
+    ],
+    "reducedMotionSources": [
+      "/assets/branding/header-light.svg",
+      "https://camo.githubusercontent.com/1abea30ea6cbbb1fb0845316c9c49854e5dd8fc456a2103b518866a5e6559b9c/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d323334354538267374796c653d666c61742d737175617265",
+      "/assets/technology/frontend-light.svg",
+      "/assets/technology/backend-light.svg",
+      "/assets/technology/mobile-light.svg",
+      "/assets/technology/data-light.svg",
+      "/assets/technology/tools-light.svg",
+      "/assets/activity/streak-light.svg",
+      "/assets/activity/stats-light.svg",
+      "/assets/activity/languages-light.svg",
+      "/assets/activity/bit-explorer-static-light.svg",
+      "/assets/bit/original-light.svg",
+      "/assets/branding/footer-light.svg"
+    ]
+  },
+  {
+    "name": "light-laptop",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "counterIntercepted": 1,
+    "counterImages": 1,
+    "compactCounter": true,
+    "counterBox": {
+      "x": 320.53125,
+      "y": 381.3125,
+      "width": 57.4375,
+      "height": 15
+    },
+    "consistentTiles": true,
+    "tileSizes": [
+      {
+        "src": "frontend-light.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "backend-light.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "mobile-light.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "data-light.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "tools-light.svg",
+        "tilePixels": 80
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/branding/header-animated-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "https://camo.githubusercontent.com/1abea30ea6cbbb1fb0845316c9c49854e5dd8fc456a2103b518866a5e6559b9c/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d323334354538267374796c653d666c61742d737175617265",
+        "loaded": true,
+        "alt": true,
+        "counter": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/frontend-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/backend-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/data-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/tools-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/streak-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/stats-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/languages-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/bit-explorer-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/bit/original-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/branding/footer-animated-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      }
+    ],
+    "reducedMotionSources": [
+      "/assets/branding/header-light.svg",
+      "https://camo.githubusercontent.com/1abea30ea6cbbb1fb0845316c9c49854e5dd8fc456a2103b518866a5e6559b9c/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d323334354538267374796c653d666c61742d737175617265",
+      "/assets/technology/frontend-light.svg",
+      "/assets/technology/backend-light.svg",
+      "/assets/technology/mobile-light.svg",
+      "/assets/technology/data-light.svg",
+      "/assets/technology/tools-light.svg",
+      "/assets/activity/streak-light.svg",
+      "/assets/activity/stats-light.svg",
+      "/assets/activity/languages-light.svg",
+      "/assets/activity/bit-explorer-static-light.svg",
+      "/assets/bit/original-light.svg",
+      "/assets/branding/footer-light.svg"
+    ]
+  },
+  {
+    "name": "light-desktop-wide",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "counterIntercepted": 1,
+    "counterImages": 1,
+    "compactCounter": true,
+    "counterBox": {
+      "x": 528.53125,
+      "y": 381.3125,
+      "width": 57.4375,
+      "height": 15
+    },
+    "consistentTiles": true,
+    "tileSizes": [
+      {
+        "src": "frontend-light.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "backend-light.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "mobile-light.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "data-light.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "tools-light.svg",
+        "tilePixels": 80
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/branding/header-animated-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "https://camo.githubusercontent.com/1abea30ea6cbbb1fb0845316c9c49854e5dd8fc456a2103b518866a5e6559b9c/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d323334354538267374796c653d666c61742d737175617265",
+        "loaded": true,
+        "alt": true,
+        "counter": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/frontend-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/backend-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/data-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/tools-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/streak-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/stats-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/languages-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/bit-explorer-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/bit/original-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/branding/footer-animated-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      }
+    ],
+    "reducedMotionSources": [
+      "",
+      "https://camo.githubusercontent.com/1abea30ea6cbbb1fb0845316c9c49854e5dd8fc456a2103b518866a5e6559b9c/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d323334354538267374796c653d666c61742d737175617265",
+      "/assets/technology/frontend-light.svg",
+      "/assets/technology/backend-light.svg",
+      "/assets/technology/mobile-light.svg",
+      "/assets/technology/data-light.svg",
+      "/assets/technology/tools-light.svg",
+      "/assets/activity/streak-light.svg",
+      "/assets/activity/stats-light.svg",
+      "/assets/activity/languages-light.svg",
+      "/assets/activity/bit-explorer-static-light.svg",
+      "/assets/bit/original-light.svg",
+      ""
+    ]
+  },
+  {
+    "name": "light-wide",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "counterIntercepted": 1,
+    "counterImages": 1,
+    "compactCounter": true,
+    "counterBox": {
+      "x": 768.53125,
+      "y": 381.3125,
+      "width": 57.4375,
+      "height": 15
+    },
+    "consistentTiles": true,
+    "tileSizes": [
+      {
+        "src": "frontend-light.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "backend-light.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "mobile-light.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "data-light.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "tools-light.svg",
+        "tilePixels": 80
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/branding/header-animated-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "https://camo.githubusercontent.com/1abea30ea6cbbb1fb0845316c9c49854e5dd8fc456a2103b518866a5e6559b9c/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d323334354538267374796c653d666c61742d737175617265",
+        "loaded": true,
+        "alt": true,
+        "counter": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/frontend-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/backend-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/mobile-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/data-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/tools-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/streak-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/stats-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/languages-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/bit-explorer-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/bit/original-light.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/branding/footer-animated-light.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      }
+    ],
+    "reducedMotionSources": [
+      "",
+      "https://camo.githubusercontent.com/1abea30ea6cbbb1fb0845316c9c49854e5dd8fc456a2103b518866a5e6559b9c/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d323334354538267374796c653d666c61742d737175617265",
+      "/assets/technology/frontend-light.svg",
+      "/assets/technology/backend-light.svg",
+      "/assets/technology/mobile-light.svg",
+      "/assets/technology/data-light.svg",
+      "/assets/technology/tools-light.svg",
+      "/assets/activity/streak-light.svg",
+      "/assets/activity/stats-light.svg",
+      "/assets/activity/languages-light.svg",
+      "/assets/activity/bit-explorer-static-light.svg",
+      "/assets/bit/original-light.svg",
+      ""
+    ]
+  },
+  {
+    "name": "dark-desktop",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "counterIntercepted": 1,
+    "counterImages": 1,
+    "compactCounter": true,
+    "counterBox": {
+      "x": 448.53125,
+      "y": 381.3125,
+      "width": 57.4375,
+      "height": 15
+    },
+    "consistentTiles": true,
+    "tileSizes": [
+      {
+        "src": "frontend-dark.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "backend-dark.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "mobile-dark.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "data-dark.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "tools-dark.svg",
+        "tilePixels": 80
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/branding/header-animated-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "https://camo.githubusercontent.com/9af29e18fa9b225eaaf82c0947c6a77efdd5d49246d36141d51fffb3dbaba3b6/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d373839334646267374796c653d666c61742d737175617265",
+        "loaded": true,
+        "alt": true,
+        "counter": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/frontend-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/backend-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/data-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/tools-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/streak-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/stats-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/languages-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/bit-explorer-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/bit/original-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/branding/footer-animated-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      }
+    ],
+    "reducedMotionSources": [
+      "",
+      "https://camo.githubusercontent.com/9af29e18fa9b225eaaf82c0947c6a77efdd5d49246d36141d51fffb3dbaba3b6/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d373839334646267374796c653d666c61742d737175617265",
+      "/assets/technology/frontend-dark.svg",
+      "/assets/technology/backend-dark.svg",
+      "/assets/technology/mobile-dark.svg",
+      "/assets/technology/data-dark.svg",
+      "/assets/technology/tools-dark.svg",
+      "/assets/activity/streak-dark.svg",
+      "/assets/activity/stats-dark.svg",
+      "/assets/activity/languages-dark.svg",
+      "",
+      "/assets/bit/original-dark.svg",
+      ""
+    ]
+  },
+  {
+    "name": "dark-mobile",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "counterIntercepted": 1,
+    "counterImages": 1,
+    "compactCounter": true,
+    "counterBox": {
+      "x": 289.53125,
+      "y": 338.25,
+      "width": 57.4375,
+      "height": 15
+    },
+    "consistentTiles": true,
+    "tileSizes": [
+      {
+        "src": "frontend-mobile-dark.svg",
+        "tilePixels": 79.55555555555556
+      },
+      {
+        "src": "backend-mobile-dark.svg",
+        "tilePixels": 79.55555555555556
+      },
+      {
+        "src": "mobile-mobile-dark.svg",
+        "tilePixels": 79.55555555555556
+      },
+      {
+        "src": "data-mobile-dark.svg",
+        "tilePixels": 79.55555555555556
+      },
+      {
+        "src": "tools-mobile-dark.svg",
+        "tilePixels": 79.55555555555556
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/branding/header-animated-mobile-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "https://camo.githubusercontent.com/9af29e18fa9b225eaaf82c0947c6a77efdd5d49246d36141d51fffb3dbaba3b6/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d373839334646267374796c653d666c61742d737175617265",
+        "loaded": true,
+        "alt": true,
+        "counter": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/frontend-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/backend-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/mobile-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/data-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/tools-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/streak-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/stats-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/languages-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/bit-explorer-mobile-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/bit/original-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/branding/footer-animated-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      }
+    ],
+    "reducedMotionSources": [
+      "",
+      "https://camo.githubusercontent.com/9af29e18fa9b225eaaf82c0947c6a77efdd5d49246d36141d51fffb3dbaba3b6/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d373839334646267374796c653d666c61742d737175617265",
+      "/assets/technology/frontend-mobile-dark.svg",
+      "/assets/technology/backend-mobile-dark.svg",
+      "/assets/technology/mobile-mobile-dark.svg",
+      "/assets/technology/data-mobile-dark.svg",
+      "/assets/technology/tools-mobile-dark.svg",
+      "/assets/activity/streak-mobile-dark.svg",
+      "/assets/activity/stats-mobile-dark.svg",
+      "/assets/activity/languages-mobile-dark.svg",
+      "",
+      "/assets/bit/original-dark.svg",
+      ""
+    ]
+  },
+  {
+    "name": "dark-narrow",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "counterIntercepted": 1,
+    "counterImages": 1,
+    "compactCounter": true,
+    "counterBox": {
+      "x": 16,
+      "y": 301,
+      "width": 57.4375,
+      "height": 15
+    },
+    "consistentTiles": true,
+    "tileSizes": [
+      {
+        "src": "frontend-mobile-dark.svg",
+        "tilePixels": 64
+      },
+      {
+        "src": "backend-mobile-dark.svg",
+        "tilePixels": 64
+      },
+      {
+        "src": "mobile-mobile-dark.svg",
+        "tilePixels": 64
+      },
+      {
+        "src": "data-mobile-dark.svg",
+        "tilePixels": 64
+      },
+      {
+        "src": "tools-mobile-dark.svg",
+        "tilePixels": 64
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/branding/header-animated-mobile-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "https://camo.githubusercontent.com/9af29e18fa9b225eaaf82c0947c6a77efdd5d49246d36141d51fffb3dbaba3b6/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d373839334646267374796c653d666c61742d737175617265",
+        "loaded": true,
+        "alt": true,
+        "counter": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/frontend-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/backend-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/mobile-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/data-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/tools-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/streak-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/stats-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/languages-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/bit-explorer-mobile-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/bit/original-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/branding/footer-animated-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      }
+    ],
+    "reducedMotionSources": [
+      "",
+      "https://camo.githubusercontent.com/9af29e18fa9b225eaaf82c0947c6a77efdd5d49246d36141d51fffb3dbaba3b6/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d373839334646267374796c653d666c61742d737175617265",
+      "/assets/technology/frontend-mobile-dark.svg",
+      "/assets/technology/backend-mobile-dark.svg",
+      "/assets/technology/mobile-mobile-dark.svg",
+      "/assets/technology/data-mobile-dark.svg",
+      "/assets/technology/tools-mobile-dark.svg",
+      "/assets/activity/streak-mobile-dark.svg",
+      "/assets/activity/stats-mobile-dark.svg",
+      "/assets/activity/languages-mobile-dark.svg",
+      "",
+      "/assets/bit/original-dark.svg",
+      ""
+    ]
+  },
+  {
+    "name": "dark-phone-wide",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "counterIntercepted": 1,
+    "counterImages": 1,
+    "compactCounter": true,
+    "counterBox": {
+      "x": 289.53125,
+      "y": 417,
+      "width": 57.4375,
+      "height": 15
+    },
+    "consistentTiles": true,
+    "tileSizes": [
+      {
+        "src": "frontend-mobile-wide-dark.svg",
+        "tilePixels": 74.66666666666667
+      },
+      {
+        "src": "backend-mobile-wide-dark.svg",
+        "tilePixels": 74.66666666666667
+      },
+      {
+        "src": "mobile-mobile-wide-dark.svg",
+        "tilePixels": 74.66666666666667
+      },
+      {
+        "src": "data-mobile-wide-dark.svg",
+        "tilePixels": 74.66666666666667
+      },
+      {
+        "src": "tools-mobile-wide-dark.svg",
+        "tilePixels": 74.66666666666667
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/branding/header-animated-mobile-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "https://camo.githubusercontent.com/9af29e18fa9b225eaaf82c0947c6a77efdd5d49246d36141d51fffb3dbaba3b6/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d373839334646267374796c653d666c61742d737175617265",
+        "loaded": true,
+        "alt": true,
+        "counter": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/frontend-mobile-wide-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/backend-mobile-wide-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/mobile-mobile-wide-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/data-mobile-wide-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/tools-mobile-wide-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/streak-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/stats-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/languages-mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/bit-explorer-mobile-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/bit/original-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/branding/footer-animated-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      }
+    ],
+    "reducedMotionSources": [
+      "",
+      "https://camo.githubusercontent.com/9af29e18fa9b225eaaf82c0947c6a77efdd5d49246d36141d51fffb3dbaba3b6/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d373839334646267374796c653d666c61742d737175617265",
+      "/assets/technology/frontend-mobile-wide-dark.svg",
+      "/assets/technology/backend-mobile-wide-dark.svg",
+      "/assets/technology/mobile-mobile-wide-dark.svg",
+      "/assets/technology/data-mobile-wide-dark.svg",
+      "/assets/technology/tools-mobile-wide-dark.svg",
+      "/assets/activity/streak-mobile-dark.svg",
+      "/assets/activity/stats-mobile-dark.svg",
+      "/assets/activity/languages-mobile-dark.svg",
+      "/assets/activity/bit-explorer-static-mobile-dark.svg",
+      "/assets/bit/original-dark.svg",
+      ""
+    ]
+  },
+  {
+    "name": "dark-tablet",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "counterIntercepted": 1,
+    "counterImages": 1,
+    "compactCounter": true,
+    "counterBox": {
+      "x": 314.53125,
+      "y": 294.375,
+      "width": 57.4375,
+      "height": 15
+    },
+    "consistentTiles": true,
+    "tileSizes": [
+      {
+        "src": "frontend-dark.svg",
+        "tilePixels": 65.96153846153847
+      },
+      {
+        "src": "backend-dark.svg",
+        "tilePixels": 65.96153846153847
+      },
+      {
+        "src": "mobile-dark.svg",
+        "tilePixels": 65.96153846153847
+      },
+      {
+        "src": "data-dark.svg",
+        "tilePixels": 65.96153846153847
+      },
+      {
+        "src": "tools-dark.svg",
+        "tilePixels": 65.96153846153847
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/branding/header-animated-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "https://camo.githubusercontent.com/9af29e18fa9b225eaaf82c0947c6a77efdd5d49246d36141d51fffb3dbaba3b6/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d373839334646267374796c653d666c61742d737175617265",
+        "loaded": true,
+        "alt": true,
+        "counter": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/frontend-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/backend-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/data-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/tools-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/streak-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/stats-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/languages-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/bit-explorer-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/bit/original-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/branding/footer-animated-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      }
+    ],
+    "reducedMotionSources": [
+      "",
+      "https://camo.githubusercontent.com/9af29e18fa9b225eaaf82c0947c6a77efdd5d49246d36141d51fffb3dbaba3b6/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d373839334646267374796c653d666c61742d737175617265",
+      "/assets/technology/frontend-dark.svg",
+      "/assets/technology/backend-dark.svg",
+      "/assets/technology/mobile-dark.svg",
+      "/assets/technology/data-dark.svg",
+      "/assets/technology/tools-dark.svg",
+      "/assets/activity/streak-dark.svg",
+      "/assets/activity/stats-dark.svg",
+      "/assets/activity/languages-dark.svg",
+      "",
+      "/assets/bit/original-dark.svg",
+      ""
+    ]
+  },
+  {
+    "name": "dark-laptop",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "counterIntercepted": 1,
+    "counterImages": 1,
+    "compactCounter": true,
+    "counterBox": {
+      "x": 320.53125,
+      "y": 381.3125,
+      "width": 57.4375,
+      "height": 15
+    },
+    "consistentTiles": true,
+    "tileSizes": [
+      {
+        "src": "frontend-dark.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "backend-dark.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "mobile-dark.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "data-dark.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "tools-dark.svg",
+        "tilePixels": 80
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/branding/header-animated-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "https://camo.githubusercontent.com/9af29e18fa9b225eaaf82c0947c6a77efdd5d49246d36141d51fffb3dbaba3b6/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d373839334646267374796c653d666c61742d737175617265",
+        "loaded": true,
+        "alt": true,
+        "counter": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/frontend-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/backend-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/data-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/tools-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/streak-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/stats-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/languages-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/bit-explorer-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/bit/original-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/branding/footer-animated-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      }
+    ],
+    "reducedMotionSources": [
+      "",
+      "https://camo.githubusercontent.com/9af29e18fa9b225eaaf82c0947c6a77efdd5d49246d36141d51fffb3dbaba3b6/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d373839334646267374796c653d666c61742d737175617265",
+      "/assets/technology/frontend-dark.svg",
+      "/assets/technology/backend-dark.svg",
+      "/assets/technology/mobile-dark.svg",
+      "/assets/technology/data-dark.svg",
+      "/assets/technology/tools-dark.svg",
+      "/assets/activity/streak-dark.svg",
+      "/assets/activity/stats-dark.svg",
+      "/assets/activity/languages-dark.svg",
+      "",
+      "/assets/bit/original-dark.svg",
+      ""
+    ]
+  },
+  {
+    "name": "dark-desktop-wide",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "counterIntercepted": 1,
+    "counterImages": 1,
+    "compactCounter": true,
+    "counterBox": {
+      "x": 528.53125,
+      "y": 381.3125,
+      "width": 57.4375,
+      "height": 15
+    },
+    "consistentTiles": true,
+    "tileSizes": [
+      {
+        "src": "frontend-dark.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "backend-dark.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "mobile-dark.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "data-dark.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "tools-dark.svg",
+        "tilePixels": 80
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/branding/header-animated-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "https://camo.githubusercontent.com/9af29e18fa9b225eaaf82c0947c6a77efdd5d49246d36141d51fffb3dbaba3b6/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d373839334646267374796c653d666c61742d737175617265",
+        "loaded": true,
+        "alt": true,
+        "counter": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/frontend-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/backend-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/data-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/tools-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/streak-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/stats-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/languages-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/bit-explorer-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/bit/original-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/branding/footer-animated-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      }
+    ],
+    "reducedMotionSources": [
+      "",
+      "https://camo.githubusercontent.com/9af29e18fa9b225eaaf82c0947c6a77efdd5d49246d36141d51fffb3dbaba3b6/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d373839334646267374796c653d666c61742d737175617265",
+      "/assets/technology/frontend-dark.svg",
+      "/assets/technology/backend-dark.svg",
+      "/assets/technology/mobile-dark.svg",
+      "/assets/technology/data-dark.svg",
+      "/assets/technology/tools-dark.svg",
+      "/assets/activity/streak-dark.svg",
+      "/assets/activity/stats-dark.svg",
+      "/assets/activity/languages-dark.svg",
+      "",
+      "/assets/bit/original-dark.svg",
+      ""
+    ]
+  },
+  {
+    "name": "dark-wide",
+    "passed": true,
+    "overflow": false,
+    "details": 2,
+    "themeSelection": true,
+    "mobileSelection": true,
+    "counterIntercepted": 1,
+    "counterImages": 1,
+    "compactCounter": true,
+    "counterBox": {
+      "x": 768.53125,
+      "y": 381.3125,
+      "width": 57.4375,
+      "height": 15
+    },
+    "consistentTiles": true,
+    "tileSizes": [
+      {
+        "src": "frontend-dark.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "backend-dark.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "mobile-dark.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "data-dark.svg",
+        "tilePixels": 80
+      },
+      {
+        "src": "tools-dark.svg",
+        "tilePixels": 80
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/branding/header-animated-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "https://camo.githubusercontent.com/9af29e18fa9b225eaaf82c0947c6a77efdd5d49246d36141d51fffb3dbaba3b6/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d373839334646267374796c653d666c61742d737175617265",
+        "loaded": true,
+        "alt": true,
+        "counter": true
+      },
+      {
+        "src": "/assets/projects/notako-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/notedbro-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/projects/dolphub-showcase.webp",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/frontend-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/backend-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/mobile-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/data-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/technology/tools-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/streak-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/stats-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/languages-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/activity/bit-explorer-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/bit/original-dark.svg",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      },
+      {
+        "src": "/assets/branding/footer-animated-dark.gif",
+        "loaded": true,
+        "alt": true,
+        "counter": false
+      }
+    ],
+    "reducedMotionSources": [
+      "",
+      "https://camo.githubusercontent.com/9af29e18fa9b225eaaf82c0947c6a77efdd5d49246d36141d51fffb3dbaba3b6/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d666e7a682d69266c6162656c3d564945575326636f6c6f723d373839334646267374796c653d666c61742d737175617265",
+      "/assets/technology/frontend-dark.svg",
+      "/assets/technology/backend-dark.svg",
+      "/assets/technology/mobile-dark.svg",
+      "/assets/technology/data-dark.svg",
+      "/assets/technology/tools-dark.svg",
+      "/assets/activity/streak-dark.svg",
+      "/assets/activity/stats-dark.svg",
+      "/assets/activity/languages-dark.svg",
+      "",
+      "/assets/bit/original-dark.svg",
+      ""
+    ]
+  },
+  {
+    "name": "animated-gif-playback",
+    "passed": true
+  },
+  {
+    "name": "animated-svg-local-playback",
+    "passed": true
+  },
+  {
+    "name": "streak-ring-light",
+    "passed": true,
+    "thickness": "10",
+    "shape": "path",
+    "cap": "round"
+  },
+  {
+    "name": "streak-ring-mobile-light",
+    "passed": true,
+    "thickness": "10",
+    "shape": "path",
+    "cap": "round"
+  },
+  {
+    "name": "streak-ring-dark",
+    "passed": true,
+    "thickness": "10",
+    "shape": "path",
+    "cap": "round"
+  },
+  {
+    "name": "streak-ring-mobile-dark",
+    "passed": true,
+    "thickness": "10",
+    "shape": "path",
+    "cap": "round"
+  }
+]

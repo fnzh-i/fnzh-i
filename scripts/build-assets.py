@@ -6,7 +6,8 @@ Requires Pillow, fonttools[woff] and brotli. Run from repository root.
 import sys
 from pathlib import Path
 sys.path.insert(0,str(Path('.cache/python').resolve()))
-import base64, json, re, html
+import json, re, html
+from svg_geometry import squircle_path,logo_svg
 from PIL import Image, ImageDraw, ImageFont
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
@@ -70,30 +71,40 @@ def build_branding():
   (ROOT/f'assets/branding/footer-{theme}.svg').write_text(svg(1280,182,'FN.SH — End of source file. BIT is sleeping.',f))
   d=f'<rect width="1200" height="150" fill="{t["bg"]}"/><path d="M36 1H1164 M36 149H1164" stroke="{t["border"]}"/>'+bit(theme,34,14,112)
   d+=text('BIT / THE DIGITAL COMPANION',176,49,13,t['accent'],mono=True)+text('“Yes, I work here.”',176,97,30,t['fg'],700)+text('Small in form. Curious by design.',728,91,16,t['muted'])
-  (ROOT/f'assets/bit/dialogue-{theme}.svg').write_text(svg(1200,150,'BIT says: Yes, I work here. Small in form. Curious by design.',d))
+  destination=ROOT/f'.cache/intermediate/bit/dialogue-{theme}.svg';destination.parent.mkdir(parents=True,exist_ok=True)
+  destination.write_text(svg(1200,150,'BIT says: Yes, I work here. Small in form. Curious by design.',d))
 
-CATEGORIES=[
- ('frontend','Frontend Engineering',[('react','React'),('typescript','TypeScript'),('nextdotjs','Next.js'),('tailwindcss','Tailwind'),('javascript','JavaScript'),('html5','HTML'),('css','CSS')]),
- ('backend','Backend and API Systems',[('laravel','Laravel'),('php','PHP'),('nodedotjs','Node.js'),('express','Express'),('python','Python')]),
- ('mobile','Mobile Development',[('swift','Swift / SwiftUI'),('kotlin','Kotlin'),('androidstudio','Android Studio')]),
- ('data','Data and Infrastructure',[('mysql','MySQL'),('postgresql','PostgreSQL'),('docker','Docker'),('firebase','Firebase'),('supabase','Supabase'),('linux','Linux')]),
- ('tools','Development Tools',[('git','Git'),('postman','Postman'),('figma','Figma'),('n8n','n8n')])]
+CATEGORIES=json.loads((ROOT/'assets/technology/catalog.json').read_text())
+def text_width(s,size):
+ f=FONTS[('geist-mono',500)];gs=f.getGlyphSet();cmap=f.getBestCmap()
+ return sum(gs[cmap.get(ord(c),'.notdef')].width for c in s)*size/f['head'].unitsPerEm
+
+def label_lines(label,size,max_width):
+ lines=['']
+ for word in label.split():
+  candidate=(lines[-1]+' '+word).strip()
+  if lines[-1] and text_width(candidate,size)>max_width:lines.append(word)
+  else:lines[-1]=candidate
+ if any(text_width(line,size)>max_width for line in lines):raise ValueError('Technology label exceeds its cell')
+ return lines
+
 def build_strips():
  for theme,t in THEMES.items():
-  for slug,title,icons in CATEGORIES:
-   b=f'<rect width="1200" height="110" fill="{t["bg"]}"/>'
-   for i,(name,label) in enumerate(icons):
-    source=(ROOT/f'assets/technology/logos/{name}.svg').read_text()
-    path=re.search(r'<path d="([^"]+)"',source).group(1)
-    x=26+i*167
-    b+=f'<g transform="translate({x} 22) scale(1.45)"><path d="{path}" fill="{t["fg"]}"/></g>'+text(label,x,89,15,t['muted'],500,mono=True)
-   (ROOT/f'assets/technology/{slug}-{theme}.svg').write_text(svg(1200,110,title+': '+', '.join(v for _,v in icons),b))
-   rows=(len(icons)+2)//3;mobile=f'<rect width="600" height="{rows*118}" fill="{t["bg"]}"/>'
-   for i,(name,label) in enumerate(icons):
-    source=(ROOT/f'assets/technology/logos/{name}.svg').read_text();p=re.search(r'<path d="([^"]+)"',source).group(1)
-    x=20+(i%3)*200;y=12+(i//3)*118
-    mobile+=f'<g transform="translate({x} {y}) scale(1.7)"><path d="{p}" fill="{t["fg"]}"/></g>'+text(label,x,y+79,19,t['muted'],500,mono=True)
-   (ROOT/f'assets/technology/{slug}-mobile-{theme}.svg').write_text(svg(600,rows*118,title+': '+', '.join(v for _,v in icons),mobile))
+  for category in CATEGORIES:
+   slug,title,icons=category['slug'],category['title'],category['items']
+   for variant,max_cols,cell in [('desktop',8,104),('mobile',3,120),('mobile-wide',4,120)]:
+    mobile=variant!='desktop';cols=min(len(icons),max_cols);rows=(len(icons)+cols-1)//cols;size=16 if mobile else 14.5
+    body='';tile_bg='#1C1C1C' if theme=='dark' else t['bg']
+    for i,(name,label) in enumerate(icons):
+     cx=(i%cols)*cell+cell/2;y=8+(i//cols)*144;x=cx-40
+     body+=f'<path data-tile="{name}" d="{squircle_path(x,y,80,80)}" fill="{tile_bg}" stroke="{t["border"]}" stroke-width="1"/>'
+     optical={'react':46,'php':46,'docker':46,'mysql':44,'express':46,'n8n':46,'cplusplus':44}.get(name,40)
+     body+=logo_svg(ROOT/f'assets/technology/logos/{name}.svg',cx-optical/2,y+40-optical/2,optical,t['fg'],tile_bg,f'{slug}-{theme}-{i}')
+     for line_no,line in enumerate(label_lines(label,size,cell-12)):
+      body+=text(line,cx-text_width(line,size)/2,y+105+line_no*19,size,t['muted'],500,mono=True)
+    filename=f'{slug}-'+(variant+'-' if mobile else '')+theme+'.svg'
+    canvas_width=max_cols*cell
+    (ROOT/'assets/technology'/filename).write_text(svg(canvas_width,rows*144,title+': '+', '.join(v for _,v in icons),body))
 
 def font(size,weight=400,mono=False):return ImageFont.truetype(str(ROOT/f'.cache/fonts/{"geist-mono" if mono else "geist"}-{weight}.ttf'),size)
 def draw(im,s,xy,size=24,fill='#171717',weight=400,mono=False):ImageDraw.Draw(im).text(xy,s,font=font(size,weight,mono),fill=fill)
@@ -130,4 +141,5 @@ def build_products():
   card.save(ROOT/f'assets/projects/{slug}-showcase.webp','WEBP',quality=90,method=6)
 
 if __name__=='__main__':
- build_branding();build_strips();build_products();print('Built outlined branding, technology strips, and real-screenshot product cards.')
+ if '--technology-only' in sys.argv:build_strips();print('Built transparent monochrome squircle technology grids.')
+ else:build_branding();build_strips();build_products();print('Built outlined branding, technology strips, and real-screenshot product cards.')
