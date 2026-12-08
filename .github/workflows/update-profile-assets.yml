@@ -1,0 +1,90 @@
+name: Update FN.SH profile assets
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/**'
+      - 'tests/**'
+      - 'assets/activity/**'
+      - '.github/workflows/update-profile-assets.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-assets-${{ github.event_name == 'pull_request' && github.ref || 'scheduled-output' }}
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install raster renderer and licensed font tooling
+        run: python -m pip install -r scripts/requirements.txt
+      - name: Unit tests
+        run: npm test
+      - name: Generate from actual public data
+        if: github.event_name != 'pull_request'
+        run: node scripts/generate-all.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Verify captured data on pull requests
+        if: github.event_name == 'pull_request'
+        run: node scripts/generate-all.mjs --offline
+      - name: Validate all local image references
+        run: npm run validate
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fnsh-profile-assets
+          path: assets/activity/
+          retention-days: 14
+
+  # Remains disabled until the owner explicitly authorizes output publication
+  # by setting PROFILE_ASSET_PUBLICATION=enabled. No activation is performed here.
+  publish:
+    needs: generate
+    if: github.event_name != 'pull_request' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) && vars.PROFILE_ASSET_PUBLICATION == 'enabled'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: fnsh-profile-assets
+          path: ${{ runner.temp }}/fnsh-generated
+      - name: Publish only the generated output branch when data changed
+        env:
+          ASSET_INPUT: ${{ runner.temp }}/fnsh-generated
+        run: |
+          git fetch origin profile-assets || true
+          if git show-ref --verify --quiet refs/remotes/origin/profile-assets; then
+            git switch -c profile-assets --no-track origin/profile-assets
+          else
+            git switch --orphan profile-assets
+            git rm -rf --ignore-unmatch .
+          fi
+          rm -rf assets/activity
+          mkdir -p assets/activity
+          cp -R "$ASSET_INPUT/." assets/activity/
+          git add assets/activity
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name fnzh-i
+          git config user.email fnzh-i@users.noreply.github.com
+          git commit -m "Refresh public FN.SH activity assets"
+          git push origin HEAD:refs/heads/profile-assets

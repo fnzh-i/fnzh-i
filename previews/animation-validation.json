@@ -1,0 +1,186 @@
+[
+  {
+    "path": "assets/activity/bit-explorer-light.gif",
+    "frames": 2475,
+    "durationMs": 82500,
+    "bytes": 3092419,
+    "averageFps": 30.0,
+    "largestDeltaPixels": 384000,
+    "loopBoundaryIdentical": true
+  },
+  {
+    "path": "assets/activity/bit-explorer-dark.gif",
+    "frames": 2475,
+    "durationMs": 82500,
+    "bytes": 3079958,
+    "averageFps": 30.0,
+    "largestDeltaPixels": 384000,
+    "loopBoundaryIdentical": true
+  },
+  {
+    "path": "assets/activity/bit-explorer-mobile-light.gif",
+    "frames": 2475,
+    "durationMs": 82500,
+    "bytes": 1641903,
+    "averageFps": 30.0,
+    "largestDeltaPixels": 181760,
+    "loopBoundaryIdentical": true
+  },
+  {
+    "path": "assets/activity/bit-explorer-mobile-dark.gif",
+    "frames": 2475,
+    "durationMs": 82500,
+    "bytes": 1624282,
+    "averageFps": 30.0,
+    "largestDeltaPixels": 181760,
+    "loopBoundaryIdentical": true
+  },
+  {
+    "path": "assets/branding/header-animated-light.gif",
+    "frames": 420,
+    "durationMs": 14000,
+    "averageFps": 30.0,
+    "bytes": 691545,
+    "loopBoundaryIdentical": true
+  },
+  {
+    "path": "assets/branding/header-animated-mobile-light.gif",
+    "frames": 420,
+    "durationMs": 14000,
+    "averageFps": 30.0,
+    "bytes": 511073,
+    "loopBoundaryIdentical": true
+  },
+  {
+    "path": "assets/branding/header-animated-dark.gif",
+    "frames": 420,
+    "durationMs": 14000,
+    "averageFps": 30.0,
+    "bytes": 695679,
+    "loopBoundaryIdentical": true
+  },
+  {
+    "path": "assets/branding/header-animated-mobile-dark.gif",
+    "frames": 420,
+    "durationMs": 14000,
+    "averageFps": 30.0,
+    "bytes": 499731,
+    "loopBoundaryIdentical": true
+  },
+  {
+    "path": "assets/branding/footer-animated-light.gif",
+    "frames": 189,
+    "durationMs": 6300,
+    "averageFps": 30.0,
+    "bytes": 48487,
+    "loopBoundaryIdentical": true
+  },
+  {
+    "path": "assets/branding/footer-animated-dark.gif",
+    "frames": 189,
+    "durationMs": 6300,
+    "averageFps": 30.0,
+    "bytes": 48423,
+    "loopBoundaryIdentical": true
+  },
+  {
+    "path": "assets/bit/eating-reference-light.gif",
+    "frames": 168,
+    "durationMs": 5600,
+    "averageFps": 30.000000000000004,
+    "bytes": 243351,
+    "loopBoundaryIdentical": true
+  },
+  {
+    "path": "assets/bit/eating-reference-dark.gif",
+    "frames": 168,
+    "durationMs": 5600,
+    "averageFps": 30.000000000000004,
+    "bytes": 239319,
+    "loopBoundaryIdentical": true
+  },
+  {
+    "path": "assets/bit/coding-dark.gif",
+    "bytes": 71264,
+    "frames": 84,
+    "durationMs": 4200,
+    "averageFps": 20.0
+  },
+  {
+    "path": "assets/bit/coding-light.gif",
+    "bytes": 63517,
+    "frames": 84,
+    "durationMs": 4200,
+    "averageFps": 20.0
+  },
+  {
+    "path": "assets/bit/companion-dark.gif",
+    "bytes": 267173,
+    "frames": 280,
+    "durationMs": 14000,
+    "averageFps": 20.0
+  },
+  {
+    "path": "assets/bit/companion-light.gif",
+    "bytes": 263008,
+    "frames": 280,
+    "durationMs": 14000,
+    "averageFps": 20.0
+  },
+  {
+    "path": "assets/bit/happy-dark.gif",
+    "bytes": 73683,
+    "frames": 84,
+    "durationMs": 4200,
+    "averageFps": 20.0
+  },
+  {
+    "path": "assets/bit/happy-light.gif",
+    "bytes": 73747,
+    "frames": 84,
+    "durationMs": 4200,
+    "averageFps": 20.0
+  },
+  {
+    "path": "assets/bit/idle-dark.gif",
+    "bytes": 68700,
+    "frames": 84,
+    "durationMs": 4200,
+    "averageFps": 20.0
+  },
+  {
+    "path": "assets/bit/idle-light.gif",
+    "bytes": 66227,
+    "frames": 84,
+    "durationMs": 4200,
+    "averageFps": 20.0
+  },
+  {
+    "path": "assets/bit/sleeping-dark.gif",
+    "bytes": 54874,
+    "frames": 80,
+    "durationMs": 4200,
+    "averageFps": 19.047619047619047
+  },
+  {
+    "path": "assets/bit/sleeping-light.gif",
+    "bytes": 55181,
+    "frames": 80,
+    "durationMs": 4200,
+    "averageFps": 19.047619047619047
+  },
+  {
+    "path": "assets/bit/winking-dark.gif",
+    "bytes": 87742,
+    "frames": 84,
+    "durationMs": 4200,
+    "averageFps": 20.0
+  },
+  {
+    "path": "assets/bit/winking-light.gif",
+    "bytes": 87686,
+    "frames": 84,
+    "durationMs": 4200,
+    "averageFps": 20.0
+  }
+]
