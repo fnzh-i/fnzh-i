@@ -18,7 +18,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/branding/header-animated-mobile-dark.gif">
   <source media="(max-width: 600px)" srcset="assets/branding/header-animated-mobile-light.gif">
   <source media="(prefers-color-scheme: dark)" srcset="assets/branding/header-animated-dark.gif">
-  <img src="assets/branding/header-animated-light.gif" alt="FN.SH — Evert Matthew Matias. Full Stack Software Engineer. Manila, Philippines. Professionally engineered. Questionably documented. Between deployments." width="100%">
+  <img src="assets/branding/header-animated-light.gif" alt="FN.SH — Evert Matthew Matias. Full Stack Software Engineer. Makati, Philippines. Professionally engineered. Questionably documented. Between deployments." width="100%">
 </picture>
 </a>
 
@@ -29,7 +29,7 @@
 
 ## 01 / INTRODUCTION — `$ whoami`
 
-**Evert Matthew Matias (Vert)** — Full Stack Software Engineer in Manila, Philippines. Self-taught builder pursuing a BS Computer Science.
+**Evert Matthew Matias (Vert)** — Full Stack Software Engineer in Makati, Philippines. Self-taught builder pursuing a BS Computer Science.
 
 I build native apps, full-stack web products, and backend systems, with a focus on thoughtful interfaces and maintainable system architecture.
 

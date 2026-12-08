@@ -15,7 +15,7 @@ def picture(base,alt,ext='svg',width='100%',motion=False,static=None):
   s+=f'  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="{base}-mobile-dark.{ext}">\n  <source media="(max-width: 600px)" srcset="{base}-mobile-light.{ext}">\n'
  s+=f'  <source media="(prefers-color-scheme: dark)" srcset="{base}-dark.{ext}">\n  <img src="{base}-light.{ext}" alt="{alt}" width="{width}">\n</picture>'
  return s
-header=picture('assets/branding/header-animated','FN.SH — Evert Matthew Matias. Full Stack Software Engineer. Manila, Philippines. Professionally engineered. Questionably documented. Between deployments.','gif',motion=True,static='assets/branding/header')
+header=picture('assets/branding/header-animated','FN.SH — Evert Matthew Matias. Full Stack Software Engineer. Makati, Philippines. Professionally engineered. Questionably documented. Between deployments.','gif',motion=True,static='assets/branding/header')
 companion=picture('assets/bit/original','BIT — The Digital Companion. Original asymmetric face.','svg','80')
 tech=''
 for category in json.loads(Path('assets/technology/catalog.json').read_text()):
@@ -48,7 +48,7 @@ s=f'''<!--
 
 ## 01 / INTRODUCTION — `$ whoami`
 
-**Evert Matthew Matias (Vert)** — Full Stack Software Engineer in Manila, Philippines. Self-taught builder pursuing a BS Computer Science.
+**Evert Matthew Matias (Vert)** — Full Stack Software Engineer in Makati, Philippines. Self-taught builder pursuing a BS Computer Science.
 
 I build native apps, full-stack web products, and backend systems, with a focus on thoughtful interfaces and maintainable system architecture.
 

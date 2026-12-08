@@ -52,7 +52,7 @@ def build_branding():
   b+=text('FN.SH',48,157,132,t['fg'],800,tracking=-7)+text('GITHUB / DEVELOPER PROFILE',50,36,13,t['muted'],mono=True,tracking=1)
   b+=f'<path d="M48 190H1232 M48 397H1232" stroke="{t["border"]}"/>'
   b+=text('Evert Matthew Matias',48,242,36,t['fg'],700,tracking=-1)
-  b+=text('Full Stack Software Engineer',48,279,23,t['fg'])+text('MANILA, PHILIPPINES',48,319,14,t['muted'],mono=True)
+  b+=text('Full Stack Software Engineer',48,279,23,t['fg'])+text('MAKATI, PHILIPPINES',48,319,14,t['muted'],mono=True)
   b+=text('Professionally engineered.',48,363,20,t['muted'])+text('Questionably documented.',316,363,20,t['muted'])
   b+=text('FNSH.DEV',48,432,14,t['accent'],500,mono=True,tracking=1)+text('BETWEEN DEPLOYMENTS.',910,432,14,t['muted'],mono=True)
   b+=bit(theme,954,120,224)+text('SMALL IN FORM.',959,351,12,t['muted'],mono=True)+text('CURIOUS BY DESIGN.',959,370,12,t['muted'],mono=True)
@@ -61,7 +61,7 @@ def build_branding():
   m+=text('FN.SH',24,167,126,t['fg'],800,tracking=-6)+bit(theme,444,68,160)
   m+=f'<path d="M30 205H610 M30 492H610" stroke="{t["border"]}"/>'
   m+=text('Evert Matthew Matias',30,262,36,t['fg'],700,tracking=-1)
-  m+=text('Full Stack Software Engineer',30,310,27,t['fg'])+text('MANILA, PHILIPPINES',30,350,17,t['muted'],mono=True)
+  m+=text('Full Stack Software Engineer',30,310,27,t['fg'])+text('MAKATI, PHILIPPINES',30,350,17,t['muted'],mono=True)
   m+=text('Professionally engineered.',30,414,25,t['muted'])+text('Questionably documented.',30,448,25,t['muted'])
   m+=text('FNSH.DEV',30,533,16,t['accent'],mono=True)+text('BETWEEN DEPLOYMENTS.',330,533,16,t['muted'],mono=True)
   (ROOT/f'assets/branding/header-mobile-{theme}.svg').write_text(svg(640,560,'FN.SH — Evert Matthew Matias, Full Stack Software Engineer',m))
