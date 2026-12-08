@@ -19,7 +19,7 @@ Source: [fnzh-i/PersonalPortfolio](https://github.com/fnzh-i/PersonalPortfolio),
 | BIT dialogue and terminal hint | `Frontend/src/app/features/undocumented/dialogue.ts` |
 | Contribution data scope and streak semantics | `Frontend/src/app/services/github.ts` |
 
-The final professional title, Manila location, status, email, taglines, section sequence and fictional release notes follow the explicit profile specification. The portfolio's current dark interface accent is `#91A6FF`; BIT's original status dot remains `#7893FF`. Current subtle border tokens are `#D9D8D2` / `#303030`. Brand illustrations use original two-eye geometry without limbs or accessories.
+The final professional title, Makati location, status, email, taglines, section sequence and fictional release notes follow the explicit profile specification. The portfolio's current dark interface accent is `#91A6FF`; BIT's original status dot remains `#7893FF`. Current subtle border tokens are `#D9D8D2` / `#303030`. Brand illustrations use original two-eye geometry without limbs or accessories.
 
 `source-manifest.json` records SHA-256 values of the committed reusable inputs. The three source screenshots are byte-for-byte copies. Showcase WebPs combine those real screenshots with original product artwork and editorial labels. NotedBro's image is its published optional graph-view example. DolpHub's screenshot is the published homepage. Notako's image is the portfolio's Tasks screen; example content inside the screenshot is not a new development status.
 

@@ -91,3 +91,7 @@ The existing six-hour schedule, default-branch publication guard, read-only gene
 Hosted delivery of this unpublished refinement and complete scheduled publication remain unverified. Safari, Firefox, physical devices and assistive-technology sessions were not tested. Komarev retains its supported compact badge typography rather than a custom text-only skin.
 
 Before/after desktop and mobile screenshots are under ignored `.cache/previews/before/` and `.cache/previews/after/`. The versioned baseline, dependency map, size measurements, publication audit and verification records are in `docs/`. Original font licenses, product sources, BIT originals and all required fallbacks remain. PersonalPortfolio was not modified; its pre-existing `.DS_Store` change was preserved.
+
+## Location follow-up
+
+Updated the profile location from Manila to Makati in the README, generator, provenance description, and all light/dark desktop/mobile header variants. The four animated header GIFs were rebuilt for this text change; the earlier cleanup byte-identity comparison predates this follow-up.
