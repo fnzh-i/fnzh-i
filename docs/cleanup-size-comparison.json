@@ -1,0 +1,39 @@
+{
+  "baseline": {
+    "head": "de9c2e7409f4aeb02741294e616d03b88b238523",
+    "trackedCount": 249,
+    "trackedBytes": 38642468,
+    "productionAssetBytes": 29438605,
+    "previewBytes": 9045967,
+    "technologyBytes": 989760,
+    "animationBytes": 13648972,
+    "exactDuplicates": [
+      [
+        "assets/activity/consumption-desktop.json",
+        "assets/activity/consumption-mobile.json"
+      ],
+      [
+        "assets/branding/fonts/geist-OFL.txt",
+        "assets/branding/fonts/geistmono-OFL.txt"
+      ]
+    ]
+  },
+  "final": {
+    "gitIndexFileCount": 249,
+    "presentTrackedFileCount": 206,
+    "eligibleFileCount": 249,
+    "eligibleBytes": 17976732,
+    "productionAssetBytes": 17558173,
+    "trackedPreviewBytes": 0,
+    "ignoredPreviewBytes": 37168342,
+    "technologyBytes": 1879838,
+    "animationBytes": 13648972,
+    "exactDuplicates": [
+      [
+        "assets/branding/fonts/geist-OFL.txt",
+        "assets/branding/fonts/geistmono-OFL.txt"
+      ]
+    ]
+  },
+  "measurementNote": "Index unchanged; final eligible files are existing tracked files plus nonignored additions. Removed tracked paths remain pending deletions until commit."
+}

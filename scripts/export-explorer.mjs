@@ -50,13 +50,16 @@ export function explorerSvg(snapshot,theme,states){
  return base;
 }
 export async function exportExplorer(output='assets/activity'){
- const snapshot=JSON.parse(await readFile(join(output,'snapshot.json'),'utf8'));await mkdir('.cache/animation',{recursive:true});
+ const snapshot=JSON.parse(await readFile(join(output,'snapshot.json'),'utf8'));await mkdir('.cache/animation',{recursive:true});await mkdir('.cache/intermediate/activity',{recursive:true});
+ let canonicalReceipt;
  for(const mobile of [false,true]){
   const states=animationStates(snapshot.days,{mobile}),suffix=mobile?'mobile':'desktop';
   await writeFile(`.cache/animation/${suffix}.json`,JSON.stringify({...states,snapshot:{fetchedAt:snapshot.fetchedAt}}));
-  for(const theme of Object.keys(themes))await writeFile(join(output,`bit-explorer-${mobile?'mobile-':''}${theme}.svg`),explorerSvg(snapshot,theme,states));
+  for(const theme of Object.keys(themes))await writeFile(join('.cache/intermediate/activity',`bit-explorer-${mobile?'mobile-':''}${theme}.svg`),explorerSvg(snapshot,theme,states));
   const {timeline:tl}=states;
-  await writeFile(join(output,`consumption-${suffix}.json`),JSON.stringify({fps:tl.fps,duration:tl.duration,frames:tl.frames,activeDays:tl.activeDays,total:tl.total,completeAt:tl.completeAt,restoreAt:tl.restoreAt,route:tl.events.map(({date,count,consumeAt,total,cleared})=>({date,count,consumeAt,total,cleared})),milestones:tl.milestones},null,2)+'\n');
+  const receipt=JSON.stringify({fps:tl.fps,duration:tl.duration,frames:tl.frames,activeDays:tl.activeDays,total:tl.total,completeAt:tl.completeAt,restoreAt:tl.restoreAt,route:tl.events.map(({date,count,consumeAt,total,cleared})=>({date,count,consumeAt,total,cleared})),milestones:tl.milestones},null,2)+'\n';
+  if(canonicalReceipt&&receipt!==canonicalReceipt)throw Error('Viewport timelines diverged; shared consumption receipt would be inaccurate');
+  if(!canonicalReceipt){await writeFile(join(output,'consumption.json'),receipt);canonicalReceipt=receipt;}
   console.log(`BIT ${suffix}: ${tl.activeDays} active days, ${tl.total} contributions, ${tl.duration.toFixed(2)}s at ${tl.fps} samples/s.`);
  }
 }

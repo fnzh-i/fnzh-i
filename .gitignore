@@ -2,3 +2,5 @@
 .cache/
 __pycache__/
 node_modules/
+# Legacy preview location is development output as well.
+previews/

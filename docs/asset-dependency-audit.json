@@ -1,0 +1,1745 @@
+[
+  {
+    "path": ".github/workflows/update-profile-assets.yml",
+    "classification": "workflow",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 3081
+  },
+  {
+    "path": ".gitignore",
+    "classification": "repository support",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 45
+  },
+  {
+    "path": "README.md",
+    "classification": "production README",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 14072
+  },
+  {
+    "path": "assets/SOURCES.md",
+    "classification": "documentation",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 4358
+  },
+  {
+    "path": "assets/activity/animation-audit.json",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 763
+  },
+  {
+    "path": "assets/activity/bit-explorer-dark.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 3079958
+  },
+  {
+    "path": "assets/activity/bit-explorer-dark.svg",
+    "classification": "regenerable vector intermediate",
+    "action": "move to ignored .cache/intermediate",
+    "reason": "README uses GIFs; these self-contained SVG exports are not inputs to GIF rendering. Keep regenerable vector playback checks in development output.",
+    "bytes": 2602367
+  },
+  {
+    "path": "assets/activity/bit-explorer-light.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 3092419
+  },
+  {
+    "path": "assets/activity/bit-explorer-light.svg",
+    "classification": "regenerable vector intermediate",
+    "action": "move to ignored .cache/intermediate",
+    "reason": "README uses GIFs; these self-contained SVG exports are not inputs to GIF rendering. Keep regenerable vector playback checks in development output.",
+    "bytes": 2602367
+  },
+  {
+    "path": "assets/activity/bit-explorer-mobile-dark.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1624282
+  },
+  {
+    "path": "assets/activity/bit-explorer-mobile-dark.svg",
+    "classification": "regenerable vector intermediate",
+    "action": "move to ignored .cache/intermediate",
+    "reason": "README uses GIFs; these self-contained SVG exports are not inputs to GIF rendering. Keep regenerable vector playback checks in development output.",
+    "bytes": 2606501
+  },
+  {
+    "path": "assets/activity/bit-explorer-mobile-light.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1641903
+  },
+  {
+    "path": "assets/activity/bit-explorer-mobile-light.svg",
+    "classification": "regenerable vector intermediate",
+    "action": "move to ignored .cache/intermediate",
+    "reason": "README uses GIFs; these self-contained SVG exports are not inputs to GIF rendering. Keep regenerable vector playback checks in development output.",
+    "bytes": 2606501
+  },
+  {
+    "path": "assets/activity/bit-explorer-static-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 51373
+  },
+  {
+    "path": "assets/activity/bit-explorer-static-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 51373
+  },
+  {
+    "path": "assets/activity/bit-explorer-static-mobile-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 52646
+  },
+  {
+    "path": "assets/activity/bit-explorer-static-mobile-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 52646
+  },
+  {
+    "path": "assets/activity/consumption-desktop.json",
+    "classification": "generated production/library output",
+    "action": "consolidate as assets/activity/consumption.json",
+    "reason": "Identical route, timing and increments by design; only geometry varies between layouts. Exporter will assert this invariant.",
+    "bytes": 21240
+  },
+  {
+    "path": "assets/activity/consumption-mobile.json",
+    "classification": "generated production/library output",
+    "action": "consolidate as assets/activity/consumption.json",
+    "reason": "Identical route, timing and increments by design; only geometry varies between layouts. Exporter will assert this invariant.",
+    "bytes": 21240
+  },
+  {
+    "path": "assets/activity/languages-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 3097
+  },
+  {
+    "path": "assets/activity/languages-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 3097
+  },
+  {
+    "path": "assets/activity/languages-mobile-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 3093
+  },
+  {
+    "path": "assets/activity/languages-mobile-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 3093
+  },
+  {
+    "path": "assets/activity/snapshot.json",
+    "classification": "validated data input and recovery snapshot",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 30621
+  },
+  {
+    "path": "assets/activity/source-contributions.html",
+    "classification": "validated data input and recovery snapshot",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 230700
+  },
+  {
+    "path": "assets/activity/source-languages.json",
+    "classification": "validated data input and recovery snapshot",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1555
+  },
+  {
+    "path": "assets/activity/source-repositories.json",
+    "classification": "validated data input and recovery snapshot",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 7192
+  },
+  {
+    "path": "assets/activity/source-searches.json",
+    "classification": "validated data input and recovery snapshot",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1301
+  },
+  {
+    "path": "assets/activity/stats-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 3038
+  },
+  {
+    "path": "assets/activity/stats-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 3038
+  },
+  {
+    "path": "assets/activity/stats-mobile-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 2308
+  },
+  {
+    "path": "assets/activity/stats-mobile-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 2308
+  },
+  {
+    "path": "assets/activity/streak-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 2352
+  },
+  {
+    "path": "assets/activity/streak-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 2352
+  },
+  {
+    "path": "assets/activity/streak-mobile-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 2285
+  },
+  {
+    "path": "assets/activity/streak-mobile-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 2285
+  },
+  {
+    "path": "assets/bit/coding-dark.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 71264
+  },
+  {
+    "path": "assets/bit/coding-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 758
+  },
+  {
+    "path": "assets/bit/coding-light.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 63517
+  },
+  {
+    "path": "assets/bit/coding-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 758
+  },
+  {
+    "path": "assets/bit/companion-dark.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 267173
+  },
+  {
+    "path": "assets/bit/companion-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 751
+  },
+  {
+    "path": "assets/bit/companion-light.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 263008
+  },
+  {
+    "path": "assets/bit/companion-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 751
+  },
+  {
+    "path": "assets/bit/dialogue-dark.svg",
+    "classification": "unused generated dialogue card",
+    "action": "move to ignored .cache/intermediate/bit",
+    "reason": "No remaining README, generator-input, test, or workflow consumer. Optional rebuild retained; original BIT and expressions preserved.",
+    "bytes": 44385
+  },
+  {
+    "path": "assets/bit/dialogue-light.svg",
+    "classification": "unused generated dialogue card",
+    "action": "move to ignored .cache/intermediate/bit",
+    "reason": "No remaining README, generator-input, test, or workflow consumer. Optional rebuild retained; original BIT and expressions preserved.",
+    "bytes": 44385
+  },
+  {
+    "path": "assets/bit/eating-reference-dark.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 239319
+  },
+  {
+    "path": "assets/bit/eating-reference-dark.svg",
+    "classification": "regenerable vector intermediate",
+    "action": "move to ignored .cache/intermediate",
+    "reason": "README uses GIFs; these self-contained SVG exports are not inputs to GIF rendering. Keep regenerable vector playback checks in development output.",
+    "bytes": 147039
+  },
+  {
+    "path": "assets/bit/eating-reference-light.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 243351
+  },
+  {
+    "path": "assets/bit/eating-reference-light.svg",
+    "classification": "regenerable vector intermediate",
+    "action": "move to ignored .cache/intermediate",
+    "reason": "README uses GIFs; these self-contained SVG exports are not inputs to GIF rendering. Keep regenerable vector playback checks in development output.",
+    "bytes": 147039
+  },
+  {
+    "path": "assets/bit/expression-anticipating-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1008
+  },
+  {
+    "path": "assets/bit/expression-anticipating-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1008
+  },
+  {
+    "path": "assets/bit/expression-biting-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1024
+  },
+  {
+    "path": "assets/bit/expression-biting-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1024
+  },
+  {
+    "path": "assets/bit/expression-celebrating-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 972
+  },
+  {
+    "path": "assets/bit/expression-celebrating-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 972
+  },
+  {
+    "path": "assets/bit/expression-chewing-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 966
+  },
+  {
+    "path": "assets/bit/expression-chewing-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 966
+  },
+  {
+    "path": "assets/bit/expression-coding-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 994
+  },
+  {
+    "path": "assets/bit/expression-coding-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 994
+  },
+  {
+    "path": "assets/bit/expression-confused-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1009
+  },
+  {
+    "path": "assets/bit/expression-confused-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1009
+  },
+  {
+    "path": "assets/bit/expression-curious-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 985
+  },
+  {
+    "path": "assets/bit/expression-curious-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 985
+  },
+  {
+    "path": "assets/bit/expression-excited-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 948
+  },
+  {
+    "path": "assets/bit/expression-excited-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 948
+  },
+  {
+    "path": "assets/bit/expression-focused-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1009
+  },
+  {
+    "path": "assets/bit/expression-focused-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1009
+  },
+  {
+    "path": "assets/bit/expression-full-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 984
+  },
+  {
+    "path": "assets/bit/expression-full-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 984
+  },
+  {
+    "path": "assets/bit/expression-happy-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 946
+  },
+  {
+    "path": "assets/bit/expression-happy-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 946
+  },
+  {
+    "path": "assets/bit/expression-hungry-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1026
+  },
+  {
+    "path": "assets/bit/expression-hungry-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1026
+  },
+  {
+    "path": "assets/bit/expression-idle-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 982
+  },
+  {
+    "path": "assets/bit/expression-idle-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 982
+  },
+  {
+    "path": "assets/bit/expression-mouth-open-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1046
+  },
+  {
+    "path": "assets/bit/expression-mouth-open-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1046
+  },
+  {
+    "path": "assets/bit/expression-proud-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 967
+  },
+  {
+    "path": "assets/bit/expression-proud-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 967
+  },
+  {
+    "path": "assets/bit/expression-reference.svg",
+    "classification": "original BIT source vector",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 13910
+  },
+  {
+    "path": "assets/bit/expression-satisfied-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 968
+  },
+  {
+    "path": "assets/bit/expression-satisfied-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 968
+  },
+  {
+    "path": "assets/bit/expression-sleeping-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1011
+  },
+  {
+    "path": "assets/bit/expression-sleeping-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1011
+  },
+  {
+    "path": "assets/bit/expression-sleepy-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1000
+  },
+  {
+    "path": "assets/bit/expression-sleepy-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1000
+  },
+  {
+    "path": "assets/bit/expression-surprised-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1031
+  },
+  {
+    "path": "assets/bit/expression-surprised-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1031
+  },
+  {
+    "path": "assets/bit/expression-wink-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 953
+  },
+  {
+    "path": "assets/bit/expression-wink-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 953
+  },
+  {
+    "path": "assets/bit/happy-dark.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 73683
+  },
+  {
+    "path": "assets/bit/happy-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 713
+  },
+  {
+    "path": "assets/bit/happy-light.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 73747
+  },
+  {
+    "path": "assets/bit/happy-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 713
+  },
+  {
+    "path": "assets/bit/idle-dark.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 68700
+  },
+  {
+    "path": "assets/bit/idle-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 746
+  },
+  {
+    "path": "assets/bit/idle-light.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 66227
+  },
+  {
+    "path": "assets/bit/idle-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 746
+  },
+  {
+    "path": "assets/bit/monochrome.svg",
+    "classification": "original BIT source vector",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 484
+  },
+  {
+    "path": "assets/bit/original-dark.svg",
+    "classification": "original BIT source vector",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 374
+  },
+  {
+    "path": "assets/bit/original-light.svg",
+    "classification": "original BIT source vector",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 374
+  },
+  {
+    "path": "assets/bit/sleeping-dark.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 54874
+  },
+  {
+    "path": "assets/bit/sleeping-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 798
+  },
+  {
+    "path": "assets/bit/sleeping-light.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 55181
+  },
+  {
+    "path": "assets/bit/sleeping-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 798
+  },
+  {
+    "path": "assets/bit/winking-dark.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 87742
+  },
+  {
+    "path": "assets/bit/winking-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 720
+  },
+  {
+    "path": "assets/bit/winking-light.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 87686
+  },
+  {
+    "path": "assets/bit/winking-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 720
+  },
+  {
+    "path": "assets/branding/fonts/geist-OFL.txt",
+    "classification": "license",
+    "action": "retain",
+    "reason": "Identical text is retained separately with both font families to preserve licensing attribution.",
+    "bytes": 4387
+  },
+  {
+    "path": "assets/branding/fonts/geist-latin.woff2",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 29400
+  },
+  {
+    "path": "assets/branding/fonts/geist-mono-latin.woff2",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 23128
+  },
+  {
+    "path": "assets/branding/fonts/geistmono-OFL.txt",
+    "classification": "license",
+    "action": "retain",
+    "reason": "Identical text is retained separately with both font families to preserve licensing attribution.",
+    "bytes": 4387
+  },
+  {
+    "path": "assets/branding/footer-animated-dark.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 48423
+  },
+  {
+    "path": "assets/branding/footer-animated-dark.svg",
+    "classification": "regenerable vector intermediate",
+    "action": "move to ignored .cache/intermediate",
+    "reason": "README uses GIFs; these self-contained SVG exports are not inputs to GIF rendering. Keep regenerable vector playback checks in development output.",
+    "bytes": 138018
+  },
+  {
+    "path": "assets/branding/footer-animated-light.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 48487
+  },
+  {
+    "path": "assets/branding/footer-animated-light.svg",
+    "classification": "regenerable vector intermediate",
+    "action": "move to ignored .cache/intermediate",
+    "reason": "README uses GIFs; these self-contained SVG exports are not inputs to GIF rendering. Keep regenerable vector playback checks in development output.",
+    "bytes": 138018
+  },
+  {
+    "path": "assets/branding/footer-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 51951
+  },
+  {
+    "path": "assets/branding/footer-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 51951
+  },
+  {
+    "path": "assets/branding/header-animated-dark.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 695679
+  },
+  {
+    "path": "assets/branding/header-animated-dark.svg",
+    "classification": "regenerable vector intermediate",
+    "action": "move to ignored .cache/intermediate",
+    "reason": "README uses GIFs; these self-contained SVG exports are not inputs to GIF rendering. Keep regenerable vector playback checks in development output.",
+    "bytes": 432297
+  },
+  {
+    "path": "assets/branding/header-animated-light.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 691545
+  },
+  {
+    "path": "assets/branding/header-animated-light.svg",
+    "classification": "regenerable vector intermediate",
+    "action": "move to ignored .cache/intermediate",
+    "reason": "README uses GIFs; these self-contained SVG exports are not inputs to GIF rendering. Keep regenerable vector playback checks in development output.",
+    "bytes": 432297
+  },
+  {
+    "path": "assets/branding/header-animated-mobile-dark.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 499731
+  },
+  {
+    "path": "assets/branding/header-animated-mobile-dark.svg",
+    "classification": "regenerable vector intermediate",
+    "action": "move to ignored .cache/intermediate",
+    "reason": "README uses GIFs; these self-contained SVG exports are not inputs to GIF rendering. Keep regenerable vector playback checks in development output.",
+    "bytes": 407879
+  },
+  {
+    "path": "assets/branding/header-animated-mobile-light.gif",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 511073
+  },
+  {
+    "path": "assets/branding/header-animated-mobile-light.svg",
+    "classification": "regenerable vector intermediate",
+    "action": "move to ignored .cache/intermediate",
+    "reason": "README uses GIFs; these self-contained SVG exports are not inputs to GIF rendering. Keep regenerable vector playback checks in development output.",
+    "bytes": 407879
+  },
+  {
+    "path": "assets/branding/header-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 120908
+  },
+  {
+    "path": "assets/branding/header-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 120908
+  },
+  {
+    "path": "assets/branding/header-mobile-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 96502
+  },
+  {
+    "path": "assets/branding/header-mobile-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 96502
+  },
+  {
+    "path": "assets/projects/dolphub-showcase.webp",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 14350
+  },
+  {
+    "path": "assets/projects/notako-showcase.webp",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 46240
+  },
+  {
+    "path": "assets/projects/notedbro-showcase.webp",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 22430
+  },
+  {
+    "path": "assets/projects/source/dolphub-logo.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 4885
+  },
+  {
+    "path": "assets/projects/source/dolphub.png",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 57385
+  },
+  {
+    "path": "assets/projects/source/notako-background.webp",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 48736
+  },
+  {
+    "path": "assets/projects/source/notako-icon.webp",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 9212
+  },
+  {
+    "path": "assets/projects/source/notako.png",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 233427
+  },
+  {
+    "path": "assets/projects/source/notedbro-logo.webp",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 58830
+  },
+  {
+    "path": "assets/projects/source/notedbro.png",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 319143
+  },
+  {
+    "path": "assets/source-manifest.json",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 5113
+  },
+  {
+    "path": "assets/technology/LICENSE.md",
+    "classification": "license",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 6569
+  },
+  {
+    "path": "assets/technology/backend-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 39250
+  },
+  {
+    "path": "assets/technology/backend-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 39250
+  },
+  {
+    "path": "assets/technology/backend-mobile-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 39859
+  },
+  {
+    "path": "assets/technology/backend-mobile-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 39859
+  },
+  {
+    "path": "assets/technology/data-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 72771
+  },
+  {
+    "path": "assets/technology/data-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 72771
+  },
+  {
+    "path": "assets/technology/data-mobile-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 74126
+  },
+  {
+    "path": "assets/technology/data-mobile-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 74126
+  },
+  {
+    "path": "assets/technology/frontend-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 58913
+  },
+  {
+    "path": "assets/technology/frontend-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 58913
+  },
+  {
+    "path": "assets/technology/frontend-mobile-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 59949
+  },
+  {
+    "path": "assets/technology/frontend-mobile-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 59949
+  },
+  {
+    "path": "assets/technology/logos/androidstudio.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 2914
+  },
+  {
+    "path": "assets/technology/logos/bootstrap.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 854
+  },
+  {
+    "path": "assets/technology/logos/cplusplus.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 764
+  },
+  {
+    "path": "assets/technology/logos/css.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1479
+  },
+  {
+    "path": "assets/technology/logos/docker.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1765
+  },
+  {
+    "path": "assets/technology/logos/express.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 773
+  },
+  {
+    "path": "assets/technology/logos/figma.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1093
+  },
+  {
+    "path": "assets/technology/logos/firebase.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1927
+  },
+  {
+    "path": "assets/technology/logos/git.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 702
+  },
+  {
+    "path": "assets/technology/logos/html5.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 327
+  },
+  {
+    "path": "assets/technology/logos/javascript.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 974
+  },
+  {
+    "path": "assets/technology/logos/kotlin.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 130
+  },
+  {
+    "path": "assets/technology/logos/laravel.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1860
+  },
+  {
+    "path": "assets/technology/logos/linux.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 5463
+  },
+  {
+    "path": "assets/technology/logos/mysql.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 3625
+  },
+  {
+    "path": "assets/technology/logos/n8n.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1573
+  },
+  {
+    "path": "assets/technology/logos/nextdotjs.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 322
+  },
+  {
+    "path": "assets/technology/logos/nginx.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 413
+  },
+  {
+    "path": "assets/technology/logos/nodedotjs.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1608
+  },
+  {
+    "path": "assets/technology/logos/php.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1127
+  },
+  {
+    "path": "assets/technology/logos/postgresql.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 5205
+  },
+  {
+    "path": "assets/technology/logos/postman.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1368
+  },
+  {
+    "path": "assets/technology/logos/python.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1518
+  },
+  {
+    "path": "assets/technology/logos/react.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 2926
+  },
+  {
+    "path": "assets/technology/logos/sqlite.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1420
+  },
+  {
+    "path": "assets/technology/logos/supabase.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 303
+  },
+  {
+    "path": "assets/technology/logos/swift.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1690
+  },
+  {
+    "path": "assets/technology/logos/tailwindcss.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 602
+  },
+  {
+    "path": "assets/technology/logos/typescript.svg",
+    "classification": "source/input",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1294
+  },
+  {
+    "path": "assets/technology/mobile-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 32871
+  },
+  {
+    "path": "assets/technology/mobile-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 32871
+  },
+  {
+    "path": "assets/technology/mobile-mobile-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 33030
+  },
+  {
+    "path": "assets/technology/mobile-mobile-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 33030
+  },
+  {
+    "path": "assets/technology/tools-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 28826
+  },
+  {
+    "path": "assets/technology/tools-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 28826
+  },
+  {
+    "path": "assets/technology/tools-mobile-dark.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 28991
+  },
+  {
+    "path": "assets/technology/tools-mobile-light.svg",
+    "classification": "generated production/library output",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 28991
+  },
+  {
+    "path": "package.json",
+    "classification": "repository support",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 526
+  },
+  {
+    "path": "previews/animation-validation.json",
+    "classification": "historical verification report",
+    "action": "retain historical verification report under docs/validation",
+    "reason": "Small verification evidence remains useful without tracking screenshots.",
+    "bytes": 4117
+  },
+  {
+    "path": "previews/branding-animation-audit.json",
+    "classification": "historical verification report",
+    "action": "retain historical verification report under docs/validation",
+    "reason": "Small verification evidence remains useful without tracking screenshots.",
+    "bytes": 1259
+  },
+  {
+    "path": "previews/changed-files.txt",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 5882
+  },
+  {
+    "path": "previews/consumption-contact-sheet.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 77868
+  },
+  {
+    "path": "previews/dark-desktop-expanded.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 1111710
+  },
+  {
+    "path": "previews/dark-desktop.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 840287
+  },
+  {
+    "path": "previews/dark-mobile-expanded.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 750896
+  },
+  {
+    "path": "previews/dark-mobile.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 503571
+  },
+  {
+    "path": "previews/dark-narrow-expanded.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 702142
+  },
+  {
+    "path": "previews/dark-narrow.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 445892
+  },
+  {
+    "path": "previews/github-markdown-LICENSE",
+    "classification": "license",
+    "action": "move to scripts/vendor",
+    "reason": "Preview renderer stylesheet and MIT license remain required.",
+    "bytes": 1117
+  },
+  {
+    "path": "previews/github-markdown.css",
+    "classification": "development preview",
+    "action": "move to scripts/vendor",
+    "reason": "Preview renderer stylesheet and MIT license remain required.",
+    "bytes": 29849
+  },
+  {
+    "path": "previews/light-desktop-expanded.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 1113922
+  },
+  {
+    "path": "previews/light-desktop.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 842033
+  },
+  {
+    "path": "previews/light-mobile-expanded.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 747587
+  },
+  {
+    "path": "previews/light-mobile.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 502560
+  },
+  {
+    "path": "previews/light-narrow-expanded.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 697507
+  },
+  {
+    "path": "previews/light-narrow.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 445211
+  },
+  {
+    "path": "previews/link-validation.json",
+    "classification": "historical verification report",
+    "action": "retain historical verification report under docs/validation",
+    "reason": "Small verification evidence remains useful without tracking screenshots.",
+    "bytes": 1452
+  },
+  {
+    "path": "previews/readme.html",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 18506
+  },
+  {
+    "path": "previews/streak-dark.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 36359
+  },
+  {
+    "path": "previews/streak-light.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 35714
+  },
+  {
+    "path": "previews/streak-mobile-dark.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 44772
+  },
+  {
+    "path": "previews/streak-mobile-light.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 44528
+  },
+  {
+    "path": "previews/streak-ring-dark.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 10448
+  },
+  {
+    "path": "previews/streak-ring-light.png",
+    "classification": "development preview",
+    "action": "move to ignored .cache/previews/before",
+    "reason": "Generated verification output; production and generation do not consume screenshots.",
+    "bytes": 9707
+  },
+  {
+    "path": "previews/validation.json",
+    "classification": "historical verification report",
+    "action": "retain historical verification report under docs/validation",
+    "reason": "Small verification evidence remains useful without tracking screenshots.",
+    "bytes": 21071
+  },
+  {
+    "path": "report.md",
+    "classification": "documentation",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 9675
+  },
+  {
+    "path": "scripts/README.md",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 11099
+  },
+  {
+    "path": "scripts/activate-asset-links.mjs",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1095
+  },
+  {
+    "path": "scripts/activity-cards.mjs",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 8583
+  },
+  {
+    "path": "scripts/bit-consumption.mjs",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 7361
+  },
+  {
+    "path": "scripts/brand-motion.mjs",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 4823
+  },
+  {
+    "path": "scripts/build-assets.py",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 9980
+  },
+  {
+    "path": "scripts/design.mjs",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1333
+  },
+  {
+    "path": "scripts/encode-gif.py",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 466
+  },
+  {
+    "path": "scripts/export-explorer.mjs",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 8191
+  },
+  {
+    "path": "scripts/generate-activity.mjs",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 4712
+  },
+  {
+    "path": "scripts/generate-all.mjs",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 1230
+  },
+  {
+    "path": "scripts/github-data.mjs",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 10558
+  },
+  {
+    "path": "scripts/prepare-fonts.py",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 484
+  },
+  {
+    "path": "scripts/preview.mjs",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 6048
+  },
+  {
+    "path": "scripts/render-brand-motion.py",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 2076
+  },
+  {
+    "path": "scripts/render-explorer.py",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 8096
+  },
+  {
+    "path": "scripts/render-motion.mjs",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 4532
+  },
+  {
+    "path": "scripts/requirements.txt",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 53
+  },
+  {
+    "path": "scripts/runtime-playwright.mjs",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 181
+  },
+  {
+    "path": "scripts/validate.py",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 5386
+  },
+  {
+    "path": "scripts/vendor/bit-engine.ts",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 4091
+  },
+  {
+    "path": "scripts/vendor/bitJump.ts",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 5538
+  },
+  {
+    "path": "scripts/vendor/bitMovement.ts",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 802
+  },
+  {
+    "path": "scripts/write-readme.py",
+    "classification": "generation source or required tool",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 9998
+  },
+  {
+    "path": "tests/activity.test.mjs",
+    "classification": "test or fixture",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 4759
+  },
+  {
+    "path": "tests/consumption.test.mjs",
+    "classification": "test or fixture",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 3430
+  },
+  {
+    "path": "tests/data-engine.test.mjs",
+    "classification": "test or fixture",
+    "action": "retain",
+    "reason": "Required source, production output, generator, test, license, or documentation.",
+    "bytes": 5592
+  }
+]

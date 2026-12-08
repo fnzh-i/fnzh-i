@@ -1,0 +1,242 @@
+[
+  {
+    "file": "technology-backend-dark.png",
+    "size": [
+      832,
+      144
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-backend-light.png",
+    "size": [
+      832,
+      144
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-backend-mobile-dark.png",
+    "size": [
+      360,
+      432
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-backend-mobile-light.png",
+    "size": [
+      360,
+      432
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-backend-mobile-wide-dark.png",
+    "size": [
+      480,
+      288
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-backend-mobile-wide-light.png",
+    "size": [
+      480,
+      288
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-data-dark.png",
+    "size": [
+      832,
+      144
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-data-light.png",
+    "size": [
+      832,
+      144
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-data-mobile-dark.png",
+    "size": [
+      360,
+      288
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-data-mobile-light.png",
+    "size": [
+      360,
+      288
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-data-mobile-wide-dark.png",
+    "size": [
+      480,
+      288
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-data-mobile-wide-light.png",
+    "size": [
+      480,
+      288
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-frontend-dark.png",
+    "size": [
+      832,
+      144
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-frontend-light.png",
+    "size": [
+      832,
+      144
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-frontend-mobile-dark.png",
+    "size": [
+      360,
+      432
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-frontend-mobile-light.png",
+    "size": [
+      360,
+      432
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-frontend-mobile-wide-dark.png",
+    "size": [
+      480,
+      288
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-frontend-mobile-wide-light.png",
+    "size": [
+      480,
+      288
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-mobile-dark.png",
+    "size": [
+      832,
+      144
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-mobile-light.png",
+    "size": [
+      832,
+      144
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-mobile-mobile-dark.png",
+    "size": [
+      360,
+      288
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-mobile-mobile-light.png",
+    "size": [
+      360,
+      288
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-mobile-mobile-wide-dark.png",
+    "size": [
+      480,
+      144
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-mobile-mobile-wide-light.png",
+    "size": [
+      480,
+      144
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-tools-dark.png",
+    "size": [
+      832,
+      144
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-tools-light.png",
+    "size": [
+      832,
+      144
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-tools-mobile-dark.png",
+    "size": [
+      360,
+      288
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-tools-mobile-light.png",
+    "size": [
+      360,
+      288
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-tools-mobile-wide-dark.png",
+    "size": [
+      480,
+      288
+    ],
+    "outerCornerAlpha": 0
+  },
+  {
+    "file": "technology-tools-mobile-wide-light.png",
+    "size": [
+      480,
+      288
+    ],
+    "outerCornerAlpha": 0
+  }
+]

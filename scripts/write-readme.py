@@ -1,4 +1,5 @@
 from pathlib import Path
+import json,re,argparse,xml.etree.ElementTree as ET
 
 def picture(base,alt,ext='svg',width='100%',motion=False,static=None):
  mobile=(Path(base+'-mobile-light.'+ext).exists())
@@ -9,24 +10,25 @@ def picture(base,alt,ext='svg',width='100%',motion=False,static=None):
    s+=f'  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="{static}-mobile-dark.svg">\n  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="{static}-mobile-light.svg">\n'
   s+=f'  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="{static}-dark.svg">\n  <source media="(prefers-reduced-motion: reduce)" srcset="{static}-light.svg">\n'
  if mobile:
+  if Path(base+'-mobile-wide-light.'+ext).exists():
+   s+=f'  <source media="(min-width: 440px) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="{base}-mobile-wide-dark.{ext}">\n  <source media="(min-width: 440px) and (max-width: 600px)" srcset="{base}-mobile-wide-light.{ext}">\n'
   s+=f'  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="{base}-mobile-dark.{ext}">\n  <source media="(max-width: 600px)" srcset="{base}-mobile-light.{ext}">\n'
  s+=f'  <source media="(prefers-color-scheme: dark)" srcset="{base}-dark.{ext}">\n  <img src="{base}-light.{ext}" alt="{alt}" width="{width}">\n</picture>'
  return s
-header=picture('assets/branding/header-animated','FN.SH — Evert Matthew Matias. Full Stack Software Engineer. Manila, Philippines. Professionally engineered. Questionably documented.','gif',motion=True,static='assets/branding/header')
+header=picture('assets/branding/header-animated','FN.SH — Evert Matthew Matias. Full Stack Software Engineer. Manila, Philippines. Professionally engineered. Questionably documented. Between deployments.','gif',motion=True,static='assets/branding/header')
 companion=picture('assets/bit/original','BIT — The Digital Companion. Original asymmetric face.','svg','80')
 tech=''
-for slug,title,alt in [
- ('frontend','Frontend Engineering','React, TypeScript, Next.js, Tailwind CSS, JavaScript, HTML, CSS'),
- ('backend','Backend and API Systems','Laravel, PHP, Node.js, Express, Python'),
- ('mobile','Mobile Development','Swift, SwiftUI, Kotlin, Android Studio'),
- ('data','Data and Infrastructure','MySQL, PostgreSQL, Docker, Firebase, Supabase, Linux'),
- ('tools','Development Tools','Git, Postman, Figma, n8n')]:
- tech+=f'\n**{title}**\n\n'+picture('assets/technology/'+slug,alt)+'\n\n'+alt+'.\n'
+for category in json.loads(Path('assets/technology/catalog.json').read_text()):
+ slug,title=category['slug'],category['title']
+ alt=', '.join(label for _,label in category['items'])
+ width=ET.parse('assets/technology/'+slug+'-light.svg').getroot().get('width')
+ tech+=f'\n**{title}**\n\n'+picture('assets/technology/'+slug,alt,width=width)+'\n'
+ if category['supplementary']:tech+='\n'+ ' · '.join(category['supplementary'])+'.\n'
 activity=picture('assets/activity/bit-explorer','BIT consumes each active contribution day exactly once; simulated counters use actual daily counts.','gif',motion=True,static='assets/activity/bit-explorer-static')
 streak=picture('assets/activity/streak','Total displayed contributions, current streak, longest streak in the dated calendar window, and their date ranges.')
 stats=picture('assets/activity/stats','Public GitHub overview: stars, indexed commits, authored pull requests, authored issues, and distinct contributed repositories in the last 365 days.')
 languages=picture('assets/activity/languages','Most used languages calculated from actual source byte totals in included public repositories; not proficiency.')
-counter='<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=fnzh-i&amp;label=PROFILE+VIEWS&amp;color=91A6FF&amp;style=flat-square">\n  <img src="https://komarev.com/ghpvc/?username=fnzh-i&amp;label=PROFILE+VIEWS&amp;color=2345E8&amp;style=flat-square" alt="GitHub profile views — recorded hits, not unique visitors" width="170">\n</picture>'
+counter='<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=fnzh-i&amp;label=VIEWS&amp;color=7893FF&amp;style=flat-square">\n  <img src="https://komarev.com/ghpvc/?username=fnzh-i&amp;label=VIEWS&amp;color=2345E8&amp;style=flat-square" alt="GitHub profile views — recorded hits, not unique visitors" height="15">\n</picture>'
 s=f'''<!--
   You inspected the source.
 
@@ -42,30 +44,19 @@ s=f'''<!--
 {header}
 </a>
 
-<p><code>STATUS: BETWEEN DEPLOYMENTS.</code> · {counter}</p>
-
-[Portfolio ↗](https://fnsh.dev) · [Email](mailto:fanshi.dev@gmail.com) · [GitHub](https://github.com/fnzh-i) · [Discord](https://discord.com/users/603162667825365012)
+<p><a href="https://fnsh.dev">Portfolio ↗</a> · <a href="mailto:fanshi.dev@gmail.com">Email</a> · <a href="https://github.com/fnzh-i">GitHub</a> · <a href="https://discord.com/users/603162667825365012">Discord</a> &nbsp; {counter}</p>
 
 ## 01 / INTRODUCTION — `$ whoami`
 
-**Evert Matthew Matias** · Vert<br>
-Full Stack Software Engineer · Manila, Philippines.
+**Evert Matthew Matias (Vert)** — Full Stack Software Engineer in Manila, Philippines. Self-taught builder pursuing a BS Computer Science.
 
-I build interfaces with intention and the systems behind them: native iOS apps, web products, and APIs that connect the pieces. Self-taught builder, pursuing a BS in Computer Science.
-
-**Status:** Between deployments.
-
-<a href="https://fnsh.dev">
-{companion}
-</a>
+I build native apps, full-stack web products, and backend systems, with a focus on thoughtful interfaces and maintainable system architecture.
 
 ## 02 / SELECTED WORK
 
 ### Built. Shipped. In use.
 
 Independent software products, engineered from concept to release.
-
-`THREE PRODUCTS. DIFFERENT PURPOSES.`
 
 <a href="https://apps.apple.com/ph/app/notako/id6806778468">
   <img src="assets/projects/notako-showcase.webp" alt="Notako — real iOS Tasks screen with grouped tasks and daily progress. Make the grind feel like a game." width="100%">
@@ -88,8 +79,6 @@ DolpHub is collaborative work; my contribution covers frontend pages, public por
 
 ### From pixels to protocols.
 {tech}
-Also used across the existing toolkit: Bootstrap, Socket.IO, SwiftData, Java, AWS, C++, Claude Code, Codex, and Cursor.\n\nNext.js is used in DolpHub. SwiftUI and SwiftData power Notako. Tools follow the problem.
-
 ## 04 / GITHUB ACTIVITY
 
 ### A practice of building.
@@ -126,11 +115,11 @@ BIT eats a simulated copy of **every active day**. Each bite adds that day's act
 
 ## 06 / CONTACT — LET'S BUILD SOMETHING.
 
-[Initialize collaboration()](mailto:fanshi.dev@gmail.com)
+[Initialize collaboration() · fanshi.dev@gmail.com](mailto:fanshi.dev@gmail.com)
 
 `STATUS: READY FOR HUMAN INTERACTION`
 
-**[fanshi.dev@gmail.com](mailto:fanshi.dev@gmail.com)** · [Explore the portfolio ↗](https://fnsh.dev)
+[Explore the portfolio ↗](https://fnsh.dev)
 
 <details>
 <summary><strong>07 / UNDOCUMENTED FEATURES</strong></summary>
@@ -138,12 +127,10 @@ BIT eats a simulated copy of **every active day**. Each bite adds that day's act
 <br>
 
 <a href="https://fnsh.dev">
-{picture('assets/bit/dialogue','BIT, the digital companion: Yes, I work here. Small in form. Curious by design.')}
+{companion}
 </a>
 
 Meet **BIT — The Digital Companion.** Small in form. Curious by design.
-
-Professionally engineered. Questionably documented.
 
 ```text
 entity:         BIT
@@ -204,4 +191,14 @@ The interactive BIT lives on [fnsh.dev](https://fnsh.dev). The README plays a pr
 {picture('assets/branding/footer-animated','FN.SH. Professionally engineered. Questionably documented. EOF / END OF SOURCE FILE. BIT is sleeping.','gif',motion=True,static='assets/branding/footer')}
 </a>
 '''
-Path('README.md').write_text(s)
+parser=argparse.ArgumentParser()
+parser.add_argument('--output',default='README.md')
+parser.add_argument('--config',default='profile.config.json')
+args=parser.parse_args()
+config=json.loads(Path(args.config).read_text()) if Path(args.config).exists() else {}
+base=config.get('activityBase','assets/activity/')
+allowed=['assets/activity/','https://raw.githubusercontent.com/fnzh-i/fnzh-i/profile-assets/assets/activity/']
+if base not in allowed:raise ValueError('Unsupported activity base')
+# Fresh templates contain only relative activity paths. Persist authorized activation.
+s=s.replace('assets/activity/',base)
+Path(args.output).write_text(s)

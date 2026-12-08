@@ -34,8 +34,8 @@ test('locomotion and facial samples stay finite, continuous, bounded, and reset 
 });
 test('committed receipts cover every real active day once and finish at the real sum',async()=>{
  const s=JSON.parse(await readFile('assets/activity/snapshot.json','utf8'));
- for(const kind of ['desktop','mobile']){
-  const r=JSON.parse(await readFile(`assets/activity/consumption-${kind}.json`,'utf8')),tl=createTimeline(s.days);
+ for(const kind of ['shared']){
+  const r=JSON.parse(await readFile('assets/activity/consumption.json','utf8')),tl=createTimeline(s.days);
   assert.equal(r.activeDays,s.days.filter(d=>d.count>0).length);assert.equal(r.total,s.days.reduce((n,d)=>n+d.count,0));assert.equal(r.route.length,r.activeDays);assert.equal(r.frames,tl.frames);
   assert.deepEqual(r.route.map(d=>d.date).sort(),s.days.filter(d=>d.count>0).map(d=>d.date).sort());
   for(const e of r.route)assert.equal(e.count,s.days.find(d=>d.date===e.date).count);

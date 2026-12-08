@@ -1,0 +1,7 @@
+[
+  {"slug":"frontend","title":"Frontend Engineering","items":[["react","React"],["typescript","TypeScript"],["nextdotjs","Next.js"],["tailwindcss","Tailwind CSS"],["javascript","JavaScript"],["html5","HTML"],["css","CSS"],["bootstrap","Bootstrap"]],"supplementary":[]},
+  {"slug":"backend","title":"Backend & API Systems","items":[["laravel","Laravel"],["php","PHP"],["nodedotjs","Node.js"],["express","Express"],["python","Python"],["socketdotio","Socket.IO"],["cplusplus","C++"]],"supplementary":[]},
+  {"slug":"mobile","title":"Mobile Development","items":[["swift","Swift"],["kotlin","Kotlin"],["openjdk","Java"],["androidstudio","Android Studio"]],"supplementary":["SwiftUI","SwiftData"]},
+  {"slug":"data","title":"Data & Infrastructure","items":[["mysql","MySQL"],["postgresql","PostgreSQL"],["docker","Docker"],["firebase","Firebase"],["supabase","Supabase"],["linux","Linux"]],"supplementary":["AWS"]},
+  {"slug":"tools","title":"Development Tools","items":[["git","Git"],["postman","Postman"],["figma","Figma"],["n8n","n8n"],["claude","Claude Code"],["openai","Codex"]],"supplementary":["Cursor"]}
+]

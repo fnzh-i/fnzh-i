@@ -48,9 +48,9 @@ Each target has anticipation, curved flight, landing, mouth opening, cell attrac
 
 The original 100×100 body, 22-unit corners, asymmetric eyes, two-cubic eye topology, numerical springs, restrained rotation, gaze, squash/stretch, and independent status-dot lag are retained. Eight eating poses extend the numerical rig with a small morphing mouth. No limbs or accessories are added.
 
-The SVG exporter stores self-contained sampled animation, with no JavaScript or remote resources. The raster exporter streams cropped frame differences using a fixed palette. This avoids buffering the full animation in memory and keeps the extended GIF modest in size.
+The SVG exporter stores optional self-contained sampled animation in ignored `.cache/intermediate/activity/`, with no JavaScript or remote resources. Production README playback uses the retained GIFs. Desktop and mobile share a route/timing receipt; the exporter asserts they cannot diverge silently. The raster exporter streams cropped frame differences using a fixed palette. This avoids buffering the full animation in memory and keeps the extended GIF modest in size.
 
-New GIFs use a verified 30/30/40 ms cadence averaging 30 fps; SVG motion is sampled at 30 Hz. Viewer playback can differ. Cycle length depends on route density and distances; no day is skipped to shorten the loop. `consumption-desktop.json` and `consumption-mobile.json` record every date, increment, bite frame, cumulative total, and milestone.
+New GIFs use a verified 30/30/40 ms cadence averaging 30 fps; SVG motion is sampled at 30 Hz. Viewer playback can differ. Cycle length depends on route density and distances; no day is skipped to shorten the loop. The shared `consumption.json` records every date, increment, bite frame, cumulative total, and milestone.
 
 Reduced-motion sources show the complete unconsumed calendar with accurate totals. Direct static links remain available. Consumption is fictional animation progress; it does not delete GitHub history.
 
@@ -65,7 +65,7 @@ python3 scripts/render-brand-motion.py
 python3 scripts/write-readme.py
 ```
 
-Brand display type is outlined from the licensed portfolio fonts. Product interfaces are the complete original screenshots, resized rather than invented. Original master BIT SVGs remain byte-for-byte copies. `expression-*.svg` contains twelve required original poses and eight eating poses per theme. `eating-reference-*` previews the extended expression cycle.
+Brand display type is outlined from the licensed portfolio fonts. Product interfaces are the complete original screenshots, resized rather than invented. Original master BIT SVGs remain byte-for-byte copies. `expression-*.svg` contains twelve required original poses and eight eating poses per theme. `eating-reference-*.gif` previews the extended expression cycle. Optional animated branding/eating SVGs and the unused dialogue card are regenerated under `.cache/intermediate/`, not production assets.
 
 Headers have a restrained 14-second BIT loop; footers show a 6.3-second sleeping loop. Static variants remain available. Only BIT moves inside the banner. The older standalone pose GIFs remain available as library assets and retain their separately measured 20 fps export cadence; they are not the README's primary animations.
 
@@ -79,22 +79,34 @@ The generation job uses `contents: read` and the standard Actions token; no addi
 
 A separate publication job is **disabled unless the owner explicitly authorizes it** by setting repository variable `PROFILE_ASSET_PUBLICATION=enabled`. It additionally requires a non-PR run from the default branch. Only this gated job has `contents: write`. It publishes only to `profile-assets`, compares staged contents before committing, and never pushes `main` or `staging`. Concurrency prevents competing output updates. No push trigger creates recursive runs.
 
-After explicit authorization and a successful first publication, run `node scripts/activate-asset-links.mjs` to verify every generated URL and create a reviewable README draft. `--write` applies those links locally for normal PR review. This one-time link activation makes future scheduled updates visible without manual README changes. Until then, the actual README uses existing relative assets; no nonexistent output URLs are embedded.
+After explicit authorization and a successful first publication, run `node scripts/activate-asset-links.mjs` to verify every generated URL and create a reviewable README draft. `--write` applies those links locally and persists the verified base in `profile.config.json` for normal PR review. README regeneration reads that configuration, so it cannot silently revert activated links. This one-time link activation makes future scheduled updates visible without manual README changes. Until then, the actual README uses existing relative assets; no nonexistent output URLs are embedded.
 
-No remote publication, workflow dispatch, repository-variable change, or link activation was performed in this implementation. Once the owner authorizes activation, the workflow and output URLs must be tested remotely. GitHub image caching may delay visible updates.
+No remote publication, workflow dispatch, repository-variable change, or link activation was performed in this refinement. The read-only audit found the default-branch workflow active, but no profile-assets branch and no available publication flag (HTTP 404). The observed recent run was successful PR validation; live profile publication has not been verified. See docs/publication-audit.json. Once the owner authorizes activation, the workflow and output URLs must be tested remotely. GitHub image caching may delay visible updates.
 
 ## Profile views
 
-The README retains a single live Komarev image for `fnzh-i`. Its colors adapt to the verified accent tokens. It is never baked into branding or generated statistics. It reports recorded hits, not unique visitors, and updates independently of Actions.
+The README retains a single live Komarev image for `fnzh-i`. Its colors adapt to the verified accent tokens. The compact `VIEWS` badge is displayed at 15 px high with its intrinsic aspect ratio. It is inline with the navigation; the only deployment status remains in the unchanged header. Komarev does not document custom font/foreground/text-only controls, so its supported flat-square style is used as the compact fallback. It is never baked into branding or generated statistics. It reports recorded hits, not unique visitors, and updates independently of Actions.
 
 A provider response was captured for visual verification. Final automated previews intercept both Komarev and GitHub's Camo image-proxy URLs and reuse the local response, avoiding further counter hits. Preview screenshots are captures of that response, not replacement production counter assets.
 
 ## Preview and validation
 
-The previews render GitHub's actual sanitized Markdown API output locally with `github-markdown-css`. GitHub preserved picture sources, reduced-motion queries, relative images, and collapsible content. Desktop, mobile, and narrow viewports are tested in both themes. The preview renderer supports `PLAYWRIGHT_MODULE` and `CHROMIUM_EXECUTABLE` for an existing local browser installation.
+Ignored `.cache/previews/after/` previews render GitHub's actual sanitized Markdown API output locally with the retained MIT-licensed `scripts/vendor/github-markdown.css`. Before screenshots are under `.cache/previews/before/`. Small historical and current verification reports are retained in `docs/validation/`. GitHub preserved picture sources, reduced-motion queries, relative images, and collapsible content. Desktop, mobile, and narrow viewports are tested in both themes. The preview renderer supports `PLAYWRIGHT_MODULE` and `CHROMIUM_EXECUTABLE` for an existing local browser installation.
 
 `npm test` covers exact public data parsing, privacy filters, pagination, retry/backoff, leap dates, streak coverage, byte aggregation, rounding, fallback retention, route completeness, daily counter increments, source immutability, sparse/dense/empty calendars, facial topology, continuous motion, and reset state.
 
-`npm run validate` reads back image paths, SVG safety, original geometry, source hashes, every daily count, receipts, GIF sizes, real frame changes, and exact first/last explorer-frame equality. `preview.mjs` tests rendered image loading, alt text, appearance selection, reduced motion, overflow, details, playback, and the thicker open streak ring.
+`node scripts/export-explorer.mjs` recreates the ignored animated SVG references for fresh local preview sessions without requiring a GIF rerender. `npm run validate` reads back image paths, SVG safety, original geometry, source hashes, every daily count, receipts, GIF sizes, real frame changes, and exact first/last explorer-frame equality. `preview.mjs` tests rendered image loading, alt text, appearance selection, reduced motion, overflow, details, playback, and the thicker open streak ring.
 
 The hosted GitHub README, Camo delivery of newly generated assets, site autoplay policy, remote Actions execution, physical devices, and assistive-technology sessions remain unverified because publication was not authorized.
+
+## Monochrome technology tiles
+
+`assets/technology/catalog.json` is the shared source for the generator, alt text, categories, and supplementary skills. `python3 scripts/build-assets.py --technology-only` rebuilds the thirty light/dark/desktop/three-column/four-column phone grids without touching approved branding or product art. Every tile uses a four-cubic continuous squircle approximation to a superellipse (default exponent 4.5), with configurable geometry in `svg_geometry.py`. The outer SVG is transparent. A shared desktop scale and three/four-column phone sources keep displayed tiles within 64–80 px across the verified widths; sparse categories retain the same icon scale rather than stretching their contents.
+
+Nested source SVGs retain their viewBox, all paths, transforms, fill rules, clipping, and masks. Logos are uniformly scaled, optically sized and monochrome. Outlined Geist Mono labels are centered and wrap within each cell. The six previously text-only skills with licensed icons join their categories; SwiftUI, SwiftData, AWS and Cursor remain concise supplementary text where separate suitable icons were not used. No competency is dropped.
+
+## Unchanged-output reuse and cleanup
+
+The activity pipeline fingerprints the actual snapshot, render source files, font source and rendering requirements. Validated GIFs, the shared receipt, and the animation audit are reused only when all output hashes match. `--force` requests a full render. Cards and final validation still run. A second identical run produces no changing timestamp or arbitrary output changes.
+
+Development screenshots, HTML and optional animated SVGs are ignored rather than repeatedly committed. Production GIFs, static and mobile alternatives, original vectors, authentic screenshots, input captures and both font licenses remain available. See `docs/asset-dependency-audit.json` and `report.md` for the measured cleanup and explicit retained dependencies. This does not rewrite Git history or shrink old Git objects.

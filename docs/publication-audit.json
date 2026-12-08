@@ -1,0 +1,25 @@
+{
+  "checkedOn": "2026-12-09",
+  "repository": "fnzh-i/fnzh-i",
+  "defaultBranch": "main",
+  "defaultBranchCommit": "7e9daaad080c3357c9b778546cbb7ebfb5dced80",
+  "workflowState": "active",
+  "remoteBranches": [
+    "feat/fnsh-profile-visual-redesign",
+    "main",
+    "output"
+  ],
+  "generatedBranchExists": false,
+  "publicationVariableRead": "HTTP 404: flag not returned; absent or unavailable to this token",
+  "observedRecentWorkflowRuns": [
+    {
+      "event": "pull_request",
+      "conclusion": "success",
+      "branch": "feat/fnsh-profile-visual-redesign"
+    }
+  ],
+  "readmeActivityReferences": "relative assets/activity/ paths",
+  "localActivityBase": "assets/activity/",
+  "liveAutomaticPublicationVerified": false,
+  "remoteMutationsPerformed": false
+}

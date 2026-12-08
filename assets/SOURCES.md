@@ -27,7 +27,7 @@ The reused TypeScript modules retain their original mathematical implementation.
 
 ## Technology logos
 
-Local logos are from [Simple Icons v15.0.0](https://github.com/simple-icons/simple-icons/tree/15.0.0), distributed under [CC0](technology/LICENSE.md). Original vector paths are retained; generated strips use FN.SH monochrome colors. Technology selection is grounded in the existing README and verified portfolio capabilities/products. Next.js is used by DolpHub.
+Local logos are from [Simple Icons v15.0.0](https://github.com/simple-icons/simple-icons/tree/15.0.0), distributed under [CC0](technology/LICENSE.md). Original vector paths are retained; generated grids use FN.SH monochrome colors and transparent outer canvases with continuous-corner tiles. Source paths and complete SVG geometry are retained. The catalogue also integrates pinned CC0 Bootstrap, Socket.IO, C++, OpenJDK (Java), Claude (Claude Code), and OpenAI (Codex) marks for skills already present in the README. Technology selection is grounded in the existing README and verified portfolio capabilities/products. Next.js is used by DolpHub.
 
 ## Public activity
 
@@ -35,4 +35,4 @@ Sources: [public contribution calendar](https://github.com/users/fnzh-i/contribu
 
 ## Preview stylesheet
 
-`previews/github-markdown.css` is [github-markdown-css v5.8.1](https://github.com/sindresorhus/github-markdown-css/tree/v5.8.1), MIT licensed. It is used only for local preview and does not affect README HTML on GitHub.
+`scripts/vendor/github-markdown.css` is [github-markdown-css v5.8.1](https://github.com/sindresorhus/github-markdown-css/tree/v5.8.1), MIT licensed. It is used only for local preview and does not affect README HTML on GitHub.
