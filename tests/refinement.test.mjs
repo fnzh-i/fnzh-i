@@ -27,7 +27,7 @@ test('activation refuses missing remote assets and never fabricates a ready stat
 });
 test('README regeneration preserves configured generated-branch references',async()=>{
  await mkdir('.cache/tests',{recursive:true});const config='.cache/tests/activated-config.json',output='.cache/tests/README.activated.md';await writeFile(config,JSON.stringify({activityBase:generatedBase}));
- execFileSync('python3',['-B','scripts/write-readme.py','--config',config,'--output',output]);const regenerated=await readFile(output,'utf8');assert.ok(regenerated.includes(`src="${generatedBase}streak-light.svg"`));assert.ok(regenerated.includes('src="assets/projects/notako-showcase.webp"'));assert.equal(withActivityBase(regenerated,generatedBase),regenerated);
+ execFileSync('python3',['-B','scripts/write-readme.py','--config',config,'--output',output]);const regenerated=await readFile(output,'utf8');assert.ok(regenerated.includes(`src="${generatedBase}streak-animated-light.gif"`));assert.ok(regenerated.includes(`srcset="${generatedBase}streak-light.svg"`));assert.ok(regenerated.includes('src="assets/projects/notako-showcase.webp"'));assert.equal(withActivityBase(regenerated,generatedBase),regenerated);
 });
 test('unchanged animation cache is reused but changed or missing outputs invalidate it',async()=>{
  const dir='.cache/tests/animation-cache';await mkdir(dir,{recursive:true});const names=['bit-explorer-light.gif','bit-explorer-dark.gif','bit-explorer-mobile-light.gif','bit-explorer-mobile-dark.gif','consumption.json','animation-audit.json'];

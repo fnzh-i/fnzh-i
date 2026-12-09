@@ -25,9 +25,9 @@ for category in json.loads(Path('assets/technology/catalog.json').read_text()):
  tech+=f'\n**{title}**\n\n'+picture('assets/technology/'+slug,alt,width=width)+'\n'
  if category['supplementary']:tech+='\n'+ ' · '.join(category['supplementary'])+'.\n'
 activity=picture('assets/activity/bit-explorer','BIT consumes each active contribution day exactly once; simulated counters use actual daily counts.','gif',motion=True,static='assets/activity/bit-explorer-static')
-streak=picture('assets/activity/streak','Total displayed contributions, current streak, longest streak in the dated calendar window, and their date ranges.')
-stats=picture('assets/activity/stats','Public GitHub overview: stars, indexed commits, authored pull requests, authored issues, and distinct contributed repositories in the last 365 days.')
-languages=picture('assets/activity/languages','Most used languages calculated from actual source byte totals in included public repositories; not proficiency.')
+streak=picture('assets/activity/streak-animated','Total displayed contributions, current streak, longest streak in the dated calendar window, and their date ranges.','gif',motion=True,static='assets/activity/streak')
+stats=picture('assets/activity/stats-animated','Public GitHub overview: stars, indexed commits, authored pull requests, authored issues, and distinct contributed repositories in the last 365 days.','gif',motion=True,static='assets/activity/stats')
+languages=picture('assets/activity/languages-animated','Most used languages calculated from actual source byte totals in included public repositories; not proficiency.','gif',motion=True,static='assets/activity/languages')
 counter='<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=fnzh-i&amp;label=VIEWS&amp;color=7893FF&amp;style=flat-square">\n  <img src="https://komarev.com/ghpvc/?username=fnzh-i&amp;label=VIEWS&amp;color=2345E8&amp;style=flat-square" alt="GitHub profile views — recorded hits, not unique visitors" height="15">\n</picture>'
 s=f'''<!--
   You inspected the source.

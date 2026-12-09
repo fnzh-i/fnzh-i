@@ -1,0 +1,110 @@
+[
+  {
+    "name": "streak-animated-light.gif",
+    "bytes": 267533,
+    "frames": 76,
+    "durationMs": 3500,
+    "loopExtension": false,
+    "meanPaletteError": 0.03745720720720721,
+    "sha256": "31535436cf635490406ef09c7e32b90da71afdc1b9323dd15461845eadf45c9b"
+  },
+  {
+    "name": "streak-animated-dark.gif",
+    "bytes": 265707,
+    "frames": 76,
+    "durationMs": 3500,
+    "loopExtension": false,
+    "meanPaletteError": 0.06589864864864865,
+    "sha256": "0670abb6ebd22f1f7ca6fb46918bc78f74b143508b87df064a0f21f33ec4198f"
+  },
+  {
+    "name": "streak-animated-mobile-light.gif",
+    "bytes": 478663,
+    "frames": 76,
+    "durationMs": 3500,
+    "loopExtension": false,
+    "meanPaletteError": 0.0554296875,
+    "sha256": "1004a2f1814e4d9b05d2cf43eba2acef4ddb07154bc2b7436b7befe2e55436db"
+  },
+  {
+    "name": "streak-animated-mobile-dark.gif",
+    "bytes": 471279,
+    "frames": 76,
+    "durationMs": 3500,
+    "loopExtension": false,
+    "meanPaletteError": 0.07394791666666667,
+    "sha256": "f0b39737f0541b224ed64d2c688cae2034bc6755627aca5719e7d8ca18fc8b84"
+  },
+  {
+    "name": "stats-animated-light.gif",
+    "bytes": 199102,
+    "frames": 76,
+    "durationMs": 3500,
+    "loopExtension": false,
+    "meanPaletteError": 0.06756,
+    "sha256": "519820f19924abc31941e41160bd4fabf6d7e6e2d61457e88a074272b12c10e6"
+  },
+  {
+    "name": "stats-animated-dark.gif",
+    "bytes": 207037,
+    "frames": 76,
+    "durationMs": 3500,
+    "loopExtension": false,
+    "meanPaletteError": 0.09743833333333334,
+    "sha256": "f2096e21e2cd027dc44f39eca7006790a67504fb4b44404a66f28bff33f1d89d"
+  },
+  {
+    "name": "stats-animated-mobile-light.gif",
+    "bytes": 92427,
+    "frames": 76,
+    "durationMs": 3500,
+    "loopExtension": false,
+    "meanPaletteError": 0.06778348214285715,
+    "sha256": "81e0d1367fc37725632233e7418e0f7c2459ef8673ad757d8af3da447084e9cb"
+  },
+  {
+    "name": "stats-animated-mobile-dark.gif",
+    "bytes": 91834,
+    "frames": 76,
+    "durationMs": 3500,
+    "loopExtension": false,
+    "meanPaletteError": 0.07325669642857142,
+    "sha256": "88ce77919edde2d217a5af229412cf0cb53b5f3202909daf9df33deec44df97b"
+  },
+  {
+    "name": "languages-animated-light.gif",
+    "bytes": 433014,
+    "frames": 76,
+    "durationMs": 3500,
+    "loopExtension": false,
+    "meanPaletteError": 0.0511517094017094,
+    "sha256": "2ce79c4bd7b0114c0018a9a0ac7a15beb9ff6934c27acf4736f27fba1485ea06"
+  },
+  {
+    "name": "languages-animated-dark.gif",
+    "bytes": 437005,
+    "frames": 76,
+    "durationMs": 3500,
+    "loopExtension": false,
+    "meanPaletteError": 0.06458974358974359,
+    "sha256": "5b3ad866e598f9936fb82facf3f1bcf6be022be3e936f5f5606f132c23eed91f"
+  },
+  {
+    "name": "languages-animated-mobile-light.gif",
+    "bytes": 392809,
+    "frames": 76,
+    "durationMs": 3500,
+    "loopExtension": false,
+    "meanPaletteError": 0.06708946078431373,
+    "sha256": "c4917b5df32079b063c55896a4b38ef2c99e0ef8fd41960eb65b835472941db6"
+  },
+  {
+    "name": "languages-animated-mobile-dark.gif",
+    "bytes": 385851,
+    "frames": 76,
+    "durationMs": 3500,
+    "loopExtension": false,
+    "meanPaletteError": 0.08522058823529412,
+    "sha256": "42b050be4bcc3a68d3ca1017a2c9f7ea03afeace0fd74c72fbd8d30564e27d93"
+  }
+]

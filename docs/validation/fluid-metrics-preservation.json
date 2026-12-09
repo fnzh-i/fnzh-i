@@ -1,0 +1,670 @@
+[
+  {
+    "path": "assets/bit/coding-dark.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/coding-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/coding-light.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/coding-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/companion-dark.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/companion-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/companion-light.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/companion-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/eating-reference-dark.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/eating-reference-light.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-anticipating-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-anticipating-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-biting-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-biting-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-celebrating-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-celebrating-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-chewing-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-chewing-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-coding-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-coding-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-confused-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-confused-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-curious-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-curious-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-excited-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-excited-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-focused-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-focused-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-full-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-full-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-happy-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-happy-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-hungry-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-hungry-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-idle-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-idle-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-mouth-open-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-mouth-open-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-proud-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-proud-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-reference.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-satisfied-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-satisfied-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-sleeping-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-sleeping-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-sleepy-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-sleepy-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-surprised-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-surprised-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-wink-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/expression-wink-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/happy-dark.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/happy-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/happy-light.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/happy-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/idle-dark.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/idle-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/idle-light.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/idle-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/monochrome.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/original-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/original-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/sleeping-dark.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/sleeping-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/sleeping-light.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/sleeping-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/winking-dark.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/winking-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/winking-light.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/bit/winking-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/branding/fonts/geist-OFL.txt",
+    "unchanged": true
+  },
+  {
+    "path": "assets/branding/fonts/geist-latin.woff2",
+    "unchanged": true
+  },
+  {
+    "path": "assets/branding/fonts/geist-mono-latin.woff2",
+    "unchanged": true
+  },
+  {
+    "path": "assets/branding/fonts/geistmono-OFL.txt",
+    "unchanged": true
+  },
+  {
+    "path": "assets/branding/footer-animated-dark.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/branding/footer-animated-light.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/branding/footer-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/branding/footer-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/branding/header-animated-dark.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/branding/header-animated-light.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/branding/header-animated-mobile-dark.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/branding/header-animated-mobile-light.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/branding/header-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/branding/header-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/branding/header-mobile-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/branding/header-mobile-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/projects/dolphub-showcase.webp",
+    "unchanged": true
+  },
+  {
+    "path": "assets/projects/notako-showcase.webp",
+    "unchanged": true
+  },
+  {
+    "path": "assets/projects/notedbro-showcase.webp",
+    "unchanged": true
+  },
+  {
+    "path": "assets/projects/source/dolphub-logo.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/projects/source/dolphub.png",
+    "unchanged": true
+  },
+  {
+    "path": "assets/projects/source/notako-background.webp",
+    "unchanged": true
+  },
+  {
+    "path": "assets/projects/source/notako-icon.webp",
+    "unchanged": true
+  },
+  {
+    "path": "assets/projects/source/notako.png",
+    "unchanged": true
+  },
+  {
+    "path": "assets/projects/source/notedbro-logo.webp",
+    "unchanged": true
+  },
+  {
+    "path": "assets/projects/source/notedbro.png",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/LICENSE.md",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/backend-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/backend-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/backend-mobile-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/backend-mobile-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/backend-mobile-wide-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/backend-mobile-wide-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/catalog.json",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/data-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/data-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/data-mobile-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/data-mobile-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/data-mobile-wide-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/data-mobile-wide-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/frontend-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/frontend-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/frontend-mobile-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/frontend-mobile-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/frontend-mobile-wide-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/frontend-mobile-wide-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/androidstudio.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/bootstrap.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/claude.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/cplusplus.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/css.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/docker.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/express.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/figma.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/firebase.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/git.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/html5.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/javascript.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/kotlin.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/laravel.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/linux.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/mysql.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/n8n.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/nextdotjs.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/nginx.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/nodedotjs.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/openai.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/openjdk.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/php.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/postgresql.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/postman.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/python.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/react.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/socketdotio.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/sqlite.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/supabase.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/swift.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/tailwindcss.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/logos/typescript.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/mobile-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/mobile-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/mobile-mobile-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/mobile-mobile-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/mobile-mobile-wide-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/mobile-mobile-wide-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/tools-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/tools-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/tools-mobile-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/tools-mobile-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/tools-mobile-wide-dark.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/technology/tools-mobile-wide-light.svg",
+    "unchanged": true
+  },
+  {
+    "path": "assets/activity/snapshot.json",
+    "unchanged": true
+  },
+  {
+    "path": "assets/activity/consumption.json",
+    "unchanged": true
+  },
+  {
+    "path": "assets/activity/bit-explorer-light.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/activity/bit-explorer-dark.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/activity/bit-explorer-mobile-light.gif",
+    "unchanged": true
+  },
+  {
+    "path": "assets/activity/bit-explorer-mobile-dark.gif",
+    "unchanged": true
+  }
+]

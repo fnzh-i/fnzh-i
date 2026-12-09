@@ -1,0 +1,119 @@
+{
+  "cards": [
+    {
+      "path": "assets/activity/languages-dark.svg",
+      "beforeBytes": 3097,
+      "staticAfterBytes": 68415
+    },
+    {
+      "path": "assets/activity/languages-light.svg",
+      "beforeBytes": 3097,
+      "staticAfterBytes": 68415
+    },
+    {
+      "path": "assets/activity/languages-mobile-dark.svg",
+      "beforeBytes": 3093,
+      "staticAfterBytes": 68208
+    },
+    {
+      "path": "assets/activity/languages-mobile-light.svg",
+      "beforeBytes": 3093,
+      "staticAfterBytes": 68208
+    },
+    {
+      "path": "assets/activity/stats-dark.svg",
+      "beforeBytes": 3038,
+      "staticAfterBytes": 83449
+    },
+    {
+      "path": "assets/activity/stats-light.svg",
+      "beforeBytes": 3038,
+      "staticAfterBytes": 83449
+    },
+    {
+      "path": "assets/activity/stats-mobile-dark.svg",
+      "beforeBytes": 2308,
+      "staticAfterBytes": 79482
+    },
+    {
+      "path": "assets/activity/stats-mobile-light.svg",
+      "beforeBytes": 2308,
+      "staticAfterBytes": 79482
+    },
+    {
+      "path": "assets/activity/streak-dark.svg",
+      "beforeBytes": 2352,
+      "staticAfterBytes": 47584
+    },
+    {
+      "path": "assets/activity/streak-light.svg",
+      "beforeBytes": 2352,
+      "staticAfterBytes": 47584
+    },
+    {
+      "path": "assets/activity/streak-mobile-dark.svg",
+      "beforeBytes": 2285,
+      "staticAfterBytes": 48844
+    },
+    {
+      "path": "assets/activity/streak-mobile-light.svg",
+      "beforeBytes": 2285,
+      "staticAfterBytes": 48844
+    }
+  ],
+  "animatedAssets": [
+    {
+      "name": "streak-animated-light.gif",
+      "bytes": 267533
+    },
+    {
+      "name": "streak-animated-dark.gif",
+      "bytes": 265707
+    },
+    {
+      "name": "streak-animated-mobile-light.gif",
+      "bytes": 478663
+    },
+    {
+      "name": "streak-animated-mobile-dark.gif",
+      "bytes": 471279
+    },
+    {
+      "name": "stats-animated-light.gif",
+      "bytes": 199102
+    },
+    {
+      "name": "stats-animated-dark.gif",
+      "bytes": 207037
+    },
+    {
+      "name": "stats-animated-mobile-light.gif",
+      "bytes": 92427
+    },
+    {
+      "name": "stats-animated-mobile-dark.gif",
+      "bytes": 91834
+    },
+    {
+      "name": "languages-animated-light.gif",
+      "bytes": 433014
+    },
+    {
+      "name": "languages-animated-dark.gif",
+      "bytes": 437005
+    },
+    {
+      "name": "languages-animated-mobile-light.gif",
+      "bytes": 392809
+    },
+    {
+      "name": "languages-animated-mobile-dark.gif",
+      "bytes": 385851
+    }
+  ],
+  "beforeStaticTotal": 32346,
+  "afterStaticTotal": 791964,
+  "newAnimatedTotal": 3722261,
+  "selectedDesktopLightBytes": 899649,
+  "selectedMobileLightBytes": 963899
+}

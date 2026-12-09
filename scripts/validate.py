@@ -45,6 +45,22 @@ check(len(re.findall(r'<img src="https://komarev.com/ghpvc/',readme))==1,'Exactl
 snapshot=json.loads((ACTIVITY/'snapshot.json').read_text())
 check(snapshot['scope']=='public-profile' and len(snapshot['days'])>=350,'Invalid activity scope/window')
 check(snapshot.get('schemaVersion')==2,'Expected complete public-data snapshot')
+metrics_path=ACTIVITY/'metrics-animation.json'
+check(metrics_path.is_file(),'Missing fluid metrics export receipt')
+if metrics_path.is_file():
+ metrics=json.loads(metrics_path.read_text())
+ check(metrics.get('snapshotHash')==hashlib.sha256(json.dumps(snapshot,ensure_ascii=False,separators=(',',':')).encode()).hexdigest(),'Fluid metrics use a different snapshot')
+ expected={f'{kind}-animated-{mobile}{theme}.gif' for kind in ['streak','stats','languages'] for mobile in ['', 'mobile-'] for theme in ['light','dark']}
+ check({a['name'] for a in metrics['assets']}==expected,'Missing fluid metric variants')
+ for asset in metrics['assets']:
+  p=ACTIVITY/asset['name'];check(p.is_file() and hashlib.sha256(p.read_bytes()).hexdigest()==asset['sha256'],'Fluid metric output hash mismatch: '+asset['name'])
+  check(asset['loop'] is False and asset['frames']==76 and asset['entranceMs']==2500,'Invalid fluid metric playback receipt')
+ for kind in ['streak','stats','languages']:
+  for mobile in ['', 'mobile-']:
+   for theme in ['light','dark']:
+    source=(ACTIVITY/f'{kind}-{mobile}{theme}.svg').read_text()
+    check('<text' not in source and 'Nunito' in source,'Metrics must use self-contained rounded outlines')
+    check('<mask' not in source,'Static metrics must be fully settled and unmasked')
 for p in ACTIVITY.glob('bit-explorer-static-*.svg'):
  s=p.read_text();check(s.count('publicly displayed contributions')==len(snapshot['days']),'Activity cell count mismatch')
  for d in snapshot['days']:check(f'{d["date"]}: {d["count"]} publicly displayed contributions' in s,'Contribution count mismatch')
@@ -63,7 +79,9 @@ try:
  gif_paths=[p for p in (ROOT/'assets').rglob('*.gif') if ACTIVITY==ROOT/'assets/activity' or ROOT/'assets/activity' not in p.parents]
  if ACTIVITY!=ROOT/'assets/activity':gif_paths+=list(ACTIVITY.glob('*.gif'))
  for p in gif_paths:
-  im=Image.open(p);check(im.n_frames>=40,'GIF lacks frames: '+str(p));check(im.info.get('loop')==0,'GIF not looped: '+str(p))
+  im=Image.open(p);check(im.n_frames>=40,'GIF lacks frames: '+str(p))
+  metrics=bool(re.match(r'^(streak|stats|languages)-animated-',p.name))
+  check(('loop' not in im.info) if metrics else im.info.get('loop')==0,'Incorrect GIF playback mode: '+str(p))
   limit=8000000 if p.name.startswith('bit-explorer') else 1000000 if '-animated' in p.name else 600000
   check(p.stat().st_size<limit,'GIF too large: '+str(p));first=im.convert('RGB');im.seek(im.n_frames//2)
   check(ImageChops.difference(first,im.convert('RGB')).getbbox() is not None,'GIF has no visible animation: '+str(p))

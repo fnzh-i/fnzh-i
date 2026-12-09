@@ -1,0 +1,114 @@
+[
+  {
+    "path": "assets/activity/animation-audit.json",
+    "bytes": 763
+  },
+  {
+    "path": "assets/activity/bit-explorer-dark.gif",
+    "bytes": 3079958
+  },
+  {
+    "path": "assets/activity/bit-explorer-light.gif",
+    "bytes": 3092419
+  },
+  {
+    "path": "assets/activity/bit-explorer-mobile-dark.gif",
+    "bytes": 1624282
+  },
+  {
+    "path": "assets/activity/bit-explorer-mobile-light.gif",
+    "bytes": 1641903
+  },
+  {
+    "path": "assets/activity/bit-explorer-static-dark.svg",
+    "bytes": 51373
+  },
+  {
+    "path": "assets/activity/bit-explorer-static-light.svg",
+    "bytes": 51373
+  },
+  {
+    "path": "assets/activity/bit-explorer-static-mobile-dark.svg",
+    "bytes": 52646
+  },
+  {
+    "path": "assets/activity/bit-explorer-static-mobile-light.svg",
+    "bytes": 52646
+  },
+  {
+    "path": "assets/activity/consumption.json",
+    "bytes": 21240
+  },
+  {
+    "path": "assets/activity/generation.json",
+    "bytes": 721
+  },
+  {
+    "path": "assets/activity/languages-dark.svg",
+    "bytes": 3097
+  },
+  {
+    "path": "assets/activity/languages-light.svg",
+    "bytes": 3097
+  },
+  {
+    "path": "assets/activity/languages-mobile-dark.svg",
+    "bytes": 3093
+  },
+  {
+    "path": "assets/activity/languages-mobile-light.svg",
+    "bytes": 3093
+  },
+  {
+    "path": "assets/activity/snapshot.json",
+    "bytes": 30621
+  },
+  {
+    "path": "assets/activity/source-contributions.html",
+    "bytes": 230700
+  },
+  {
+    "path": "assets/activity/source-languages.json",
+    "bytes": 1555
+  },
+  {
+    "path": "assets/activity/source-repositories.json",
+    "bytes": 7192
+  },
+  {
+    "path": "assets/activity/source-searches.json",
+    "bytes": 1301
+  },
+  {
+    "path": "assets/activity/stats-dark.svg",
+    "bytes": 3038
+  },
+  {
+    "path": "assets/activity/stats-light.svg",
+    "bytes": 3038
+  },
+  {
+    "path": "assets/activity/stats-mobile-dark.svg",
+    "bytes": 2308
+  },
+  {
+    "path": "assets/activity/stats-mobile-light.svg",
+    "bytes": 2308
+  },
+  {
+    "path": "assets/activity/streak-dark.svg",
+    "bytes": 2352
+  },
+  {
+    "path": "assets/activity/streak-light.svg",
+    "bytes": 2352
+  },
+  {
+    "path": "assets/activity/streak-mobile-dark.svg",
+    "bytes": 2285
+  },
+  {
+    "path": "assets/activity/streak-mobile-light.svg",
+    "bytes": 2285
+  }
+]
