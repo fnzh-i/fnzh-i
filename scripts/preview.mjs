@@ -44,7 +44,7 @@ try{
   await page.locator('details').evaluateAll(els=>els.forEach(e=>e.open=true));
   await page.screenshot({path:`.cache/previews/after/${name}-expanded.png`,fullPage:true});
   await page.emulateMedia({reducedMotion:'reduce'});
-  await page.waitForFunction(()=>[...document.querySelectorAll('picture img')].every(i=>!i.currentSrc.endsWith('.gif')));
+  await page.waitForFunction(()=>[...document.querySelectorAll('picture img')].every(i=>i.currentSrc&&i.complete&&i.naturalWidth>0&&!i.currentSrc.endsWith('.gif')));
   const still=await page.locator('picture img').evaluateAll(els=>els.map(i=>i.currentSrc.replace(location.origin,'')));
   const themeSelection=images.filter(i=>i.src.startsWith('/assets/')&&!i.src.startsWith('/assets/projects/')).every(i=>i.src.includes('-'+theme+'.'));
   const mobileSelection=images[0].src.includes('-mobile-')===mobile;
@@ -53,8 +53,11 @@ try{
   const tileSizes=await page.locator('img').evaluateAll(els=>els.filter(i=>i.currentSrc.includes('/assets/technology/')).map(i=>({src:i.currentSrc.split('/').at(-1),tilePixels:80*i.getBoundingClientRect().width/i.naturalWidth})));
   const consistentTiles=tileSizes.every(t=>t.tilePixels>=63.5&&t.tilePixels<=80.5)&&Math.max(...tileSizes.map(t=>t.tilePixels))-Math.min(...tileSizes.map(t=>t.tilePixels))<.1;
   const counterImages=images.filter(i=>i.counter).length;
-  const passed=images.every(i=>i.loaded&&i.alt)&&!overflow&&details===2&&still.every(s=>!s.endsWith('.gif'))&&themeSelection&&mobileSelection&&counterIntercepted>=1&&counterImages===1&&compactCounter&&consistentTiles;
-  results.push({name,passed,overflow,details,themeSelection,mobileSelection,counterIntercepted,counterImages,compactCounter,counterBox,consistentTiles,tileSizes,images,reducedMotionSources:still});
+  const fluidSources=images.filter(i=>/\/(streak|stats|languages)-animated-/.test(i.src));
+  const reducedFluid=still.filter(s=>/\/assets\/activity\/(streak|stats|languages)-/.test(s));
+  const fluidSelection=fluidSources.length===3&&fluidSources.every(i=>i.src.endsWith('.gif')&&i.src.includes('-mobile-')===mobile)&&reducedFluid.length===3&&reducedFluid.every(s=>s.endsWith('.svg'));
+  const passed=images.every(i=>i.loaded&&i.alt)&&!overflow&&details===2&&still.every(s=>!s.endsWith('.gif'))&&themeSelection&&mobileSelection&&counterIntercepted>=1&&counterImages===1&&compactCounter&&consistentTiles&&fluidSelection;
+  results.push({name,passed,overflow,details,themeSelection,mobileSelection,fluidSelection,counterIntercepted,counterImages,compactCounter,counterBox,consistentTiles,tileSizes,images,reducedMotionSources:still});
   await page.close();
  }
  // Capture a full-size animation difference through an <img>, not inline SVG.

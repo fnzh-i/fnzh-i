@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-09T18:46:14.285Z",
+  "published": false,
+  "statistics": {
+    "totalStars": 8,
+    "totalCommits": 678,
+    "totalPullRequests": 136,
+    "totalIssues": 2,
+    "contributedRepositoriesLastYear": null,
+    "commitScope": "Public indexed commit search results, all available index history; not GitHub contribution-calendar commit totals.",
+    "yearFrom": "2025-12-10",
+    "yearTo": "2026-12-09",
+    "unavailable": {
+      "contributedRepositoriesLastYear": "Complete public search coverage unavailable (including any 1000-result cap); no partial count."
+    }
+  },
+  "calendarDays": 368,
+  "languageBytes": 3903326,
+  "failures": [],
+  "retainedSnapshot": "assets/activity/snapshot.json",
+  "outcome": "Fresh data rejected because contributed-repository coverage was unavailable; last complete snapshot retained.",
+  "followUp": "A later public issues-search check returned HTTP 403 secondary rate limit; no remote changes or partial values applied.",
+  "retainedSnapshotByteIdentical": true,
+  "retainedSnapshotSha256": "5e0fc378dec88ee5679ba031d3399c31d3d86c77db394e030aa0d773afbc325e"
+}

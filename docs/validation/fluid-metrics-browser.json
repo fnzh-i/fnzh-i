@@ -1,0 +1,125 @@
+{
+  "environment": "Local Chromium, desktop and mobile viewport emulation; not hosted GitHub or physical devices",
+  "results": [
+    {
+      "name": "streak-light",
+      "passed": true,
+      "clipped": [],
+      "overlaps": [],
+      "visibleMotion": true,
+      "heldAfterFourSeconds": true,
+      "localNavigationRestarted": true,
+      "localRevisitRestarted": true
+    },
+    {
+      "name": "streak-dark",
+      "passed": true,
+      "clipped": [],
+      "overlaps": [],
+      "visibleMotion": true,
+      "heldAfterFourSeconds": true,
+      "localNavigationRestarted": true,
+      "localRevisitRestarted": true
+    },
+    {
+      "name": "streak-mobile-light",
+      "passed": true,
+      "clipped": [],
+      "overlaps": [],
+      "visibleMotion": true,
+      "heldAfterFourSeconds": true,
+      "localNavigationRestarted": true,
+      "localRevisitRestarted": true
+    },
+    {
+      "name": "streak-mobile-dark",
+      "passed": true,
+      "clipped": [],
+      "overlaps": [],
+      "visibleMotion": true,
+      "heldAfterFourSeconds": true,
+      "localNavigationRestarted": true,
+      "localRevisitRestarted": true
+    },
+    {
+      "name": "stats-light",
+      "passed": true,
+      "clipped": [],
+      "overlaps": [],
+      "visibleMotion": true,
+      "heldAfterFourSeconds": true,
+      "localNavigationRestarted": true,
+      "localRevisitRestarted": true
+    },
+    {
+      "name": "stats-dark",
+      "passed": true,
+      "clipped": [],
+      "overlaps": [],
+      "visibleMotion": true,
+      "heldAfterFourSeconds": true,
+      "localNavigationRestarted": true,
+      "localRevisitRestarted": true
+    },
+    {
+      "name": "stats-mobile-light",
+      "passed": true,
+      "clipped": [],
+      "overlaps": [],
+      "visibleMotion": true,
+      "heldAfterFourSeconds": true,
+      "localNavigationRestarted": true,
+      "localRevisitRestarted": true
+    },
+    {
+      "name": "stats-mobile-dark",
+      "passed": true,
+      "clipped": [],
+      "overlaps": [],
+      "visibleMotion": true,
+      "heldAfterFourSeconds": true,
+      "localNavigationRestarted": true,
+      "localRevisitRestarted": true
+    },
+    {
+      "name": "languages-light",
+      "passed": true,
+      "clipped": [],
+      "overlaps": [],
+      "visibleMotion": true,
+      "heldAfterFourSeconds": true,
+      "localNavigationRestarted": true,
+      "localRevisitRestarted": true
+    },
+    {
+      "name": "languages-dark",
+      "passed": true,
+      "clipped": [],
+      "overlaps": [],
+      "visibleMotion": true,
+      "heldAfterFourSeconds": true,
+      "localNavigationRestarted": true,
+      "localRevisitRestarted": true
+    },
+    {
+      "name": "languages-mobile-light",
+      "passed": true,
+      "clipped": [],
+      "overlaps": [],
+      "visibleMotion": true,
+      "heldAfterFourSeconds": true,
+      "localNavigationRestarted": true,
+      "localRevisitRestarted": true
+    },
+    {
+      "name": "languages-mobile-dark",
+      "passed": true,
+      "clipped": [],
+      "overlaps": [],
+      "visibleMotion": true,
+      "heldAfterFourSeconds": true,
+      "localNavigationRestarted": true,
+      "localRevisitRestarted": true
+    }
+  ]
+}

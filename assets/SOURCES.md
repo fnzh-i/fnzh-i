@@ -36,3 +36,7 @@ Sources: [public contribution calendar](https://github.com/users/fnzh-i/contribu
 ## Preview stylesheet
 
 `scripts/vendor/github-markdown.css` is [github-markdown-css v5.8.1](https://github.com/sindresorhus/github-markdown-css/tree/v5.8.1), MIT licensed. It is used only for local preview and does not affect README HTML on GitHub.
+
+## Fluid metrics typography
+
+The three activity cards use Nunito Black (900), instantiated from the unmodified variable font at https://github.com/googlefonts/nunito/tree/8c6a9bb9732545b9ed53f29ec5e1ab0ff53c4e6f. Font copyright: 2014 The Nunito Project Authors. SIL Open Font License 1.1 accompanies the font in `assets/branding/fonts/nunito-OFL.txt`. Source hashes are recorded in `source-manifest.json`; `scripts/prepare-metrics-font.py` reproducibly creates the shared outlined glyph table. No proprietary Apple font is included. Stationary row symbols and date arrow are custom geometric pictograms. See `docs/fluid-metrics.md` for motion and export details.

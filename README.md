@@ -126,24 +126,36 @@ Cursor.
 ### A practice of building.
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity/streak-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/activity/streak-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/streak-dark.svg">
-  <img src="assets/activity/streak-light.svg" alt="Total displayed contributions, current streak, longest streak in the dated calendar window, and their date ranges." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity/streak-mobile-dark.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/activity/streak-mobile-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/activity/streak-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity/streak-light.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity/streak-animated-mobile-dark.gif">
+  <source media="(max-width: 600px)" srcset="assets/activity/streak-animated-mobile-light.gif">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/streak-animated-dark.gif">
+  <img src="assets/activity/streak-animated-light.gif" alt="Total displayed contributions, current streak, longest streak in the dated calendar window, and their date ranges." width="100%">
 </picture>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity/stats-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/activity/stats-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/stats-dark.svg">
-  <img src="assets/activity/stats-light.svg" alt="Public GitHub overview: stars, indexed commits, authored pull requests, authored issues, and distinct contributed repositories in the last 365 days." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity/stats-mobile-dark.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/activity/stats-mobile-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/activity/stats-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity/stats-light.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity/stats-animated-mobile-dark.gif">
+  <source media="(max-width: 600px)" srcset="assets/activity/stats-animated-mobile-light.gif">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/stats-animated-dark.gif">
+  <img src="assets/activity/stats-animated-light.gif" alt="Public GitHub overview: stars, indexed commits, authored pull requests, authored issues, and distinct contributed repositories in the last 365 days." width="100%">
 </picture>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity/languages-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/activity/languages-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/languages-dark.svg">
-  <img src="assets/activity/languages-light.svg" alt="Most used languages calculated from actual source byte totals in included public repositories; not proficiency." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity/languages-mobile-dark.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/activity/languages-mobile-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/activity/languages-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity/languages-light.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity/languages-animated-mobile-dark.gif">
+  <source media="(max-width: 600px)" srcset="assets/activity/languages-animated-mobile-light.gif">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/languages-animated-dark.gif">
+  <img src="assets/activity/languages-animated-light.gif" alt="Most used languages calculated from actual source byte totals in included public repositories; not proficiency." width="100%">
 </picture>
 
 <a href="https://github.com/fnzh-i?tab=overview">
