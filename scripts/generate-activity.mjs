@@ -39,7 +39,7 @@ export function streaks(days) {
   return {current,longest};
 }
 export {explorerStatic as explorer} from './activity-cards.mjs';
-export async function generate({offline=false,output=join(root,'assets/activity')}={}) {
+export async function generate({offline=false,output=join(root,'assets/activity'),getSnapshot}={}) {
  const {fetchSnapshot}=await import('./github-data.mjs');
  const {streakCard,statisticsCard,languagesCard,explorerStatic}=await import('./activity-cards.mjs');
  let previous;
@@ -47,12 +47,14 @@ export async function generate({offline=false,output=join(root,'assets/activity'
  let snapshot,sources={};
  if(offline){snapshot=previous;if(!snapshot||snapshot.schemaVersion!==2)throw Error('No complete v2 snapshot available');}
  else {
-  const result=await fetchSnapshot();snapshot=result.snapshot;sources=result.sources;
-  if(previous?.schemaVersion===2){
-   for(const key of ['totalCommits','totalPullRequests','totalIssues','contributedRepositoriesLastYear'])
-    if(snapshot.statistics[key]===null&&previous.statistics[key]!==null)throw Error('Previously valid public statistic became unavailable; preserving last successful assets');
-   if(snapshot.dataHash===previous.dataHash){snapshot=previous;sources={};}
+  const result=await (getSnapshot??fetchSnapshot)();snapshot=result.snapshot;sources=result.sources;
+  for(const key of ['totalCommits','totalPullRequests','totalIssues','contributedRepositoriesLastYear']){
+   const value=snapshot.statistics?.[key];
+   const invalid=!Number.isSafeInteger(value)||value<0;
+   if(invalid&&previous?.schemaVersion===2&&previous.statistics?.[key]!==null)throw Error(`Previously valid public statistic became unavailable (${key}); preserving last successful assets`);
+   if(invalid&&value!==null)throw Error(`Invalid public statistic (${key}); preserving last successful assets`);
   }
+  if(previous?.schemaVersion===2&&snapshot.dataHash===previous.dataHash){snapshot=previous;sources={};}
  }
  if(snapshot.username!=='fnzh-i'||snapshot.days.length<350)throw Error('Invalid snapshot');
  const staging=join(output,'.staging');await mkdir(staging,{recursive:true});

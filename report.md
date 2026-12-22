@@ -1,59 +1,115 @@
-# FN.SH — Fluid Metrics implementation report
+# Activate automatic FN.SH profile activity publication
 
-Implemented locally on `feat/fnsh-fluid-metrics`. No commit, push, merge, publication, workflow dispatch, or remote setting change was performed.
+Date: 2026-12-23 (Asia/Manila)
+Branch: `feat/activated-profile-assets`, from `origin/main` at `980a03e`.
 
-## Result
+## Summary
+Activate dynamic profile metrics and harden data refresh
 
-The existing contribution streak, GitHub overview, and language cards now use Nunito Black 900 outlines with fixed-width digit cells, carry-aware vertical reels, soft alpha fades, quartic deceleration, and exact final values. Headings, annotations, dates, and labels use the same rounded heavy typography. Nunito's OFL font and license are included; no Apple font is included.
+## Description
+Connect all 33 README activity references to the validated profile-assets
+output branch and persist the generated asset base. Enable the owner-approved
+six-hour publication workflow and bootstrap it from the last successful,
+fully verified public-data artifact. Respect GitHub primary and secondary
+rate limits, bounded retries, complete pagination and sanitized diagnostics
+while retaining the last complete asset set if data is unavailable.
 
-The original 10-unit streak arc draws clockwise across 316 degrees, preserving BIT's top gap and the centered current value. The language bar and percentages share one timeline, retain real language colors, and use full-precision byte shares. Restrained BIT reactions reuse the existing pose, gaze, and dot springs. Card order, dimensions, coverage definitions, timestamps, and responsive layout are retained.
+## Root cause
 
-There are **12 single-play GIFs** and **12 final-state SVGs**, covering three cards, two themes, and desktop/mobile. The GIFs use 76 frames at 30 fps sampling, a 2.5-second entrance, transparent corners, and no looping extension. Their final frames remain visible. Reduced-motion picture sources select the completed SVGs immediately.
+The README on main served static images in `assets/activity/`, with a
+snapshot fetched Dec 8 at 11:12 PM PHT. Scheduled workflow
+[51075689838](https://github.com/fnzh-i/fnzh-i/actions/runs/51075689838)
+successfully generated and uploaded fresh data on Dec 22, but its publication
+job was skipped. The opt-in variable `PROFILE_ASSET_PUBLICATION` was absent
+and no `profile-assets` branch existed. The README's relative image references
+would not follow the separate output branch even if publication were enabled.
 
-## Architecture and automation
+## Owner-approved actions and observed results
 
-- `scripts/fluid-metrics.mjs`: shared timing, quartic progress, formatting, font metrics, carry-aware digit reels, and masks.
-- `scripts/prepare-metrics-font.py` and `scripts/vendor/nunito-black-glyphs.json`: reproducible licensed outlines and geometric stationary symbols.
-- `scripts/metrics-bit.mjs`: existing spring-based BIT expressions and restrained settling.
-- `scripts/activity-cards.mjs`: shared static/animated card rendering; full-precision rounded language bar.
-- `scripts/render-metrics.mjs` and `scripts/encode-metrics.py`: build-time Chromium capture, exact dominant palette colors, transparent corners, delta GIF export, output hashes, and reuse cache.
-- `scripts/generate-all.mjs`: metrics integrated into the existing validated staging and atomic replacement path.
-- `scripts/write-readme.py` and `README.md`: animated default sources and static reduced-motion sources, preserving configured generated-branch URLs.
-- Existing workflow: pinned Playwright 1.65.2/Chromium installation added. Six-hour cadence, owner-controlled publication gate, permissions, and output branch remain unchanged.
+- Set and verified repository variable `PROFILE_ASSET_PUBLICATION=enabled`
+  (existing six-hour schedule; no PAT, new permissions or secret required).
+- Triggered manual runs [51119756907](https://github.com/fnzh-i/fnzh-i/actions/runs/51119756907)
+  and [51120207188](https://github.com/fnzh-i/fnzh-i/actions/runs/51120207188).
+  Both failed closed on a previously valid unavailable public statistic.
+  Neither published incomplete output. An independent read-only investigation
+  reproduced GitHub search secondary rate limiting at page six of the
+  current public commit search. Counts were below the 1000-result cap;
+  the original run did not identify the exact failing statistic or HTTP code.
+- Downloaded the Dec 22 successful scheduled run's `fnsh-profile-assets`
+  artifact, validated **42,609 checks** before link substitution, and verified
+  all public statistics available. Bootstrapped only the agreed output branch
+  from those 41 exact validated files. Publication:
+  [fe1e5b1](https://github.com/fnzh-i/fnzh-i/commit/fe1e5b1d67ae51f74f1f977a7c20451c3d7ab456).
+  Fetched remote branch and compared SHA-256 bytes of all 41 files to the
+  input artifact.
+- Ran the existing link activation preflight successfully; ALL 33 unique
+  activity URLs returned a successful HEAD request before editing README
+  and `profile.config.json`. All light/dark, desktop/mobile, GIF/SVG and
+  reduced-motion choices retained.
 
-A complete file list is in [fluid-metrics-changes.json](docs/validation/fluid-metrics-changes.json). Implementation details and reproducible commands are in [docs/fluid-metrics.md](docs/fluid-metrics.md).
+## Verified public snapshot
 
-## Actual validation
+| Metric | Previous main snapshot (Dec 8) | Published Dec 22 |
+|---|---:|---:|
+| Total displayed contributions in calendar window | 1,195 | 1,414 |
+| Indexed public commits | 671 | 742 |
+| Authored public pull requests | 133 | 153 |
+| Authored public issues | 2 | 2 |
+| Distinct public repositories contributed to, last year | 20 | 22 |
+| Total stars from included repositories | 8 | 8 |
 
-- `npm test`: **45 passed, 0 failed**, including four Python technology geometry cases inside the wrapper. New tests cover representative integers/percentages, monotonic progress, exact targets, fixed widths, thousands separators, carry boundaries, masks, zero/unavailable values, ring timing, synchronized language geometry, stagger, and BIT resting state.
-- `npm run validate`: **42,511 checks, 0 failures**. Includes all README image paths, safe self-contained SVGs, source hashes, complete metrics variants, matching snapshot, output hashes, static unmasked typography, and GIF playback mode.
-- Full offline generation: passed atomic replacement; subsequent generation reused both validated explorer and metrics outputs.
-- Actual encoded GIF readback: **12/12 passed**. Dimensions, hashes, 76 frames, 3,500 ms encoded duration including final hold, transparent corners, missing loop extension, and low palette error verified.
-- Browser card checks: **12/12 passed** in local Chromium desktop/mobile viewports. Visible motion, stationary final frame after four seconds, no clipped text, and no overlapping text. Local navigation and revisit restarted playback in these observations.
-- GitHub Markdown API: updated README rendered successfully without publication. Its sanitized markup passed **16/16** light/dark viewport cases at 320, 390, 480, 768, 1024, 1280, 1440, and 1920 pixels. Animated mobile/theme selection and final-state reduced-motion selection passed. Total README browser suite: **22/22**, including explorer playback and four streak ring checks.
-- Nunito outline regeneration: byte-identical. Python/Node syntax, workflow YAML parsing, and `git diff --check` passed.
-- **167 original assets** outside the refinement are byte-identical, including original BIT assets, products, technology tiles, headers/footer, the complete snapshot, consumption receipt, and four contribution explorer GIFs. PersonalPortfolio remains untouched; its pre-existing `.DS_Store` modification remains.
+Captured at 2026-12-22 13:59:47 UTC (9:59 PM PHT) with date coverage
+through Dec 22. Source: [published snapshot](https://raw.githubusercontent.com/fnzh-i/fnzh-i/profile-assets/assets/activity/snapshot.json).
+Counters retain their original defined scopes; indexed commits are not
+total contribution-calendar commits. No values guessed or mixed from failed runs.
 
-Evidence is under `docs/validation/fluid-metrics-*.json` and `docs/validation/refinement-browser.json`. Local playback recording: `.cache/fluid-metrics/streak-playback.webm`. Sample vector/PNG frames and settled screenshots: `.cache/fluid-metrics/`. Full README previews: `.cache/previews/after/`.
+## Source changes and rationale
 
-## Data refresh result
+- `README.md`, `profile.config.json`: explicit raw profile-assets branch paths;
+  persistent asset base prevents regeneration reverting to main-local URLs.
+- `scripts/github-data.mjs`: space serial search pages, honor Retry-After and
+  primary reset, secondary 60s/120s bounded cooldown with no retry of unrelated
+  forbidden responses, 180s per-request wait / 300s snapshot budget, stop further
+  search on exhausted real rate limit, enforce complete nonduplicate pagination,
+  sanitize metric-specific diagnostics without leaking header/body secrets.
+- `scripts/generate-activity.mjs`: preserve previously valid metrics and output
+  bytes on incomplete/invalid data, now identify unavailable key safely.
+- `tests/data-engine.test.mjs`: injected fake network/wait tests for backoff,
+  pagination, primary/secondary rate limits, stopping conditions and retention.
+- `scripts/README.md`: current approved publication and activation evidence.
+- `report.md`: current report and commit-ready summary/description.
 
-A real public GitHub refresh was attempted. Public calendar, language bytes, stars, commits, PRs, and issues were retrieved, but complete contributed-repository coverage was unavailable. The existing fail-closed pipeline rejected that partial refresh and retained the complete **2026-12-08 23:12 PHT** snapshot byte for byte. A follow-up public issues-search request returned GitHub's HTTP 403 secondary rate limit. No partial figures or invented zero values were applied. The animations use the retained validated data and its original visible update timestamp. Details: [live data audit](docs/validation/fluid-metrics-live-data.json).
+Rate-limit behavior follows
+[GitHub REST API rate limits](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api)
+and
+[REST API best practices](https://docs.github.com/en/rest/using-the-rest-api/best-practices-for-using-the-rest-api).
+Do not retry indefinitely or publish partial data.
 
-## Measured asset sizes
+## Verification
 
-| Measure | Bytes |
-| --- | ---: |
-| Previous 12 static cards | 32,346 |
-| New 12 outlined static cards | 791,964 |
-| New 12 animated GIFs | 3,722,261 |
-| Three selected desktop/light GIFs | 899,649 |
-| Three selected mobile/light GIFs | 963,899 |
+- Complete Node test suite: **56 passed, 0 failed**.
+- Local offline asset/readback validation: **42,509 checks, 0 failures**.
+- Verified published artifact after link substitution:
+  **42,607 checks, 0 failures**.
+- Independent reviewer inspected rate-limit, completeness, privacy and
+  fail-closed behaviors; no blocking regression identified.
+- Exact remote output bytes: **41/41** matched the validated artifact.
+- Verified dynamic README URLs: **33/33**.
+- `git diff --check` passed.
 
-The new animation adds download weight; it is not a size reduction. Each GIF remains below 0.5 MB. SVG definitions reuse glyph outlines; GIFs use palette and delta-frame compression. Exact per-file measurements are in [size comparison](docs/validation/fluid-metrics-sizes.json).
+## Preserved / remaining
 
-## Remaining limits
+No generated static assets were replaced on main, no content/style/assets
+outside activity links changed, no main push, feature commit, PR creation or
+merge performed. Output branch alone was created under explicit owner approval.
+All original accuracy, privacy, integrity, theme/mobile/reduced-motion and
+validation rules remain in place. The first automatic publish following
+activation is still pending; the manual verified bootstrap is intentionally
+the latest successful Dec 22 snapshot, not data from either failed run.
 
-This validates GitHub's Markdown API output locally, not the published profile or its Camo behavior. Production uses GIF because hosted animated-SVG playback was not verified. GitHub proxying, browser caching, navigation restoration, lazy loading, and animation preferences may prevent a replay on every reload. No deterministic hosted replay claim, per-visitor cache busting, or new tracking is introduced. Physical mobile devices, Safari, and Firefox were not tested.
-
-The current configuration retains local activity paths. The existing owner-authorized publication and link activation process is still required for scheduled assets to appear through the generated asset branch. No remote activation was performed.
+Owner should commit and merge `feat/activated-profile-assets` to main.
+After merge, the public README loads `profile-assets`; the already-enabled
+six-hour workflow can publish newer complete results without further README
+commits. GitHub image caching may delay their appearance. Confirm a succeeding
+scheduled run and its newer snapshot rather than assuming remote automation
+has succeeded before observed evidence.
