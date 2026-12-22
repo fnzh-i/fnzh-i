@@ -1,0 +1,1275 @@
+{
+  "fps": 30,
+  "duration": 87.16666666666667,
+  "frames": 2615,
+  "activeDays": 178,
+  "total": 1414,
+  "completeAt": 2516,
+  "restoreAt": 2585,
+  "route": [
+    {
+      "date": "2026-02-10",
+      "count": 2,
+      "consumeAt": 34,
+      "total": 2,
+      "cleared": 1
+    },
+    {
+      "date": "2026-03-04",
+      "count": 3,
+      "consumeAt": 48,
+      "total": 5,
+      "cleared": 2
+    },
+    {
+      "date": "2026-03-05",
+      "count": 2,
+      "consumeAt": 62,
+      "total": 7,
+      "cleared": 3
+    },
+    {
+      "date": "2026-03-14",
+      "count": 3,
+      "consumeAt": 76,
+      "total": 10,
+      "cleared": 4
+    },
+    {
+      "date": "2026-03-10",
+      "count": 2,
+      "consumeAt": 90,
+      "total": 12,
+      "cleared": 5
+    },
+    {
+      "date": "2026-03-15",
+      "count": 7,
+      "consumeAt": 104,
+      "total": 19,
+      "cleared": 6
+    },
+    {
+      "date": "2026-03-16",
+      "count": 6,
+      "consumeAt": 118,
+      "total": 25,
+      "cleared": 7
+    },
+    {
+      "date": "2026-03-19",
+      "count": 1,
+      "consumeAt": 132,
+      "total": 26,
+      "cleared": 8
+    },
+    {
+      "date": "2026-03-20",
+      "count": 8,
+      "consumeAt": 146,
+      "total": 34,
+      "cleared": 9
+    },
+    {
+      "date": "2026-03-21",
+      "count": 17,
+      "consumeAt": 160,
+      "total": 51,
+      "cleared": 10
+    },
+    {
+      "date": "2026-03-28",
+      "count": 3,
+      "consumeAt": 174,
+      "total": 54,
+      "cleared": 11
+    },
+    {
+      "date": "2026-03-27",
+      "count": 3,
+      "consumeAt": 188,
+      "total": 57,
+      "cleared": 12
+    },
+    {
+      "date": "2026-03-26",
+      "count": 4,
+      "consumeAt": 202,
+      "total": 61,
+      "cleared": 13
+    },
+    {
+      "date": "2026-03-24",
+      "count": 3,
+      "consumeAt": 216,
+      "total": 64,
+      "cleared": 14
+    },
+    {
+      "date": "2026-03-23",
+      "count": 1,
+      "consumeAt": 230,
+      "total": 65,
+      "cleared": 15
+    },
+    {
+      "date": "2026-03-22",
+      "count": 2,
+      "consumeAt": 244,
+      "total": 67,
+      "cleared": 16
+    },
+    {
+      "date": "2026-03-29",
+      "count": 1,
+      "consumeAt": 258,
+      "total": 68,
+      "cleared": 17
+    },
+    {
+      "date": "2026-04-03",
+      "count": 2,
+      "consumeAt": 272,
+      "total": 70,
+      "cleared": 18
+    },
+    {
+      "date": "2026-04-04",
+      "count": 7,
+      "consumeAt": 286,
+      "total": 77,
+      "cleared": 19
+    },
+    {
+      "date": "2026-04-11",
+      "count": 2,
+      "consumeAt": 300,
+      "total": 79,
+      "cleared": 20
+    },
+    {
+      "date": "2026-04-07",
+      "count": 1,
+      "consumeAt": 314,
+      "total": 80,
+      "cleared": 21
+    },
+    {
+      "date": "2026-04-05",
+      "count": 1,
+      "consumeAt": 328,
+      "total": 81,
+      "cleared": 22
+    },
+    {
+      "date": "2026-04-12",
+      "count": 6,
+      "consumeAt": 342,
+      "total": 87,
+      "cleared": 23
+    },
+    {
+      "date": "2026-04-17",
+      "count": 12,
+      "consumeAt": 356,
+      "total": 99,
+      "cleared": 24
+    },
+    {
+      "date": "2026-04-24",
+      "count": 4,
+      "consumeAt": 370,
+      "total": 103,
+      "cleared": 25
+    },
+    {
+      "date": "2026-04-22",
+      "count": 4,
+      "consumeAt": 384,
+      "total": 107,
+      "cleared": 26
+    },
+    {
+      "date": "2026-04-21",
+      "count": 2,
+      "consumeAt": 398,
+      "total": 109,
+      "cleared": 27
+    },
+    {
+      "date": "2026-04-20",
+      "count": 7,
+      "consumeAt": 412,
+      "total": 116,
+      "cleared": 28
+    },
+    {
+      "date": "2026-04-26",
+      "count": 7,
+      "consumeAt": 426,
+      "total": 123,
+      "cleared": 29
+    },
+    {
+      "date": "2026-04-27",
+      "count": 5,
+      "consumeAt": 440,
+      "total": 128,
+      "cleared": 30
+    },
+    {
+      "date": "2026-04-28",
+      "count": 6,
+      "consumeAt": 454,
+      "total": 134,
+      "cleared": 31
+    },
+    {
+      "date": "2026-04-29",
+      "count": 3,
+      "consumeAt": 468,
+      "total": 137,
+      "cleared": 32
+    },
+    {
+      "date": "2026-04-30",
+      "count": 11,
+      "consumeAt": 482,
+      "total": 148,
+      "cleared": 33
+    },
+    {
+      "date": "2026-05-02",
+      "count": 1,
+      "consumeAt": 496,
+      "total": 149,
+      "cleared": 34
+    },
+    {
+      "date": "2026-05-09",
+      "count": 2,
+      "consumeAt": 510,
+      "total": 151,
+      "cleared": 35
+    },
+    {
+      "date": "2026-05-06",
+      "count": 7,
+      "consumeAt": 524,
+      "total": 158,
+      "cleared": 36
+    },
+    {
+      "date": "2026-05-04",
+      "count": 16,
+      "consumeAt": 538,
+      "total": 174,
+      "cleared": 37
+    },
+    {
+      "date": "2026-05-10",
+      "count": 2,
+      "consumeAt": 552,
+      "total": 176,
+      "cleared": 38
+    },
+    {
+      "date": "2026-05-11",
+      "count": 1,
+      "consumeAt": 566,
+      "total": 177,
+      "cleared": 39
+    },
+    {
+      "date": "2026-05-12",
+      "count": 2,
+      "consumeAt": 580,
+      "total": 179,
+      "cleared": 40
+    },
+    {
+      "date": "2026-05-13",
+      "count": 1,
+      "consumeAt": 594,
+      "total": 180,
+      "cleared": 41
+    },
+    {
+      "date": "2026-05-14",
+      "count": 3,
+      "consumeAt": 608,
+      "total": 183,
+      "cleared": 42
+    },
+    {
+      "date": "2026-05-15",
+      "count": 1,
+      "consumeAt": 622,
+      "total": 184,
+      "cleared": 43
+    },
+    {
+      "date": "2026-05-16",
+      "count": 10,
+      "consumeAt": 636,
+      "total": 194,
+      "cleared": 44
+    },
+    {
+      "date": "2026-05-23",
+      "count": 2,
+      "consumeAt": 650,
+      "total": 196,
+      "cleared": 45
+    },
+    {
+      "date": "2026-05-22",
+      "count": 1,
+      "consumeAt": 664,
+      "total": 197,
+      "cleared": 46
+    },
+    {
+      "date": "2026-05-21",
+      "count": 1,
+      "consumeAt": 678,
+      "total": 198,
+      "cleared": 47
+    },
+    {
+      "date": "2026-05-20",
+      "count": 4,
+      "consumeAt": 692,
+      "total": 202,
+      "cleared": 48
+    },
+    {
+      "date": "2026-05-19",
+      "count": 1,
+      "consumeAt": 706,
+      "total": 203,
+      "cleared": 49
+    },
+    {
+      "date": "2026-05-17",
+      "count": 2,
+      "consumeAt": 720,
+      "total": 205,
+      "cleared": 50
+    },
+    {
+      "date": "2026-06-05",
+      "count": 1,
+      "consumeAt": 734,
+      "total": 206,
+      "cleared": 51
+    },
+    {
+      "date": "2026-06-16",
+      "count": 1,
+      "consumeAt": 748,
+      "total": 207,
+      "cleared": 52
+    },
+    {
+      "date": "2026-06-23",
+      "count": 3,
+      "consumeAt": 762,
+      "total": 210,
+      "cleared": 53
+    },
+    {
+      "date": "2026-06-25",
+      "count": 1,
+      "consumeAt": 776,
+      "total": 211,
+      "cleared": 54
+    },
+    {
+      "date": "2026-06-26",
+      "count": 2,
+      "consumeAt": 790,
+      "total": 213,
+      "cleared": 55
+    },
+    {
+      "date": "2026-07-02",
+      "count": 2,
+      "consumeAt": 804,
+      "total": 215,
+      "cleared": 56
+    },
+    {
+      "date": "2026-07-05",
+      "count": 18,
+      "consumeAt": 818,
+      "total": 233,
+      "cleared": 57
+    },
+    {
+      "date": "2026-07-06",
+      "count": 2,
+      "consumeAt": 832,
+      "total": 235,
+      "cleared": 58
+    },
+    {
+      "date": "2026-07-08",
+      "count": 1,
+      "consumeAt": 846,
+      "total": 236,
+      "cleared": 59
+    },
+    {
+      "date": "2026-07-16",
+      "count": 1,
+      "consumeAt": 860,
+      "total": 237,
+      "cleared": 60
+    },
+    {
+      "date": "2026-07-21",
+      "count": 1,
+      "consumeAt": 874,
+      "total": 238,
+      "cleared": 61
+    },
+    {
+      "date": "2026-07-24",
+      "count": 16,
+      "consumeAt": 888,
+      "total": 254,
+      "cleared": 62
+    },
+    {
+      "date": "2026-08-01",
+      "count": 3,
+      "consumeAt": 902,
+      "total": 257,
+      "cleared": 63
+    },
+    {
+      "date": "2026-07-31",
+      "count": 39,
+      "consumeAt": 916,
+      "total": 296,
+      "cleared": 64
+    },
+    {
+      "date": "2026-07-30",
+      "count": 20,
+      "consumeAt": 930,
+      "total": 316,
+      "cleared": 65
+    },
+    {
+      "date": "2026-07-27",
+      "count": 1,
+      "consumeAt": 944,
+      "total": 317,
+      "cleared": 66
+    },
+    {
+      "date": "2026-08-13",
+      "count": 4,
+      "consumeAt": 958,
+      "total": 321,
+      "cleared": 67
+    },
+    {
+      "date": "2026-08-16",
+      "count": 3,
+      "consumeAt": 972,
+      "total": 324,
+      "cleared": 68
+    },
+    {
+      "date": "2026-08-17",
+      "count": 7,
+      "consumeAt": 986,
+      "total": 331,
+      "cleared": 69
+    },
+    {
+      "date": "2026-08-18",
+      "count": 3,
+      "consumeAt": 1000,
+      "total": 334,
+      "cleared": 70
+    },
+    {
+      "date": "2026-08-19",
+      "count": 1,
+      "consumeAt": 1014,
+      "total": 335,
+      "cleared": 71
+    },
+    {
+      "date": "2026-08-20",
+      "count": 1,
+      "consumeAt": 1028,
+      "total": 336,
+      "cleared": 72
+    },
+    {
+      "date": "2026-08-21",
+      "count": 2,
+      "consumeAt": 1042,
+      "total": 338,
+      "cleared": 73
+    },
+    {
+      "date": "2026-08-22",
+      "count": 4,
+      "consumeAt": 1056,
+      "total": 342,
+      "cleared": 74
+    },
+    {
+      "date": "2026-08-29",
+      "count": 13,
+      "consumeAt": 1070,
+      "total": 355,
+      "cleared": 75
+    },
+    {
+      "date": "2026-08-28",
+      "count": 1,
+      "consumeAt": 1084,
+      "total": 356,
+      "cleared": 76
+    },
+    {
+      "date": "2026-08-26",
+      "count": 1,
+      "consumeAt": 1098,
+      "total": 357,
+      "cleared": 77
+    },
+    {
+      "date": "2026-08-25",
+      "count": 2,
+      "consumeAt": 1112,
+      "total": 359,
+      "cleared": 78
+    },
+    {
+      "date": "2026-08-24",
+      "count": 3,
+      "consumeAt": 1126,
+      "total": 362,
+      "cleared": 79
+    },
+    {
+      "date": "2026-08-23",
+      "count": 6,
+      "consumeAt": 1140,
+      "total": 368,
+      "cleared": 80
+    },
+    {
+      "date": "2026-08-30",
+      "count": 4,
+      "consumeAt": 1154,
+      "total": 372,
+      "cleared": 81
+    },
+    {
+      "date": "2026-09-01",
+      "count": 8,
+      "consumeAt": 1168,
+      "total": 380,
+      "cleared": 82
+    },
+    {
+      "date": "2026-09-02",
+      "count": 3,
+      "consumeAt": 1182,
+      "total": 383,
+      "cleared": 83
+    },
+    {
+      "date": "2026-09-03",
+      "count": 4,
+      "consumeAt": 1196,
+      "total": 387,
+      "cleared": 84
+    },
+    {
+      "date": "2026-09-05",
+      "count": 6,
+      "consumeAt": 1210,
+      "total": 393,
+      "cleared": 85
+    },
+    {
+      "date": "2026-09-11",
+      "count": 4,
+      "consumeAt": 1224,
+      "total": 397,
+      "cleared": 86
+    },
+    {
+      "date": "2026-09-09",
+      "count": 4,
+      "consumeAt": 1238,
+      "total": 401,
+      "cleared": 87
+    },
+    {
+      "date": "2026-09-08",
+      "count": 2,
+      "consumeAt": 1252,
+      "total": 403,
+      "cleared": 88
+    },
+    {
+      "date": "2026-09-07",
+      "count": 7,
+      "consumeAt": 1266,
+      "total": 410,
+      "cleared": 89
+    },
+    {
+      "date": "2026-09-06",
+      "count": 15,
+      "consumeAt": 1280,
+      "total": 425,
+      "cleared": 90
+    },
+    {
+      "date": "2026-09-14",
+      "count": 8,
+      "consumeAt": 1294,
+      "total": 433,
+      "cleared": 91
+    },
+    {
+      "date": "2026-09-15",
+      "count": 5,
+      "consumeAt": 1308,
+      "total": 438,
+      "cleared": 92
+    },
+    {
+      "date": "2026-09-16",
+      "count": 1,
+      "consumeAt": 1322,
+      "total": 439,
+      "cleared": 93
+    },
+    {
+      "date": "2026-09-17",
+      "count": 16,
+      "consumeAt": 1336,
+      "total": 455,
+      "cleared": 94
+    },
+    {
+      "date": "2026-09-19",
+      "count": 1,
+      "consumeAt": 1350,
+      "total": 456,
+      "cleared": 95
+    },
+    {
+      "date": "2026-09-26",
+      "count": 3,
+      "consumeAt": 1364,
+      "total": 459,
+      "cleared": 96
+    },
+    {
+      "date": "2026-09-24",
+      "count": 8,
+      "consumeAt": 1378,
+      "total": 467,
+      "cleared": 97
+    },
+    {
+      "date": "2026-09-23",
+      "count": 11,
+      "consumeAt": 1392,
+      "total": 478,
+      "cleared": 98
+    },
+    {
+      "date": "2026-09-22",
+      "count": 28,
+      "consumeAt": 1406,
+      "total": 506,
+      "cleared": 99
+    },
+    {
+      "date": "2026-09-21",
+      "count": 3,
+      "consumeAt": 1420,
+      "total": 509,
+      "cleared": 100
+    },
+    {
+      "date": "2026-09-20",
+      "count": 10,
+      "consumeAt": 1434,
+      "total": 519,
+      "cleared": 101
+    },
+    {
+      "date": "2026-09-28",
+      "count": 11,
+      "consumeAt": 1448,
+      "total": 530,
+      "cleared": 102
+    },
+    {
+      "date": "2026-09-29",
+      "count": 25,
+      "consumeAt": 1462,
+      "total": 555,
+      "cleared": 103
+    },
+    {
+      "date": "2026-09-30",
+      "count": 3,
+      "consumeAt": 1476,
+      "total": 558,
+      "cleared": 104
+    },
+    {
+      "date": "2026-10-02",
+      "count": 2,
+      "consumeAt": 1490,
+      "total": 560,
+      "cleared": 105
+    },
+    {
+      "date": "2026-10-03",
+      "count": 1,
+      "consumeAt": 1504,
+      "total": 561,
+      "cleared": 106
+    },
+    {
+      "date": "2026-10-06",
+      "count": 1,
+      "consumeAt": 1518,
+      "total": 562,
+      "cleared": 107
+    },
+    {
+      "date": "2026-10-04",
+      "count": 40,
+      "consumeAt": 1532,
+      "total": 602,
+      "cleared": 108
+    },
+    {
+      "date": "2026-10-12",
+      "count": 3,
+      "consumeAt": 1546,
+      "total": 605,
+      "cleared": 109
+    },
+    {
+      "date": "2026-10-14",
+      "count": 2,
+      "consumeAt": 1560,
+      "total": 607,
+      "cleared": 110
+    },
+    {
+      "date": "2026-10-15",
+      "count": 5,
+      "consumeAt": 1574,
+      "total": 612,
+      "cleared": 111
+    },
+    {
+      "date": "2026-10-16",
+      "count": 2,
+      "consumeAt": 1588,
+      "total": 614,
+      "cleared": 112
+    },
+    {
+      "date": "2026-10-17",
+      "count": 8,
+      "consumeAt": 1602,
+      "total": 622,
+      "cleared": 113
+    },
+    {
+      "date": "2026-10-24",
+      "count": 24,
+      "consumeAt": 1616,
+      "total": 646,
+      "cleared": 114
+    },
+    {
+      "date": "2026-10-23",
+      "count": 27,
+      "consumeAt": 1630,
+      "total": 673,
+      "cleared": 115
+    },
+    {
+      "date": "2026-10-22",
+      "count": 16,
+      "consumeAt": 1644,
+      "total": 689,
+      "cleared": 116
+    },
+    {
+      "date": "2026-10-21",
+      "count": 8,
+      "consumeAt": 1658,
+      "total": 697,
+      "cleared": 117
+    },
+    {
+      "date": "2026-10-20",
+      "count": 28,
+      "consumeAt": 1672,
+      "total": 725,
+      "cleared": 118
+    },
+    {
+      "date": "2026-10-19",
+      "count": 16,
+      "consumeAt": 1686,
+      "total": 741,
+      "cleared": 119
+    },
+    {
+      "date": "2026-10-18",
+      "count": 36,
+      "consumeAt": 1700,
+      "total": 777,
+      "cleared": 120
+    },
+    {
+      "date": "2026-10-25",
+      "count": 13,
+      "consumeAt": 1714,
+      "total": 790,
+      "cleared": 121
+    },
+    {
+      "date": "2026-10-26",
+      "count": 20,
+      "consumeAt": 1728,
+      "total": 810,
+      "cleared": 122
+    },
+    {
+      "date": "2026-10-27",
+      "count": 12,
+      "consumeAt": 1742,
+      "total": 822,
+      "cleared": 123
+    },
+    {
+      "date": "2026-10-28",
+      "count": 7,
+      "consumeAt": 1756,
+      "total": 829,
+      "cleared": 124
+    },
+    {
+      "date": "2026-10-29",
+      "count": 16,
+      "consumeAt": 1770,
+      "total": 845,
+      "cleared": 125
+    },
+    {
+      "date": "2026-10-30",
+      "count": 23,
+      "consumeAt": 1784,
+      "total": 868,
+      "cleared": 126
+    },
+    {
+      "date": "2026-10-31",
+      "count": 3,
+      "consumeAt": 1798,
+      "total": 871,
+      "cleared": 127
+    },
+    {
+      "date": "2026-11-07",
+      "count": 8,
+      "consumeAt": 1812,
+      "total": 879,
+      "cleared": 128
+    },
+    {
+      "date": "2026-11-06",
+      "count": 5,
+      "consumeAt": 1826,
+      "total": 884,
+      "cleared": 129
+    },
+    {
+      "date": "2026-11-05",
+      "count": 3,
+      "consumeAt": 1840,
+      "total": 887,
+      "cleared": 130
+    },
+    {
+      "date": "2026-11-04",
+      "count": 5,
+      "consumeAt": 1854,
+      "total": 892,
+      "cleared": 131
+    },
+    {
+      "date": "2026-11-03",
+      "count": 8,
+      "consumeAt": 1868,
+      "total": 900,
+      "cleared": 132
+    },
+    {
+      "date": "2026-11-02",
+      "count": 8,
+      "consumeAt": 1882,
+      "total": 908,
+      "cleared": 133
+    },
+    {
+      "date": "2026-11-01",
+      "count": 2,
+      "consumeAt": 1896,
+      "total": 910,
+      "cleared": 134
+    },
+    {
+      "date": "2026-11-08",
+      "count": 7,
+      "consumeAt": 1910,
+      "total": 917,
+      "cleared": 135
+    },
+    {
+      "date": "2026-11-09",
+      "count": 10,
+      "consumeAt": 1924,
+      "total": 927,
+      "cleared": 136
+    },
+    {
+      "date": "2026-11-10",
+      "count": 11,
+      "consumeAt": 1938,
+      "total": 938,
+      "cleared": 137
+    },
+    {
+      "date": "2026-11-11",
+      "count": 4,
+      "consumeAt": 1952,
+      "total": 942,
+      "cleared": 138
+    },
+    {
+      "date": "2026-11-12",
+      "count": 3,
+      "consumeAt": 1966,
+      "total": 945,
+      "cleared": 139
+    },
+    {
+      "date": "2026-11-13",
+      "count": 5,
+      "consumeAt": 1980,
+      "total": 950,
+      "cleared": 140
+    },
+    {
+      "date": "2026-11-14",
+      "count": 4,
+      "consumeAt": 1994,
+      "total": 954,
+      "cleared": 141
+    },
+    {
+      "date": "2026-11-21",
+      "count": 4,
+      "consumeAt": 2008,
+      "total": 958,
+      "cleared": 142
+    },
+    {
+      "date": "2026-11-20",
+      "count": 10,
+      "consumeAt": 2022,
+      "total": 968,
+      "cleared": 143
+    },
+    {
+      "date": "2026-11-19",
+      "count": 9,
+      "consumeAt": 2036,
+      "total": 977,
+      "cleared": 144
+    },
+    {
+      "date": "2026-11-18",
+      "count": 6,
+      "consumeAt": 2050,
+      "total": 983,
+      "cleared": 145
+    },
+    {
+      "date": "2026-11-17",
+      "count": 6,
+      "consumeAt": 2064,
+      "total": 989,
+      "cleared": 146
+    },
+    {
+      "date": "2026-11-16",
+      "count": 8,
+      "consumeAt": 2078,
+      "total": 997,
+      "cleared": 147
+    },
+    {
+      "date": "2026-11-15",
+      "count": 7,
+      "consumeAt": 2092,
+      "total": 1004,
+      "cleared": 148
+    },
+    {
+      "date": "2026-11-22",
+      "count": 3,
+      "consumeAt": 2106,
+      "total": 1007,
+      "cleared": 149
+    },
+    {
+      "date": "2026-11-23",
+      "count": 12,
+      "consumeAt": 2120,
+      "total": 1019,
+      "cleared": 150
+    },
+    {
+      "date": "2026-11-24",
+      "count": 7,
+      "consumeAt": 2134,
+      "total": 1026,
+      "cleared": 151
+    },
+    {
+      "date": "2026-11-25",
+      "count": 3,
+      "consumeAt": 2148,
+      "total": 1029,
+      "cleared": 152
+    },
+    {
+      "date": "2026-11-26",
+      "count": 4,
+      "consumeAt": 2162,
+      "total": 1033,
+      "cleared": 153
+    },
+    {
+      "date": "2026-11-27",
+      "count": 5,
+      "consumeAt": 2176,
+      "total": 1038,
+      "cleared": 154
+    },
+    {
+      "date": "2026-12-05",
+      "count": 3,
+      "consumeAt": 2190,
+      "total": 1041,
+      "cleared": 155
+    },
+    {
+      "date": "2026-12-04",
+      "count": 2,
+      "consumeAt": 2204,
+      "total": 1043,
+      "cleared": 156
+    },
+    {
+      "date": "2026-12-03",
+      "count": 2,
+      "consumeAt": 2218,
+      "total": 1045,
+      "cleared": 157
+    },
+    {
+      "date": "2026-12-02",
+      "count": 2,
+      "consumeAt": 2232,
+      "total": 1047,
+      "cleared": 158
+    },
+    {
+      "date": "2026-12-01",
+      "count": 4,
+      "consumeAt": 2246,
+      "total": 1051,
+      "cleared": 159
+    },
+    {
+      "date": "2026-11-30",
+      "count": 3,
+      "consumeAt": 2260,
+      "total": 1054,
+      "cleared": 160
+    },
+    {
+      "date": "2026-11-29",
+      "count": 1,
+      "consumeAt": 2274,
+      "total": 1055,
+      "cleared": 161
+    },
+    {
+      "date": "2026-12-06",
+      "count": 57,
+      "consumeAt": 2288,
+      "total": 1112,
+      "cleared": 162
+    },
+    {
+      "date": "2026-12-07",
+      "count": 39,
+      "consumeAt": 2302,
+      "total": 1151,
+      "cleared": 163
+    },
+    {
+      "date": "2026-12-08",
+      "count": 31,
+      "consumeAt": 2316,
+      "total": 1182,
+      "cleared": 164
+    },
+    {
+      "date": "2026-12-09",
+      "count": 8,
+      "consumeAt": 2330,
+      "total": 1190,
+      "cleared": 165
+    },
+    {
+      "date": "2026-12-10",
+      "count": 17,
+      "consumeAt": 2344,
+      "total": 1207,
+      "cleared": 166
+    },
+    {
+      "date": "2026-12-11",
+      "count": 8,
+      "consumeAt": 2358,
+      "total": 1215,
+      "cleared": 167
+    },
+    {
+      "date": "2026-12-12",
+      "count": 64,
+      "consumeAt": 2372,
+      "total": 1279,
+      "cleared": 168
+    },
+    {
+      "date": "2026-12-19",
+      "count": 4,
+      "consumeAt": 2386,
+      "total": 1283,
+      "cleared": 169
+    },
+    {
+      "date": "2026-12-18",
+      "count": 2,
+      "consumeAt": 2400,
+      "total": 1285,
+      "cleared": 170
+    },
+    {
+      "date": "2026-12-17",
+      "count": 2,
+      "consumeAt": 2414,
+      "total": 1287,
+      "cleared": 171
+    },
+    {
+      "date": "2026-12-16",
+      "count": 2,
+      "consumeAt": 2428,
+      "total": 1289,
+      "cleared": 172
+    },
+    {
+      "date": "2026-12-15",
+      "count": 22,
+      "consumeAt": 2442,
+      "total": 1311,
+      "cleared": 173
+    },
+    {
+      "date": "2026-12-14",
+      "count": 17,
+      "consumeAt": 2456,
+      "total": 1328,
+      "cleared": 174
+    },
+    {
+      "date": "2026-12-13",
+      "count": 25,
+      "consumeAt": 2470,
+      "total": 1353,
+      "cleared": 175
+    },
+    {
+      "date": "2026-12-20",
+      "count": 12,
+      "consumeAt": 2484,
+      "total": 1365,
+      "cleared": 176
+    },
+    {
+      "date": "2026-12-21",
+      "count": 8,
+      "consumeAt": 2498,
+      "total": 1373,
+      "cleared": 177
+    },
+    {
+      "date": "2026-12-22",
+      "count": 41,
+      "consumeAt": 2512,
+      "total": 1414,
+      "cleared": 178
+    }
+  ],
+  "milestones": [
+    {
+      "fraction": 0.25,
+      "event": 74
+    },
+    {
+      "fraction": 0.5,
+      "event": 117
+    },
+    {
+      "fraction": 0.75,
+      "event": 161
+    },
+    {
+      "fraction": 1,
+      "event": 177
+    }
+  ]
+}
