@@ -81,7 +81,22 @@ A separate publication job is **disabled unless the owner explicitly authorizes 
 
 After explicit authorization and a successful first publication, run `node scripts/activate-asset-links.mjs` to verify every generated URL and create a reviewable README draft. `--write` applies those links locally and persists the verified base in `profile.config.json` for normal PR review. README regeneration reads that configuration, so it cannot silently revert activated links. This one-time link activation makes future scheduled updates visible without manual README changes. Until then, the actual README uses existing relative assets; no nonexistent output URLs are embedded.
 
-No remote publication, workflow dispatch, repository-variable change, or link activation was performed in this refinement. The read-only audit found the default-branch workflow active, but no profile-assets branch and no available publication flag (HTTP 404). The observed recent run was successful PR validation; live profile publication has not been verified. See docs/publication-audit.json. Once the owner authorizes activation, the workflow and output URLs must be tested remotely. GitHub image caching may delay visible updates.
+**Activation, December 23, 2026 (PHT):** The owner authorized enabling
+`PROFILE_ASSET_PUBLICATION=enabled`. Two manual generation attempts
+failed closed on an unavailable previously valid public statistic; the old
+main snapshot remained intact. The latest successful scheduled run
+[51075689838](https://github.com/fnzh-i/fnzh-i/actions/runs/51075689838)
+was downloaded and validated (complete Dec 22 snapshot, 41 files, 42,609
+checks). Its exact output bytes were published as the initial
+`profile-assets` commit ([fe1e5b1](https://github.com/fnzh-i/fnzh-i/commit/fe1e5b1d67ae51f74f1f977a7c20451c3d7ab456)).
+All 33 unique activity links were HEAD-verified before applying the README
+and persistent configuration in the reviewed feature branch. Main was not
+pushed; the links and rate-limit retry improvements take effect after the
+owner merges the feature. The six-hour workflow is enabled; its next successful
+automatic publication is not yet verified. A genuine exhausted limit or
+incomplete value still preserves the last complete output. GitHub image caching
+may delay rendering updates. The pre-activation historical audit remains in
+docs/publication-audit.json.
 
 ## Profile views
 
