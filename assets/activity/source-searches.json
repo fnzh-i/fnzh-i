@@ -1,12 +1,12 @@
 {
   "totalCommits": {
     "query": "author:fnzh-i is:public",
-    "total_count": 742,
+    "total_count": 765,
     "incomplete_results": false
   },
   "totalPullRequests": {
     "query": "author:fnzh-i is:pr is:public",
-    "total_count": 153,
+    "total_count": 158,
     "incomplete_results": false
   },
   "totalIssues": {
@@ -18,8 +18,8 @@
     "from": "2025-12-23",
     "to": "2026-12-22",
     "definition": "Distinct public repositories with indexed authored commits or authored issues/PRs opened in this 365-day period; excludes reviews and discussions.",
-    "commitMatches": 584,
-    "issueAndPrMatches": 153,
+    "commitMatches": 607,
+    "issueAndPrMatches": 158,
     "repositories": [
       "ItzEvhyx/Thocci",
       "dyeyyyccc/dolphub",
