@@ -1,11 +1,11 @@
 {
   "fps": 30,
-  "duration": 87.16666666666667,
-  "frames": 2615,
-  "activeDays": 178,
-  "total": 1422,
-  "completeAt": 2516,
-  "restoreAt": 2585,
+  "duration": 87.63333333333334,
+  "frames": 2629,
+  "activeDays": 179,
+  "total": 1469,
+  "completeAt": 2530,
+  "restoreAt": 2599,
   "route": [
     {
       "date": "2026-02-10",
@@ -1178,90 +1178,97 @@
     },
     {
       "date": "2026-12-12",
-      "count": 64,
+      "count": 65,
       "consumeAt": 2372,
-      "total": 1279,
+      "total": 1280,
       "cleared": 168
     },
     {
       "date": "2026-12-19",
       "count": 4,
       "consumeAt": 2386,
-      "total": 1283,
+      "total": 1284,
       "cleared": 169
     },
     {
       "date": "2026-12-18",
       "count": 2,
       "consumeAt": 2400,
-      "total": 1285,
+      "total": 1286,
       "cleared": 170
     },
     {
       "date": "2026-12-17",
       "count": 2,
       "consumeAt": 2414,
-      "total": 1287,
+      "total": 1288,
       "cleared": 171
     },
     {
       "date": "2026-12-16",
       "count": 2,
       "consumeAt": 2428,
-      "total": 1289,
+      "total": 1290,
       "cleared": 172
     },
     {
       "date": "2026-12-15",
       "count": 22,
       "consumeAt": 2442,
-      "total": 1311,
+      "total": 1312,
       "cleared": 173
     },
     {
       "date": "2026-12-14",
       "count": 17,
       "consumeAt": 2456,
-      "total": 1328,
+      "total": 1329,
       "cleared": 174
     },
     {
       "date": "2026-12-13",
       "count": 25,
       "consumeAt": 2470,
-      "total": 1353,
+      "total": 1354,
       "cleared": 175
     },
     {
       "date": "2026-12-20",
       "count": 12,
       "consumeAt": 2484,
-      "total": 1365,
+      "total": 1366,
       "cleared": 176
     },
     {
       "date": "2026-12-21",
       "count": 8,
       "consumeAt": 2498,
-      "total": 1373,
+      "total": 1374,
       "cleared": 177
     },
     {
       "date": "2026-12-22",
       "count": 49,
       "consumeAt": 2512,
-      "total": 1422,
+      "total": 1423,
       "cleared": 178
+    },
+    {
+      "date": "2026-12-23",
+      "count": 46,
+      "consumeAt": 2526,
+      "total": 1469,
+      "cleared": 179
     }
   ],
   "milestones": [
     {
       "fraction": 0.25,
-      "event": 75
+      "event": 79
     },
     {
       "fraction": 0.5,
-      "event": 117
+      "event": 118
     },
     {
       "fraction": 0.75,
@@ -1269,7 +1276,7 @@
     },
     {
       "fraction": 1,
-      "event": 177
+      "event": 178
     }
   ]
 }

@@ -49,14 +49,14 @@
     "SCSS": 290
   },
   "fnzh-i/Notchako-Extensions": {
-    "Swift": 1122694,
+    "Swift": 1131473,
     "Shell": 37218,
     "Python": 21872
   },
   "fnzh-i/Notchako-Unbothered-Notch": {
-    "Swift": 774324,
-    "Python": 35615,
-    "Shell": 29149
+    "Swift": 832464,
+    "Python": 63918,
+    "Shell": 45636
   },
   "fnzh-i/Notedbro": {
     "Python": 370480
@@ -65,10 +65,10 @@
     "Python": 282794
   },
   "fnzh-i/PersonalPortfolio": {
-    "TypeScript": 673146,
-    "CSS": 66904,
+    "TypeScript": 846976,
+    "CSS": 89262,
     "JavaScript": 25063,
-    "HTML": 4687,
+    "HTML": 4791,
     "Python": 3842,
     "Swift": 2466
   },
