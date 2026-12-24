@@ -1,11 +1,11 @@
 {
   "fps": 30,
-  "duration": 87.63333333333334,
-  "frames": 2629,
-  "activeDays": 179,
-  "total": 1470,
-  "completeAt": 2530,
-  "restoreAt": 2599,
+  "duration": 88.1,
+  "frames": 2643,
+  "activeDays": 180,
+  "total": 1471,
+  "completeAt": 2544,
+  "restoreAt": 2613,
   "route": [
     {
       "date": "2026-02-10",
@@ -1259,6 +1259,13 @@
       "consumeAt": 2526,
       "total": 1470,
       "cleared": 179
+    },
+    {
+      "date": "2026-12-24",
+      "count": 1,
+      "consumeAt": 2540,
+      "total": 1471,
+      "cleared": 180
     }
   ],
   "milestones": [
@@ -1276,7 +1283,7 @@
     },
     {
       "fraction": 1,
-      "event": 178
+      "event": 179
     }
   ]
 }
