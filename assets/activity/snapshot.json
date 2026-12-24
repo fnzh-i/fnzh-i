@@ -1846,7 +1846,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 1,
+      "count": 2,
       "level": 1
     }
   ],
@@ -1953,12 +1953,12 @@
       "startDate": "2026-10-14",
       "endDate": "2026-11-27"
     },
-    "total": 1471,
+    "total": 1472,
     "coverage": {
       "from": "2025-12-21",
       "to": "2026-12-24"
     }
   },
-  "fetchedAt": "2026-12-24T06:01:17.694Z",
-  "dataHash": "dfc93f5ba7ebff2c33cef76a24d22572fbbd303916a09a47c3f02be59105611a"
+  "fetchedAt": "2026-12-24T22:52:19.435Z",
+  "dataHash": "781729dddd80e3ca7c1c2c77f428f45bab29d90f534614b11228aae9038d8e6a"
 }

@@ -3,7 +3,7 @@
   "duration": 88.1,
   "frames": 2643,
   "activeDays": 180,
-  "total": 1471,
+  "total": 1472,
   "completeAt": 2544,
   "restoreAt": 2613,
   "route": [
@@ -1262,9 +1262,9 @@
     },
     {
       "date": "2026-12-24",
-      "count": 1,
+      "count": 2,
       "consumeAt": 2540,
-      "total": 1471,
+      "total": 1472,
       "cleared": 180
     }
   ],
