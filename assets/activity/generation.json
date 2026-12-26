@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "fingerprint": "a7e34f8c2cbd1a455a92f1649ec9c94726a513518c4ffbebf978a43dbe5cb704",
+  "fingerprint": "9ec6416946f8a90d061e966d6712c1fd5853484fd6741c6ddf1c72ba5ef33aa6",
   "outputs": {
-    "bit-explorer-light.gif": "8cf16e13a8c2b7bad54902569ec3e0cb150615484aa7dbc0f68062ae1e64b7e5",
-    "bit-explorer-dark.gif": "3557cf182a8892eebbe6fa07d7f71f6f6bd6e2c029d98f090eef038f6b3c80f1",
-    "bit-explorer-mobile-light.gif": "98f86159cc1e76a2bb9ba276116bb764103947b2bae0075d6acd770573dbce53",
-    "bit-explorer-mobile-dark.gif": "eaa918086b88a40eb982e69d728df28a923ccaf503183a136fbd58272fe0586e",
-    "consumption.json": "a16564392bb109c3976734b6336aefba8e968e0b07da0a8f29a11d8c9da065a8",
-    "animation-audit.json": "0c8cac332d0802d378059e016fa3436448de131ec77c7d3468c08eda0d02191b"
+    "bit-explorer-light.gif": "80886f9d66af0e53a6e50f65bd6bad83591ad2c6c01eee5d50f356e35481a247",
+    "bit-explorer-dark.gif": "3c4914ce3a3d338cea40b920f2e29c1771f4767ccf6231f7e12b6be2376ed905",
+    "bit-explorer-mobile-light.gif": "acf6b018d45b4e10f55017cb92947c3152aae13b5e70fc0410468a5fe8cc3ae7",
+    "bit-explorer-mobile-dark.gif": "91b5f03bc2dea4064c20609faa655d018eeb1f102ec5b3f22de3cb0cd8e33fb2",
+    "consumption.json": "b52d2b2909b237a7754ced6e36bafcaacebc0821bd81f2258556ee11ad7fa00e",
+    "animation-audit.json": "d97e8274e8ebf3bc909fc595785671f1ac016aa3f675c936270c7cbbecc60347"
   }
 }
