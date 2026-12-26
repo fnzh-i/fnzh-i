@@ -15,8 +15,8 @@
     "incomplete_results": false
   },
   "lastYear": {
-    "from": "2025-12-26",
-    "to": "2026-12-25",
+    "from": "2025-12-27",
+    "to": "2026-12-26",
     "definition": "Distinct public repositories with indexed authored commits or authored issues/PRs opened in this 365-day period; excludes reviews and discussions.",
     "commitMatches": 629,
     "issueAndPrMatches": 163,
