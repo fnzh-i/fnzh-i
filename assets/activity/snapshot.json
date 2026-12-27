@@ -1826,8 +1826,8 @@
     },
     {
       "date": "2026-12-27",
-      "count": 35,
-      "level": 3
+      "count": 51,
+      "level": 4
     }
   ],
   "repositories": {
@@ -1933,12 +1933,12 @@
       "startDate": "2026-10-14",
       "endDate": "2026-11-27"
     },
-    "total": 1566,
+    "total": 1582,
     "coverage": {
       "from": "2025-12-28",
       "to": "2026-12-27"
     }
   },
-  "fetchedAt": "2026-12-27T05:42:07.318Z",
-  "dataHash": "6b813d7a854c2da53eeaa7bd0c5688388409c17e050586b4777cf3a8a803b6c9"
+  "fetchedAt": "2026-12-27T13:14:50.148Z",
+  "dataHash": "b4d9ef383cd5a9624f94e14be383ab5d209fe18eb7e371d0987007a78b851567"
 }
