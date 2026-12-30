@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "font": "Nunito Black 900 / SIL OFL 1.1",
-  "snapshotHash": "7aacb4d2f59dd133a86df6b76ea7c10060faa778a4bc4cb7371ff786a21fba8b",
-  "fingerprint": "3225673133046111b8eeb321b9149251d6398cf8ababeba07f9b81d7d1a6efc0",
+  "snapshotHash": "296a0484c43c5fa10c21f11184bb432c71a538a1e89491dabeaf437002a6ae8f",
+  "fingerprint": "a4b847093b9c25f42a7e7e842cfa668e7036aacfa0e9f34ced6039093b7d62c5",
   "config": {
     "initialDelayMs": 150,
     "fps": 30,
@@ -26,8 +26,8 @@
       "entranceMs": 2500,
       "samplingFps": 30,
       "loop": false,
-      "bytes": 257709,
-      "sha256": "09c322bff0cfe715099fbd3bde5b226c57168e3555ad8d36dcd3f5705d2dfc5e"
+      "bytes": 258073,
+      "sha256": "fc1f42c4eaf0becf2ee5e27c8630a33129b659eb278f22d416fc1aeeb10f6103"
     },
     {
       "name": "streak-animated-dark.gif",
@@ -38,8 +38,8 @@
       "entranceMs": 2500,
       "samplingFps": 30,
       "loop": false,
-      "bytes": 253220,
-      "sha256": "253529e206d40073438040d7af21b1a8d37c2d1996459e894a73f84ea40cf8f1"
+      "bytes": 253151,
+      "sha256": "9b4912379cbe1b52bbe5998d85587a857547ff9d42c1c16b147d68ff40b077d4"
     },
     {
       "name": "streak-animated-mobile-light.gif",
@@ -50,8 +50,8 @@
       "entranceMs": 2500,
       "samplingFps": 30,
       "loop": false,
-      "bytes": 468366,
-      "sha256": "37165d7e2d22f887e9174c7ca14d80b52919cd23eef3b51ed87388f70ec1db8b"
+      "bytes": 469891,
+      "sha256": "31404f84e99ce4c501728e2d8bc236db7a83ed68a634a3d736ebe74e7e989c05"
     },
     {
       "name": "streak-animated-mobile-dark.gif",
@@ -62,8 +62,8 @@
       "entranceMs": 2500,
       "samplingFps": 30,
       "loop": false,
-      "bytes": 461777,
-      "sha256": "51860bdfe78b8814cc5c30f9102ca24f717c059945c50972274f9518811c8373"
+      "bytes": 463990,
+      "sha256": "8c465f30674be5c906d128f43a53b139f864ad2c250ef857c2dc86b41403abcc"
     },
     {
       "name": "stats-animated-light.gif",
@@ -74,8 +74,8 @@
       "entranceMs": 2500,
       "samplingFps": 30,
       "loop": false,
-      "bytes": 182892,
-      "sha256": "c48916e53bad59cf68f15ea91f7c5a3a8de2ba236182b7de54bd7a5ca0926bef"
+      "bytes": 182989,
+      "sha256": "4614e9a201fce2850973a18cf20153f5f11fa88b8c5c8ae2792e40b98566f6c5"
     },
     {
       "name": "stats-animated-dark.gif",
@@ -86,8 +86,8 @@
       "entranceMs": 2500,
       "samplingFps": 30,
       "loop": false,
-      "bytes": 188896,
-      "sha256": "46633a0526fbf6729163a9271156e8344a3ca74127aa92458474268680384165"
+      "bytes": 189164,
+      "sha256": "f8e824d063b62f9ae2b5e2a9a06c3a2ebf592d86ddd021d56e86372c76b4ccc3"
     },
     {
       "name": "stats-animated-mobile-light.gif",
@@ -98,8 +98,8 @@
       "entranceMs": 2500,
       "samplingFps": 30,
       "loop": false,
-      "bytes": 85056,
-      "sha256": "3deb958c5476cf981fa1e667333483b3cf9b53d72c541361ff1a43149fe41c56"
+      "bytes": 85187,
+      "sha256": "80ac638cdd1bd391c32fd3e59b320a25ad1f9828fdab96f4219422e23d24ebc3"
     },
     {
       "name": "stats-animated-mobile-dark.gif",
@@ -110,8 +110,8 @@
       "entranceMs": 2500,
       "samplingFps": 30,
       "loop": false,
-      "bytes": 83678,
-      "sha256": "70648ecf1854159097f8508b5055c1cabbd4a0087a6dd873eac26cac6aa72086"
+      "bytes": 83555,
+      "sha256": "cd7656e9f22abf7f075bacb2b2ad2acb10fd3d01c8eb4a2264ce48b80fb781f7"
     },
     {
       "name": "languages-animated-light.gif",
@@ -122,8 +122,8 @@
       "entranceMs": 2500,
       "samplingFps": 30,
       "loop": false,
-      "bytes": 478734,
-      "sha256": "1f590f13e8352211fc8c1d9df35c8fa3035e7e98520be86e545950dc9cb8b3c2"
+      "bytes": 478959,
+      "sha256": "e630e6cae64be2078130ff70df67aee75ecd98fbd001aea457c452fe3380f149"
     },
     {
       "name": "languages-animated-dark.gif",
@@ -134,8 +134,8 @@
       "entranceMs": 2500,
       "samplingFps": 30,
       "loop": false,
-      "bytes": 471145,
-      "sha256": "be94ea96b548b9e46f80f147c1f9ecb0296855f4b406eb0f8a70ee8cd4d5aa03"
+      "bytes": 471021,
+      "sha256": "dc9f26e8feb9e7a36dcb488ae0ac14f5059785c1127888e053bb8aeac210cf7c"
     },
     {
       "name": "languages-animated-mobile-light.gif",
@@ -146,8 +146,8 @@
       "entranceMs": 2500,
       "samplingFps": 30,
       "loop": false,
-      "bytes": 429527,
-      "sha256": "b0d3f3b55a9397d9ccb829649a5fb7f87f1ef33ac754df8086a15193db2446db"
+      "bytes": 430742,
+      "sha256": "5b979849ec7ee280cc10c122c2fda00f40fa960e8b372e4f8cad10b137a971e2"
     },
     {
       "name": "languages-animated-mobile-dark.gif",
@@ -158,8 +158,8 @@
       "entranceMs": 2500,
       "samplingFps": 30,
       "loop": false,
-      "bytes": 431422,
-      "sha256": "a3ab6469612a3bc6a6717c44900f645267709d45c7c0573347753fecbde02524"
+      "bytes": 428840,
+      "sha256": "71faab13e6dada3fa74e9c61be7016faf75e26a9f28aa4dd1467833e584dc4d8"
     }
   ]
 }
