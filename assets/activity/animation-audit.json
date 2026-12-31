@@ -3,7 +3,7 @@
     "path": "assets/activity/bit-explorer-light.gif",
     "frames": 2713,
     "durationMs": 90430,
-    "bytes": 3324618,
+    "bytes": 3326506,
     "averageFps": 30.001105827712042,
     "largestDeltaPixels": 384000
   },
@@ -11,7 +11,7 @@
     "path": "assets/activity/bit-explorer-dark.gif",
     "frames": 2713,
     "durationMs": 90430,
-    "bytes": 3347454,
+    "bytes": 3348808,
     "averageFps": 30.001105827712042,
     "largestDeltaPixels": 384000
   },
@@ -19,7 +19,7 @@
     "path": "assets/activity/bit-explorer-mobile-light.gif",
     "frames": 2713,
     "durationMs": 90430,
-    "bytes": 1775024,
+    "bytes": 1810767,
     "averageFps": 30.001105827712042,
     "largestDeltaPixels": 181760
   },
@@ -27,7 +27,7 @@
     "path": "assets/activity/bit-explorer-mobile-dark.gif",
     "frames": 2713,
     "durationMs": 90430,
-    "bytes": 1787263,
+    "bytes": 1788750,
     "averageFps": 30.001105827712042,
     "largestDeltaPixels": 181760
   }
