@@ -3,7 +3,7 @@
   "duration": 91.83333333333333,
   "frames": 2755,
   "activeDays": 188,
-  "total": 2475,
+  "total": 2808,
   "completeAt": 2656,
   "restoreAt": 2725,
   "route": [
@@ -1297,45 +1297,45 @@
     },
     {
       "date": "2026-12-29",
-      "count": 540,
+      "count": 723,
       "consumeAt": 2610,
-      "total": 2467,
+      "total": 2650,
       "cleared": 185
     },
     {
       "date": "2026-12-30",
       "count": 1,
       "consumeAt": 2624,
-      "total": 2468,
+      "total": 2651,
       "cleared": 186
     },
     {
       "date": "2026-12-31",
       "count": 1,
       "consumeAt": 2638,
-      "total": 2469,
+      "total": 2652,
       "cleared": 187
     },
     {
       "date": "2027-01-01",
-      "count": 6,
+      "count": 156,
       "consumeAt": 2652,
-      "total": 2475,
+      "total": 2808,
       "cleared": 188
     }
   ],
   "milestones": [
     {
       "fraction": 0.25,
-      "event": 111
+      "event": 115
     },
     {
       "fraction": 0.5,
-      "event": 167
+      "event": 177
     },
     {
       "fraction": 0.75,
-      "event": 183
+      "event": 184
     },
     {
       "fraction": 1,
