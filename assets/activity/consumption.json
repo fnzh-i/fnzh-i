@@ -3,7 +3,7 @@
   "duration": 92.3,
   "frames": 2769,
   "activeDays": 189,
-  "total": 2818,
+  "total": 2873,
   "completeAt": 2670,
   "restoreAt": 2739,
   "route": [
@@ -1325,20 +1325,20 @@
     },
     {
       "date": "2027-01-02",
-      "count": 10,
+      "count": 65,
       "consumeAt": 2666,
-      "total": 2818,
+      "total": 2873,
       "cleared": 189
     }
   ],
   "milestones": [
     {
       "fraction": 0.25,
-      "event": 116
+      "event": 117
     },
     {
       "fraction": 0.5,
-      "event": 177
+      "event": 178
     },
     {
       "fraction": 0.75,
